@@ -102,3 +102,11 @@ Read them as a rough working draft, not an edition:
   intro JSON, and the governance docs; nothing here licenses republication of Kisch's text.
 - The 1-hour IA loan is transient: page-image checks must happen during a loan session or from
   the printed copy.
+
+## Copyright check for issue #4 (2026-12-11)
+
+- Kisch, *Pseudo-Philo's Liber Antiquitatum Biblicarum* (Notre Dame: Publications in Mediaeval Studies 10, 1949) was first published in the US in 1949, so it stayed in copyright only if it was renewed in 1976–77.
+- The Stanford Copyright Renewal Database (exhibits.stanford.edu/copyrightrenewals, renewals 1950–92) has **no renewal**. Searches for "Kisch", "antiquitatum", "Pseudo-Philo" and "Mediaeval Studies" Notre Dame found only one Kisch renewal, an unrelated book (Cecil Kisch, *The Wagon of Life*, R597760).
+- The work is therefore **very probably US public domain** (not renewed). It is a US first publication, so URAA restoration does not apply. Internet Archive's lending-only status is a default access setting, not a rights determination. HathiTrust's record could not be checked (it refused automated access, 403).
+- Consequence: OCP can publish a Latin text based on Kisch's Admont text (and his apparatus) with credit, without asking permission. Sichardus 1527 (`raw/editions/ARes69403`) remains a fallback that is public domain beyond doubt.
+- Issue #4 ("Acquire permission for LAB eclectic text", 2018, no body) does not say whose eclectic text was meant. Most likely Harrington (SC 229, 1976) or Jacobson (1996), both still in copyright. Base-text decision pending from Ken.
