@@ -110,6 +110,7 @@ Read them as a rough working draft, not an edition:
 - The work is therefore **very probably US public domain** (not renewed). It is a US first publication, so URAA restoration does not apply. Internet Archive's lending-only status is a default access setting, not a rights determination. HathiTrust's record could not be checked (it refused automated access, 403).
 - Consequence: OCP can publish a Latin text based on Kisch's Admont text (and his apparatus) with credit, without asking permission. Sichardus 1527 (`raw/editions/ARes69403`) remains a fallback that is public domain beyond doubt.
 - Issue #4 ("Acquire permission for LAB eclectic text", 2018, no body) does not say whose eclectic text was meant. Most likely Harrington (SC 229, 1976) or Jacobson (1996), both still in copyright. Base-text decision pending from Ken.
+- **Resolved 2026-12-11:** Ken chose Kisch's Admont-based text as the base (see below), so no permission is needed. Issue #4 closed on GitHub with this evidence. Reopen only if a renewal record surfaces.
 
 ## Draft Latin text built (2026-12-11, branch `lab-kisch`)
 
