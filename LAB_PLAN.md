@@ -110,3 +110,13 @@ Read them as a rough working draft, not an edition:
 - The work is therefore **very probably US public domain** (not renewed). It is a US first publication, so URAA restoration does not apply. Internet Archive's lending-only status is a default access setting, not a rights determination. HathiTrust's record could not be checked (it refused automated access, 403).
 - Consequence: OCP can publish a Latin text based on Kisch's Admont text (and his apparatus) with credit, without asking permission. Sichardus 1527 (`raw/editions/ARes69403`) remains a fallback that is public domain beyond doubt.
 - Issue #4 ("Acquire permission for LAB eclectic text", 2018, no body) does not say whose eclectic text was meant. Most likely Harrington (SC 229, 1976) or Jacobson (1996), both still in copyright. Base-text decision pending from Ken.
+
+## Draft Latin text built (2026-12-11, branch `lab-kisch`)
+
+- Ken chose **Kisch's Admont-based text** as the base.
+- Source: a searchable PDF of Kisch 1949 (`raw/editions/Kisch_Pseudo-Philo_Liber_Antiquitatum_Biblicarum_1949.pdf`, 291 pp., gitignored). The Latin text is on PDF pp. 123–284 (printed 109–270); PDF page = printed + 14.
+- `scripts/extract_kisch_lab.py` reads the PDF text layer with word bounding boxes and sorts words by height: body 9.0, superscript sigla ≈3, apparatus 8.1, apparatus sigla ≈2.8. Running heads (y<78) and folio marks (outer margin) are set aside. It writes `scratch/lab/kisch_pdf/{pages.json,chapters.json,apparatus.txt}`. Chapters are found in sequence (it tolerates letter-spaced "X X X . 1 ." and "[1.]"). Verses are found as the next expected number, inline or at line start, tolerating l/I/O/S misreadings.
+- Result: **65 chapters, 582 verses**. Two verse breaks were not found and are merged into the previous verse: XIX 9 (in 19.8) and LVI 5 (in 56.4).
+- `scripts/build_lab_kisch.py` → `static/docs/LAB.xml` (base reading `Adm`), then `grammateus_to_tei.py` → `static/docs/tei/LAB.xml`. LAB is registered in `OCP_DOCUMENTS` in reader.js and renders in the reader.
+- **Not yet done:** (1) proofreading against the page images. OCR slips remain, e.g. 1.1 "Alios" for "filios", 1.4 "Asin.s", plus stray sigla letters printed full-size. (2) Encoding the apparatus from `apparatus.txt` (sigla A = Sichardus 1527, M = Melk, etc.; see Kisch pp. 105–108). (3) The intro (#14). (4) The catalog: CAVT-131 stays `staged` until the text is proofread.
+- Free OpenRouter vision models were tested on p. 111 (2026-12-11). Gemma 4 was rate-limited (429), and Nemotron 3.5 VL spent its whole token budget reasoning and returned no text. Mistral OCR (≈$4/1000 pp.) is the paid alternative for a proofreading pass.

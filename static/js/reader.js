@@ -40,6 +40,7 @@ const OCP_DOCUMENTS = [
   { filename: 'Jub.xml', title: 'Jubilees (Hebrew, Greek & Latin)', lang: 'Hebrew' },
   { filename: 'Jubi.xml', title: 'Jubilees (Latin Version)', lang: 'Latin' },
   { filename: 'Justus.xml', title: 'Justus of Tiberias', lang: 'Greek' },
+  { filename: 'LAB.xml', title: 'Liber Antiquitatum Biblicarum (Pseudo-Philo, Latin)', lang: 'Latin' },
   { filename: 'LetAris.xml', title: 'Letter of Aristeas to Philocrates', lang: 'Greek' },
   { filename: 'LivPro.xml', title: 'Lives of the Prophets', lang: 'Greek' },
   { filename: 'Mois.xml', title: 'Assumption of Moses', lang: 'Latin' },
