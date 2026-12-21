@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ThrenSeila.xml">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="ThrenSeila">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Threnus Seilae filiae Iephte in monte Stelac</title>
+        <title>Threnus Seilae filiae Iephte</title>
         <editor role="editor">Ken M. Penner</editor>
         <editor role="editor">Ian W. Scott</editor>
         <editor role="editor">David M. Miller</editor>
@@ -21,7 +21,18 @@
         </availability>
       </publicationStmt>
       <sourceDesc>
-        <p>Critical edition based on standard textual witnesses.</p>
+        <listWit>
+          <witness xml:id="Phill">
+            <abbr type="siglum">Phill</abbr>
+            <name>Cheltenham, Phillipps MS 391, f. 88a (ed. James 1893)</name>
+            <bibl>M. R. James, Apocrypha Anecdota (Texts and Studies 2.3; Cambridge: Cambridge University Press, 1893), p. 182 (text; introduction pp. 180-181). Edited from Phillipps MS 391, f. 88a cols. 1-2. https://archive.org/details/apocryphaanecdot00jame</bibl>
+          </witness>
+          <witness xml:id="James1917">
+            <abbr type="siglum">James1917</abbr>
+            <name>M. R. James, The Biblical Antiquities of Philo (1917)</name>
+            <bibl>M. R. James, The Biblical Antiquities of Philo (Translations of Early Documents 1; London: SPCK, 1917), pp. 193-194 (LAB 40.5-8). James (p. 9) identifies the Cheltenham fragments he printed in 1893 as excerpts of this work. He translates the full text of LAB, which differs in places from the Cheltenham excerpt (e.g. "before she departed" in 40.5 and "many" in 40.6 are not in the Phillipps text). https://archive.org/details/cu31924063410827</bibl>
+          </witness>
+        </listWit>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
@@ -31,64 +42,84 @@
       <editorialDecl>
         <p>Encoded using the TEI P5 textcrit module (Parallel Segmentation method). Variants and witness transcriptions are recorded using &lt;app&gt;, &lt;lem&gt;, and &lt;rdg&gt; elements.</p>
       </editorialDecl>
-      <refsDecl corresp="#ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
+      <refsDecl corresp="#ver_Latin">
         <refState unit="section"/>
       </refsDecl>
-      <refsDecl corresp="#ver_English_Translation">
+      <refsDecl corresp="#ver_English">
         <refState unit="section"/>
       </refsDecl>
     </encodingDesc>
     <profileDesc>
       <langUsage>
-        <language ident="grc">grc</language>
+        <language ident="la">la</language>
       </langUsage>
     </profileDesc>
   </teiHeader>
-  <text xml:lang="grc">
+  <text xml:lang="la">
     <body>
-      <div type="edition" n="Threnus Seilae filiae Iephte in monte Stelac (Latin)" xml:lang="und" xml:id="ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
-        <head>Threnus Seilae filiae Iephte in monte Stelac (Latin)</head>
-        <ab type="section" n="1" xml:id="ThrenSeila.xml.ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_.1">
-          <app xml:id="u1.1_ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
-            <rdg wit="#Phill" n="base">Venit filia Iepte in montem Stelac et coepit plorare. Et hic threnus eius in quo plangens ploravit se: et dixit:</rdg>
+      <div type="edition" n="Latin" xml:lang="la" xml:id="ver_Latin">
+        <head>Latin</head>
+        <ab type="section" n="1" xml:id="ThrenSeila.ver_Latin.1">
+          <app xml:id="u0_ver_Latin">
+            <lem wit="#Phill">Venit filia Iepte in montem Stelac et cepit plorare. Et hic threnus eius in quo plangens plorauit se: et dixit:</lem>
           </app>
-          <app xml:id="u1.2_ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
-            <rdg wit="#Phill" n="base">'Audite montes threnum meum, et intendite colles lacrimas oculorum meorum, et testes estote petrae in planctu animae meae. Ecce quomodo accusor sed non in vanum recipietur anima mea. Proficiscantur verba mea in caelis et scribantur lacrimae meae ante conspectum firmamenti, ut pater non expugnet filiam quam devovit sacrificare, ut princeps illius unigenitam audiat in sacrificio promissam.</rdg>
+        </ab>
+        <ab type="section" n="2" xml:id="ThrenSeila.ver_Latin.2">
+          <app xml:id="u1_ver_Latin">
+            <lem wit="#Phill">Audite montes threnum meum, et intendite colles lacrimas oculorum meorum, et testes estote petrae in planctu animae meae. Ecce quomodo accusor sed non in uanum recipietur anima mea. Proficiscantur uerba mea in caelis et scribantur lacrimae meae ante conspectum firmamenti, ut pater non expugnet filiam quam deuouit sacrificare, ut princeps illius unigenitam audiat in sacrificio promissam.</lem>
           </app>
-          <app xml:id="u1.3_ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
-            <rdg wit="#Phill" n="base">Ego autem non sum saturata thalamo meo, nec repleta sum coronis nuptiarum mearum. Non enim vestita sum splendore sedens in ingenuitate mea, et non sum usa pretiosi odoramenti mei, nec refecit animam meam oleum unctionis quod praeparatum est mihi.</rdg>
+        </ab>
+        <ab type="section" n="3" xml:id="ThrenSeila.ver_Latin.3">
+          <app xml:id="u2_ver_Latin">
+            <lem wit="#Phill">Ego autem non sum saturata thalamo meo, nec repleta sum coronis nuptiarum mearum. Non enim uestita sum splendore sedens in ingenuitate mea, et non sum usa preciosi odoramenti mei, nec froniuit animam meam oleum unctionis quod praeparatum est mihi.</lem>
           </app>
-          <app xml:id="u1.4_ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
-            <rdg wit="#Phill" n="base">O mater, in vanum peperisti unigenitam tuam et genuisti eam super terram, quoniam factus est infernus thalamus meus. Confectio omnis olei quam praeparavit mihi mater mea effundatur, et albam quam nevit mihi tinea comedat, et corona quam intexuit mea nutrix in tempore marcescat, et stratoria quae texuit mihi de hyacintho et purpura vermis ea corrumpat.</rdg>
+        </ab>
+        <ab type="section" n="4" xml:id="ThrenSeila.ver_Latin.4">
+          <app xml:id="u3_ver_Latin">
+            <lem wit="#Phill">O mater, inuanum peperisti unigenitam tuam et genuisti eam super terram, quoniam factus est infernus thalamus meus. Confectio omnis olei quam praeparauit mihi mater mea effundatur, et alba quam neuit mihi tinea comedat, et corona quam intexuit mea nutrix in tempore marcescat, et stratoria quae texuit mihi de iacincto et purpura uermis ea corrumpat.</lem>
           </app>
-          <app xml:id="u1.5_ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
-            <rdg wit="#Phill" n="base">Et referentes de me convirgines meae cum gemitu per dies plangant me. Inclinate arbores ramos vestros et plangite iuventutem meam: venite ferae silvarum et conculcate supra virginitatem meam, quoniam abscisi sunt anni mei, et tempus vitae meae in tenebris inveteravit.'</rdg>
+        </ab>
+        <ab type="section" n="5" xml:id="ThrenSeila.ver_Latin.5">
+          <app xml:id="u4_ver_Latin">
+            <lem wit="#Phill">Et referentes de me conuirgines meae cum gemitu per dies pla&lt;n&gt;gant me. Inclinate arbores ramos uestros et plangite iuuentutem meam: uenite ferae siluarum et conculcate supra uirginitatem meam, quoniam abscisi sunt anni mei, et tempus uitae meae in tenebris inueterauit.</lem>
           </app>
-          <app xml:id="u1.6_ver_Threnus_Seilae_filiae_Iephte_in_monte_Stelac__Latin_">
-            <rdg wit="#Phill" n="base">Et his dictis reversa est Seila ad patrem suum, et ipse fecit omnia quaecumque iuravit, et obtulit holocaustomata. Tunc omnes virgines Israel convenerunt et sepelierunt filiam Iepte et planxerunt eam.</rdg>
+        </ab>
+        <ab type="section" n="6" xml:id="ThrenSeila.ver_Latin.6">
+          <app xml:id="u5_ver_Latin">
+            <lem wit="#Phill">Et his dictis reuersa est Seila ad patrem suum, et ipse fecit omnia quaecunque iurauit, et obtulit holocaustomata. Tunc omnes uirgines Israel conuenerunt et sepelierunt filiam Iepte et planxerunt eam.</lem>
           </app>
         </ab>
       </div>
-      <div type="translation" n="English Translation" xml:lang="und" xml:id="ver_English_Translation">
-        <head>English Translation</head>
-        <ab type="section" n="1" xml:id="ThrenSeila.xml.ver_English_Translation.1">
-          <app xml:id="u1.1_ver_English_Translation">
-            <rdg wit="#Eng" n="base">The daughter of Jephthah came to Mount Stelac and began to weep. And this is her lamentation in which weeping she lamented herself: and she said:</rdg>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <ab type="section" n="1" xml:id="ThrenSeila.ver_English.1">
+          <app xml:id="u0_ver_English">
+            <lem wit="#James1917">And when the daughter of Jepthan came unto the mount Stelac, she began to lament. And this is her lamentation wherewith she mourned and bewailed herself before she departed, and she said:</lem>
           </app>
-          <app xml:id="u1.2_ver_English_Translation">
-            <rdg wit="#Eng" n="base">'Hear, O mountains, my lamentation, and give heed, O hills, to the tears of my eyes, and be witnesses, O rocks, to the weeping of my soul. Behold how I am judged, yet not in vain shall my soul be taken. Let my words go forth into the heavens, and let my tears be written before the sight of the firmament, that a father may not overbear the daughter whom he vowed to sacrifice, that the ruler may hear his only daughter promised for a burnt offering.</rdg>
+        </ab>
+        <ab type="section" n="2" xml:id="ThrenSeila.ver_English.2">
+          <app xml:id="u1_ver_English">
+            <lem wit="#James1917">Hearken, O mountains, to my lamentation, and look, O hills, upon the tears of mine eyes, and be witness, O rocks, in the bewailing of my soul. Behold how I am accused, but my soul shall not be taken away in vain. Let my words go forth into the heavens, and let my tears be written before the face of the firmament, that the father overcome not (or fight not against) his daughter whom he hath vowed to offer up, that her ruler may hear that his only begotten daughter is promised for a sacrifice.</lem>
           </app>
-          <app xml:id="u1.3_ver_English_Translation">
-            <rdg wit="#Eng" n="base">For I have not been satisfied with my bridal chamber, nor filled with the crowns of my wedding. For I have not been clothed in splendor sitting in my virginity, nor have I used my precious perfume, nor has the oil of anointing which was prepared for me refreshed my soul.</rdg>
+        </ab>
+        <ab type="section" n="3" xml:id="ThrenSeila.ver_English.3">
+          <app xml:id="u2_ver_English">
+            <lem wit="#James1917">Yet I have not been satisfied with my bed of marriage, neither filled with the garlands of my wedding. For I have not been arrayed with brightness, sitting in my maidenhood; I have not used my precious ointment, neither hath my soul enjoyed the oil of anointing which was prepared for me.</lem>
           </app>
-          <app xml:id="u1.4_ver_English_Translation">
-            <rdg wit="#Eng" n="base">O mother, in vain have you borne your only daughter and brought her forth upon earth, since the underworld has become my bridal chamber! Let all the preparation of oil which my mother prepared for me be poured out, and the white garment which she spun for me let the moth consume, and the garland which my nurse wove in season let it wither, and the bedcoverings which she wove for me of violet and purple let the worm corrupt them.</rdg>
+        </ab>
+        <ab type="section" n="4" xml:id="ThrenSeila.ver_English.4">
+          <app xml:id="u3_ver_English">
+            <lem wit="#James1917">O my mother, to no purpose hast thou borne thine only begotten, and begotten her upon the earth, for hell is become my marriage-chamber. Let all the mingling of oil which thou hast prepared for me be poured out, and the white robe which my mother wove for me, let the moth eat it, and the crown of flowers which my nurse plaited for me aforetime, let it wither, and the coverlet which she wove of violet and purple for my virginity, let the worm spoil it;</lem>
           </app>
-          <app xml:id="u1.5_ver_English_Translation">
-            <rdg wit="#Eng" n="base">And let my maiden companions retelling concerning me with groaning lament me for days. Bend your branches, O trees, and bewail my youth: come, wild beasts of the forests, and trample upon my virginity, for my years are cut short, and the time of my life has grown old in darkness.'</rdg>
+        </ab>
+        <ab type="section" n="5" xml:id="ThrenSeila.ver_English.5">
+          <app xml:id="u4_ver_English">
+            <lem wit="#James1917">and when the virgins, my fellows, tell of me, let them bewail me with groaning for many days. Bow down your branches, O ye trees, and lament my youth. Come, ye beasts of the forest, and trample upon my virginity. For my years are cut off, and the days of my life are waxen old in darkness.</lem>
           </app>
-          <app xml:id="u1.6_ver_English_Translation">
-            <rdg wit="#Eng" n="base">And having said these things Seila returned to her father, and he did all things whatsoever he had sworn, and offered whole burnt offerings. Then all the maidens of Israel assembled and buried the daughter of Jephthah and mourned her.</rdg>
+        </ab>
+        <ab type="section" n="6" xml:id="ThrenSeila.ver_English.6">
+          <app xml:id="u5_ver_English">
+            <lem wit="#James1917">And when she had so said, Seila returned unto her father, and he did all that he had vowed, and offered burnt offerings. Then all the maidens of Israel gathered together and buried the daughter of Jepthan and bewailed her.</lem>
           </app>
         </ab>
       </div>
