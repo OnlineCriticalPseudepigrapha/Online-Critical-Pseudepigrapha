@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Report how much existing text a branch changed, as Markdown.
+
+For each Grammateus XML file in static/docs/ that differs from BASE, count the
+readings (version, unit id, option) that existed in BASE and whose text is now
+different or gone. New readings are counted separately. A large share of
+changed existing readings on a task that should only add material (variants,
+translation, metadata) is a sign that an agent rewrote the text; reviewers
+should look at it first.
+
+    python3 scripts/text_change_report.py origin/master
+"""
+
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+
+
+def readings(xml_bytes):
+    out = {}
+    root = ET.fromstring(xml_bytes)
+    if root.tag != "book":
+        return out
+    for vi, v in enumerate(root.findall("version") or [root]):
+        vkey = f"{vi}:{v.get('title', '')}"
+        for u in v.iter("unit"):
+            for r in u.findall("reading"):
+                key = (vkey, u.get("id"), r.get("option"), r.get("mss", "").strip())
+                out[key] = "".join(r.itertext()).strip()
+    return out
+
+
+def show(ref, path):
+    try:
+        return subprocess.check_output(["git", "show", f"{ref}:{path}"], stderr=subprocess.DEVNULL)
+    except subprocess.CalledProcessError:
+        return None
+
+
+def main(base):
+    files = subprocess.check_output(
+        ["git", "diff", "--name-only", f"{base}...HEAD", "--", "static/docs/*.xml"], text=True
+    ).split()
+    print("## Text change report\n")
+    if not files:
+        print("No edition files changed.")
+        return
+    print("| File | Existing readings | Changed | Removed | Added | Changed % |")
+    print("|---|---|---|---|---|---|")
+    for f in files:
+        old_b, new_b = show(base, f), show("HEAD", f)
+        old = readings(old_b) if old_b else {}
+        new = readings(new_b) if new_b else {}
+        changed = sum(1 for k in old if k in new and new[k] != old[k])
+        removed = sum(1 for k in old if k not in new)
+        added = sum(1 for k in new if k not in old)
+        pct = f"{100 * (changed + removed) / len(old):.1f}" if old else "new file"
+        flag = " ⚠️" if old and (changed + removed) / len(old) > 0.02 else ""
+        print(f"| `{f}` | {len(old)} | {changed} | {removed} | {added} | {pct}{flag} |")
+    print("\n⚠️ = more than 2% of existing readings changed or removed. "
+          "Check that every change is backed by the cited edition.")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "origin/master")

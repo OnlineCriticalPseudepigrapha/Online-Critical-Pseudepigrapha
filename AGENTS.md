@@ -1,5 +1,8 @@
 # OCP Project Guidelines & Operational Rules
 
+## 0. Outside contributors
+If you are an agent working for an outside contributor on a `text-task` issue, follow [CONTRIBUTING.md](CONTRIBUTING.md) and the skills in `.agents/skills/` (`find-tasks`, `work-on-text`, `text-pr`). Sections 2-4 and the Outlook steps in section 5 apply only to the maintainer's own setup. Never fill or correct text from memory: every reading must come from a cited page of a public-domain or openly licensed edition.
+
 ## 1. Digital Resource Acquisition & PDF Integrity
 - **Magic Bytes Verification:** NEVER assume a downloaded resource is a valid PDF based on the HTTP 200 status or `.pdf` extension. Always verify that the file starts with the `%PDF-` signature (or inspect with `file <path>`) before claiming an item is acquired or saving it to `raw/editions/`.
 - **HTML Paywall Trap:** Academic platforms (JSTOR, SBL, Brepols, SAGE, etc.) frequently return HTTP 200 OK with an HTML page when an institution lacks access to a specific collection (e.g. SBL Press eBooks on JSTOR returning an unentitled message). Inspect response content-type and body; never save an HTML error or login page under a `.pdf` filename.
