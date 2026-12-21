@@ -82,6 +82,9 @@ def main(base):
     files = subprocess.check_output(
         ["git", "diff", "--name-only", f"{base}...HEAD", "--", "static/docs/*.xml", "static/docs/tei/*.xml"], text=True
     ).split()
+    # TEI copies of Grammateus files are generated; measure the source only.
+    files = [f for f in files if not (f.startswith("static/docs/tei/")
+             and show("HEAD", "static/docs/" + f.rsplit("/", 1)[1]))]
     print("## Text change report\n")
     if not files:
         print("No edition files changed.")
