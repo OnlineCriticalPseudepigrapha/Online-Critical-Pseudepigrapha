@@ -26,7 +26,7 @@ produced usable results.
 | 205 | Odae Salomonis (B) | Harris, *The Odes and Psalms of Solomon* | `odespsalmsofsolo00harruoft` | 1911 | with 1909/1910 duplicates on IA |
 | 195 | Historia et Sapientia Ahiqar (C) | Conybeare–Harris–Lewis, *The Story of Ahikar* | `storyofahikar0000cony` | 1913 | |
 | 18–37 | Armenian Adam/Abel apocrypha (B) | Issaverdens, *The Uncanonical Writings of the O.T.* | `cu31924091353445` | 1901 | covers the Armenian cluster |
-| 104–113 | Joseph apocrypha (C) | Fabricius, *Codex pseudepigraphus Veteris Testamenti* | `codexpseudepigr01josegoog` | 1713 | also 1722 vol. `A086B248` |
+| 104–113 | Joseph apocrypha (C) | Fabricius, *Codex pseudepigraphus Veteris Testamenti* | not `codexpseudepigr01josegoog`: that scan is *Volumen alterum* (Josephus Christianus, *Hypomnesticon*; History of Joseph the Carpenter), checked 2026-12. No scan yet confirmed to contain CAVT 104–113 | 1713 | also 1722 vol. `A086B248` (unchecked) |
 | 167 | Apocalypsis Eliae (B) | Steindorff, *Die Apokalypse des Elias* | `dieapokalypsede00steigoog` | 1899 | Coptic |
 | 216 | Apocalypsis Sophoniae (B) | Steindorff volume above? (Lippl 1910 is the *canonical* Zephaniah — not this) | — | — | **not found**; check Steindorff 1899's companion texts |
 

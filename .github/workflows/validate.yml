@@ -20,6 +20,10 @@ jobs:
           python-version: "3.12"
       - name: Validate editions, TEI, intros and reader registry
         run: python3 scripts/test_all_editions.py
+      - name: Check editions against grammateus.dtd
+        run: |
+          pip install --quiet lxml
+          python3 scripts/validate_dtd.py
       - name: Report how much existing text changed
         if: github.event_name == 'pull_request'
         run: python3 scripts/text_change_report.py "origin/${{ github.base_ref }}" >> "$GITHUB_STEP_SUMMARY"
