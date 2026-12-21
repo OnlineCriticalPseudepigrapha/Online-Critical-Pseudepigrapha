@@ -25,6 +25,26 @@
             <name>Tischendorf</name>
             <bibl>C. von Tischendorf, Apocalypses Apocryphae (Leipzig: Mendelssohn, 1866; repr. Hildesheim: Olms, 1966) 1-23</bibl>
           </witness>
+          <witness xml:id="A">
+            <abbr type="siglum">A</abbr>
+            <name>A (Venice, Bibl. Marciana, cod. Nanianus LXIII)</name>
+            <bibl>Codex Venetus Nanianus LXIII, paper, c. 13th century; siglum A in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
+          <witness xml:id="B">
+            <abbr type="siglum">B</abbr>
+            <name>B (Vienna, cod. Lambecius V CCX)</name>
+            <bibl>Vienna codex, paper, 13th or 14th century (Lambecius, Catalogus lib. V no. CCX, fol. 310 sqq.); siglum B in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
+          <witness xml:id="C">
+            <abbr type="siglum">C</abbr>
+            <name>C (Vienna, second codex)</name>
+            <bibl>Vienna codex, parchment, c. 12th century (Lambecius, Catalogus lib. VIII); siglum C in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
+          <witness xml:id="D">
+            <abbr type="siglum">D</abbr>
+            <name>D (Milan, Bibl. Ambrosiana, C 237 inf.)</name>
+            <bibl>Codex Mediolanensis Ambros. C 237 Inf., parchment, c. 11th century, copied only in part by Tischendorf; siglum D in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
           <witness xml:id="Meyer">
             <abbr type="siglum">Meyer</abbr>
             <name>Meyer Concordance</name>
@@ -116,8 +136,54 @@
         <div type="chapter" n="1" xml:id="AdamEve.ver_Greek.1">
           <head>Chapter 1</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.1.0">
-            <app xml:id="u2_ver_Greek">
-              <lem wit="#Tischendorf">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας. Μετὰ τὸ ἐξελθεῖν αὐτοὺς ἐκ τοῦ παραδείσου ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν. καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο, καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς, τὸν Διάφωτον τὸν καλούμενον Κάϊν καὶ τὸν Ἀμιλαβὲς τὸν καλούμενον Ἄβελ.</lem>
+            <app xml:id="u2.1_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας.</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u2.2_ver_Greek">
+              <lem wit="#Tischendorf">Μετὰ τὸ ἐξελθεῖν</lem>
+            </app>
+            <app xml:id="u2.3_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">αὐτοὺς ἐκ τοῦ</lem>
+              <rdg wit="#B" n="1">τὸν Ἀδὰμ ἀπὸ τοῦ</rdg>
+            </app>
+            <app xml:id="u2.4_ver_Greek">
+              <lem wit="#Tischendorf">παραδείσου</lem>
+            </app>
+            <app xml:id="u2.5_ver_Greek">
+              <lem wit="#Tischendorf #A">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν.</lem>
+              <rdg wit="#C" n="1">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἦλθεν εἰς τὴν ἀνατολήν.</rdg>
+              <rdg wit="#D" n="2">ἔγνω δὲ Ἀδὰμ τὴν Εὔαν καὶ ἐξῆλθαν πρὸς ἀνατολήν</rdg>
+              <rdg wit="#B" n="3">ἀπῆλθον δύο ἀμφότεροι κατὰ τὴν ἀνατολήν</rdg>
+            </app>
+            <app xml:id="u2.6_ver_Greek">
+              <lem wit="#Tischendorf #A #C">καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</lem>
+              <rdg wit="#D" n="1">καὶ ἔμειναν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</rdg>
+              <rdg wit="#B" n="2">καὶ ἦσαν πενθοῦντες χρόνους λ̄</rdg>
+            </app>
+            <app xml:id="u2.7_ver_Greek">
+              <lem wit="#Tischendorf #C #D">καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς,</lem>
+              <rdg wit="#A" n="1">καὶ ἐν γαστρὶ εἴληφεν Εὔα</rdg>
+              <rdg wit="#B" n="2">καὶ μετὰ ταῦτα ἐν γαστρὶ εἴληφεν ἡ Ἔβα καὶ ἐγέννησεν υἱοὺς δύο</rdg>
+            </app>
+            <app xml:id="u2.8_ver_Greek">
+              <lem wit="#Tischendorf #A">τὸν Διάφωτον</lem>
+              <rdg wit="#B" n="1">ὃν μὲν διάφορον</rdg>
+              <rdg wit="#C" n="2">τὸν διάφατον</rdg>
+              <rdg wit="#D" n="3">τὸν ἀδιάφωτον</rdg>
+            </app>
+            <app xml:id="u2.9_ver_Greek">
+              <lem wit="#Tischendorf">τὸν καλούμενον Κάϊν</lem>
+              <rdg wit="#A" n="1">Κάϊν τὸν καλούμενον</rdg>
+              <rdg wit="#D" n="2">τὸν λεγόμενον Κάϊν</rdg>
+            </app>
+            <app xml:id="u2.10_ver_Greek">
+              <lem wit="#Tischendorf #A #D">καὶ τὸν Ἀμιλαβὲς</lem>
+              <rdg wit="#B" n="1">καὶ τόνδε ἀμηλαβές</rdg>
+              <rdg wit="#C" n="2">καὶ τὸν ἀμιλαβέστατον</rdg>
+            </app>
+            <app xml:id="u2.11_ver_Greek">
+              <lem wit="#Tischendorf">τὸν καλούμενον Ἄβελ.</lem>
             </app>
           </ab>
         </div>

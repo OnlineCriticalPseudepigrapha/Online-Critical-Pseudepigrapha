@@ -10,6 +10,22 @@
         <name>Tischendorf</name>
         <bibliography> C. von Tischendorf, Apocalypses Apocryphae (Leipzig: Mendelssohn, 1866; repr. Hildesheim: Olms, 1966) 1-23</bibliography>
       </ms>
+      <ms abbrev="A" language="Greek" show="yes">
+        <name>A (Venice, Bibl. Marciana, cod. Nanianus LXIII)</name>
+        <bibliography>Codex Venetus Nanianus LXIII, paper, c. 13th century; siglum A in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
+      <ms abbrev="B" language="Greek" show="yes">
+        <name>B (Vienna, cod. Lambecius V CCX)</name>
+        <bibliography>Vienna codex, paper, 13th or 14th century (Lambecius, Catalogus lib. V no. CCX, fol. 310 sqq.); siglum B in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
+      <ms abbrev="C" language="Greek" show="yes">
+        <name>C (Vienna, second codex)</name>
+        <bibliography>Vienna codex, parchment, c. 12th century (Lambecius, Catalogus lib. VIII); siglum C in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
+      <ms abbrev="D" language="Greek" show="yes">
+        <name>D (Milan, Bibl. Ambrosiana, C 237 inf.)</name>
+        <bibliography>Codex Mediolanensis Ambros. C 237 Inf., parchment, c. 11th century, copied only in part by Tischendorf; siglum D in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="Title">
@@ -28,8 +44,54 @@
       </div>
       <div number="1">
         <div number="0 ">
-          <unit id="2" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας. Μετὰ τὸ ἐξελθεῖν αὐτοὺς ἐκ τοῦ παραδείσου ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν. καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο, καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς, τὸν Διάφωτον τὸν καλούμενον Κάϊν καὶ τὸν Ἀμιλαβὲς τὸν καλούμενον Ἄβελ.</reading>
+          <unit id="2.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας.</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="2.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Μετὰ τὸ ἐξελθεῖν</reading>
+          </unit>
+          <unit id="2.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">αὐτοὺς ἐκ τοῦ</reading>
+            <reading option="1" mss="B ">τὸν Ἀδὰμ ἀπὸ τοῦ</reading>
+          </unit>
+          <unit id="2.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">παραδείσου</reading>
+          </unit>
+          <unit id="2.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν.</reading>
+            <reading option="1" mss="C ">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἦλθεν εἰς τὴν ἀνατολήν.</reading>
+            <reading option="2" mss="D ">ἔγνω δὲ Ἀδὰμ τὴν Εὔαν καὶ ἐξῆλθαν πρὸς ἀνατολήν</reading>
+            <reading option="3" mss="B ">ἀπῆλθον δύο ἀμφότεροι κατὰ τὴν ἀνατολήν</reading>
+          </unit>
+          <unit id="2.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</reading>
+            <reading option="1" mss="D ">καὶ ἔμειναν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</reading>
+            <reading option="2" mss="B ">καὶ ἦσαν πενθοῦντες χρόνους λ̄</reading>
+          </unit>
+          <unit id="2.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf C D ">καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς,</reading>
+            <reading option="1" mss="A ">καὶ ἐν γαστρὶ εἴληφεν Εὔα</reading>
+            <reading option="2" mss="B ">καὶ μετὰ ταῦτα ἐν γαστρὶ εἴληφεν ἡ Ἔβα καὶ ἐγέννησεν υἱοὺς δύο</reading>
+          </unit>
+          <unit id="2.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τὸν Διάφωτον</reading>
+            <reading option="1" mss="B ">ὃν μὲν διάφορον</reading>
+            <reading option="2" mss="C ">τὸν διάφατον</reading>
+            <reading option="3" mss="D ">τὸν ἀδιάφωτον</reading>
+          </unit>
+          <unit id="2.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τὸν καλούμενον Κάϊν</reading>
+            <reading option="1" mss="A ">Κάϊν τὸν καλούμενον</reading>
+            <reading option="2" mss="D ">τὸν λεγόμενον Κάϊν</reading>
+          </unit>
+          <unit id="2.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A D ">καὶ τὸν Ἀμιλαβὲς</reading>
+            <reading option="1" mss="B ">καὶ τόνδε ἀμηλαβές</reading>
+            <reading option="2" mss="C ">καὶ τὸν ἀμιλαβέστατον</reading>
+          </unit>
+          <unit id="2.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τὸν καλούμενον Ἄβελ.</reading>
           </unit>
         </div>
       </div>
