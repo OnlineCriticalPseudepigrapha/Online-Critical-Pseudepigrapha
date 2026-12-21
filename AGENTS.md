@@ -1,5 +1,8 @@
 # OCP Project Guidelines & Operational Rules
 
+## 0. Outside contributors
+If you are an agent working for an outside contributor on a `text-task` issue, follow [CONTRIBUTING.md](CONTRIBUTING.md) and the skills in `.agents/skills/` (`find-tasks`, `work-on-text`, `text-pr`). Sections 2-4 and the Outlook steps in section 5 apply only to the maintainer's own setup. Never fill or correct text from memory: every reading must come from a cited page of a public-domain or openly licensed edition.
+
 ## 1. Digital Resource Acquisition & PDF Integrity
 - **Magic Bytes Verification:** NEVER assume a downloaded resource is a valid PDF based on the HTTP 200 status or `.pdf` extension. Always verify that the file starts with the `%PDF-` signature (or inspect with `file <path>`) before claiming an item is acquired or saving it to `raw/editions/`.
 - **HTML Paywall Trap:** Academic platforms (JSTOR, SBL, Brepols, SAGE, etc.) frequently return HTTP 200 OK with an HTML page when an institution lacks access to a specific collection (e.g. SBL Press eBooks on JSTOR returning an unentitled message). Inspect response content-type and body; never save an HTML error or login page under a `.pdf` filename.
@@ -42,6 +45,6 @@
 
 ## 6. Canonical Crosswalk & Catalog Pipeline
 - **6-Way Concordance Framework:** The OCP Canon ([`CANON.md`](CANON.md)) synthesizes Haelewyck (CAVT), Denis (1970/2000), DiTommaso (2001), Charlesworth (OTP), Charles (APOT), and Sparks (AOT). CAVT numbers 1–277 are preserved verbatim; supplemental numbers `CAVT-JH-01` through `CAVT-JH-22` accommodate non-apocryphal Hellenistic/sapiential, sectarian (Damascus Document), and segregated visionary texts.
-- **Site Catalog Generation:** Always update the web presentation using `scripts/generate_site_catalog.py` and `scripts/update_index_catalog.py` to synchronize [`static/data/catalog.json`](static/data/catalog.json) and [`index.html`](index.html).
+- **Site Catalog Generation:** Always update the web presentation using `scripts/build_scholarly_stubs.py` and then `scripts/update_index_catalog.py` to synchronize [`static/data/catalog.json`](static/data/catalog.json) and [`index.html`](index.html). (`generate_site_catalog.py` is outdated: it rewrites every entry.)
 - **Markdown-to-HTML Sanitation:** When ingesting descriptions, witnesses, or bibliographies from Markdown dossiers into the web catalog/modal DOM, never insert raw Markdown (`*`, `**`, `###`, bullet lists) directly into HTML containers. Run through the semantic HTML parser (`scripts/generate_site_catalog.py:markdown_to_html`) to ensure clean paragraph, list (`<ul><li>`), bold, and italic rendering.
 
