@@ -35,7 +35,8 @@ Notes
 | 69 | Apocalypsis Henoch (syr.) | lost (Michael the Syrian) | no text | - |
 | 85 | Tractatus Sem (syr.) | Mingana, *Some Early Judaeo-Christian Documents*, 1917, pp. 52-59 | PD | someearlyjudaeoc00ming |
 | 107 | Oratio Joseph (Gk fragments) | Preuschen, Origenes IV (GCS 10), 1903 | PD | not found on archive.org yet |
-| 109 | Historia Joseph (syr.) | Oppenheim 1886 (Latin trans. from Syriac) | PD | fabulajosephiet00oppegoog |
+| 105 | Joseph and Aseneth (Syriac, Latin trans.) | Oppenheim, *Fabula Josephi et Asenethae apocrypha e libro syriaco latine versa*, 1886 | PD | fabulajosephiet00oppegoog |
+| 109 | Historia Joseph (syr.) | none found. Oppenheim 1886 (`fabulajosephiet00oppegoog`), listed here until 2026-12, is Joseph and Aseneth (CAVT-105), not this work | — | — |
 | 137 | Narratio de Moyse et Josue (gr.) | Vassiliev, *Anecdota graeco-byzantina*, 1893, pp. 257-264 | PD | anecdotagraecoby00vass |
 | 144 | Liber Monas (gr.) | Leemans, *Papyri graeci* II, 1885, pp. 77-198; Dieterich, *Abraxas*, 1891, pp. 167-205 | PD | ldpd_10972583_002, abraxasstudienz00bonngoog |
 | 161 | Ep. Salomonis ad Roboam (gr.) | Delatte, *Anecdota Atheniensia*, 1927 | PD in US only (Delatte d. 1964; Canada 2035) | MN40020ucmf_0 |

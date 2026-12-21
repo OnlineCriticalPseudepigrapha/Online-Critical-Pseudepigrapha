@@ -18,6 +18,7 @@ Outputs:
 import os
 import re
 import csv
+import sys
 import json
 import xml.etree.ElementTree as ET
 
@@ -154,6 +155,12 @@ def parse_cavt_snippet(cavt_num):
     }
 
 def main():
+    if not os.path.isdir(DOSSIERS_DIR):
+        # bibliography/ holds copyrighted dossiers and is gitignored, so clones
+        # lack it. Running without it would strip details from every catalog entry.
+        sys.exit("bibliography/ is missing (it is not in the public repository). "
+                 "Skip this step: register the edition in reader.js and "
+                 "data/master_crosswalk.csv, and the maintainer rebuilds the catalog after merge.")
     overrides = load_overrides()
     with open(CROSSWALK_PATH, 'r', encoding='utf-8') as f:
         crosswalk = list(csv.DictReader(f))

@@ -62,7 +62,12 @@ These matter more than speed. A PR that breaks them will be closed.
 
 Live editions are Grammateus XML (`static/docs/*.xml`, DTD
 `static/docs/grammateus.dtd`); TEI P5 copies in `static/docs/tei/` are
-generated from them by `scripts/grammateus_to_tei.py`. Use a short, clean
+generated from them by `scripts/grammateus_to_tei.py`. After you change an
+edition, regenerate its TEI copy (`python3 scripts/grammateus_to_tei.py
+static/docs/<Name>.xml`) and check that it still has the same number of
+`<editor>` and `<refsDecl>` elements as before: the converter can drop ones
+added by hand. For a one-word correction, make the same edit in the TEI copy
+instead of regenerating it. Use a short, clean
 file as your model, for example `static/docs/PsPhoc.xml`:
 
 ```xml
@@ -91,8 +96,16 @@ file as your model, for example `static/docs/PsPhoc.xml`:
 ```
 
 A new edition also needs an entry in `OCP_DOCUMENTS` in `static/js/reader.js`,
-and a row in `data/master_crosswalk.csv` with `ocp_xml` set. Then run
-`scripts/build_scholarly_stubs.py` and then `scripts/update_index_catalog.py`.
+and a row in `data/master_crosswalk.csv` with `ocp_xml` set (the file has
+CRLF line endings; keep them). The catalog pages are rebuilt by
+`scripts/build_scholarly_stubs.py` and `scripts/update_index_catalog.py`, but
+the first needs the maintainer's `bibliography/` folder, which is not in the
+public repository. If you don't have it, skip that step; the maintainer
+rebuilds the catalog after merge.
+
+**`finish-staged`** means only that a research dossier exists for the text,
+not that any text has been entered. In practice it is a transcription task:
+find the public-domain edition the dossier or issue names and transcribe it.
 
 ## Checks
 
@@ -100,6 +113,7 @@ Before you open a PR:
 
 ```bash
 python3 scripts/test_all_editions.py          # must pass
+python3 scripts/validate_dtd.py               # needs lxml; must not report FAIL
 python3 scripts/text_change_report.py origin/master
 ```
 
@@ -107,12 +121,18 @@ CI runs both on every PR.
 
 ## Pull requests
 
-- Use one PR per issue, and put `Closes #N` in the body.
+- Use one PR per issue, and put `Closes #N` in the body. If you did only
+  part of the task (for example, proofread some chapters of a long text),
+  write `Part of #N` instead, and say which part you checked.
+- If `gh pr edit` fails, update the body with
+  `gh api -X PATCH repos/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha/pulls/<N> -F body=@body.md`.
 - Put two lists in the PR body:
   - **Needs human review**: anything you or the model could not settle,
     such as illegible words, unclear sigla, or a doubtful verse division.
     You do not have to resolve these yourself.
   - **Review notes**: decisions made that do not need a check.
+- If the issue names the wrong source (a different work, or the wrong
+  volume), stop, say so on the issue with the evidence, and pick another task.
 - The maintainer (or a named scholar reviewer) signs off on every text change
   before merge, even when CI passes.
 
