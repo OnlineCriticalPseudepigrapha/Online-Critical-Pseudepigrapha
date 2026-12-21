@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Report how much existing text a branch changed, as Markdown.
 
-For each Grammateus XML file in static/docs/ that differs from BASE, count the
+For each edition file in static/docs/ (Grammateus or TEI) that differs from BASE, count the
 readings (version, unit id, option) that existed in BASE and whose text is now
 different or gone. New readings are counted separately. A large share of
 changed existing readings on a task that should only add material (variants,
@@ -16,9 +16,37 @@ import sys
 import xml.etree.ElementTree as ET
 
 
+TEI = "{http://www.tei-c.org/ns/1.0}"
+XMLID = "{http://www.w3.org/XML/1998/namespace}id"
+
+
+def tei_readings(root):
+    """TEI files: text of every element with an xml:id, plus each <lem>/<rdg>
+    keyed by its nearest id'd ancestor and its @wit."""
+    out = {}
+
+    def walk(el, anchor, n):
+        if el.get(XMLID):
+            anchor = el.get(XMLID)
+            out[("id", anchor)] = " ".join("".join(el.itertext()).split())
+        if el.tag in (TEI + "lem", TEI + "rdg"):
+            key = ("app", anchor, el.tag[len(TEI):], el.get("wit", ""), n)
+            out[key] = " ".join("".join(el.itertext()).split())
+        counts = {}
+        for child in el:
+            k = (child.tag, child.get("wit", ""))
+            counts[k] = counts.get(k, 0) + 1
+            walk(child, anchor, counts[k])
+
+    walk(root, None, 1)
+    return out
+
+
 def readings(xml_bytes):
     out = {}
     root = ET.fromstring(xml_bytes)
+    if root.tag == TEI + "TEI":
+        return tei_readings(root)
     if root.tag != "book":
         return out
     for vi, v in enumerate(root.findall("version") or [root]):
@@ -39,7 +67,7 @@ def show(ref, path):
 
 def main(base):
     files = subprocess.check_output(
-        ["git", "diff", "--name-only", f"{base}...HEAD", "--", "static/docs/*.xml"], text=True
+        ["git", "diff", "--name-only", f"{base}...HEAD", "--", "static/docs/*.xml", "static/docs/tei/*.xml"], text=True
     ).split()
     print("## Text change report\n")
     if not files:

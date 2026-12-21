@@ -45,6 +45,6 @@ If you are an agent working for an outside contributor on a `text-task` issue, f
 
 ## 6. Canonical Crosswalk & Catalog Pipeline
 - **6-Way Concordance Framework:** The OCP Canon ([`CANON.md`](CANON.md)) synthesizes Haelewyck (CAVT), Denis (1970/2000), DiTommaso (2001), Charlesworth (OTP), Charles (APOT), and Sparks (AOT). CAVT numbers 1–277 are preserved verbatim; supplemental numbers `CAVT-JH-01` through `CAVT-JH-22` accommodate non-apocryphal Hellenistic/sapiential, sectarian (Damascus Document), and segregated visionary texts.
-- **Site Catalog Generation:** Always update the web presentation using `scripts/generate_site_catalog.py` and `scripts/update_index_catalog.py` to synchronize [`static/data/catalog.json`](static/data/catalog.json) and [`index.html`](index.html).
+- **Site Catalog Generation:** Always update the web presentation using `scripts/build_scholarly_stubs.py` and then `scripts/update_index_catalog.py` to synchronize [`static/data/catalog.json`](static/data/catalog.json) and [`index.html`](index.html). (`generate_site_catalog.py` is outdated: it rewrites every entry.)
 - **Markdown-to-HTML Sanitation:** When ingesting descriptions, witnesses, or bibliographies from Markdown dossiers into the web catalog/modal DOM, never insert raw Markdown (`*`, `**`, `###`, bullet lists) directly into HTML containers. Run through the semantic HTML parser (`scripts/generate_site_catalog.py:markdown_to_html`) to ensure clean paragraph, list (`<ul><li>`), bold, and italic rendering.
 

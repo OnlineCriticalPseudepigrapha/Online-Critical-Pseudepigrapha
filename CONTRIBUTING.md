@@ -92,7 +92,7 @@ file as your model, for example `static/docs/PsPhoc.xml`:
 
 A new edition also needs an entry in `OCP_DOCUMENTS` in `static/js/reader.js`,
 and a row in `data/master_crosswalk.csv` with `ocp_xml` set. Then run
-`scripts/generate_site_catalog.py` and `scripts/update_index_catalog.py`.
+`scripts/build_scholarly_stubs.py` and then `scripts/update_index_catalog.py`.
 
 ## Checks
 

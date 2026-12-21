@@ -135,8 +135,18 @@ def next_task(entry, intros, pd):
     return "find-edition", f"dossier `{entry.get('dossier')}`"
 
 
+# Live XML files with no CAVT entry of their own. Alternates of a mapped text
+# (2Bar-Syr, Esdr, Jubi, TAbA, TAbB, ApDan_TEI, 4Q548 within Amram) are left
+# out; they are worked on through the main text's issue.
+EXTRA_FILES = [
+    {"id": "OCP-AndronAsaph", "title": "Andronicus and Asaph (Zodiac of the Patriarchs)", "lang": "Syriac",
+     "status": "live", "filename": "AndronAsaph.xml"},
+]
+
+
 def build():
     catalog = json.load(open(os.path.join(ROOT, "static/data/catalog.json"), encoding="utf-8"))
+    catalog += [dict(e, concordance={}) for e in EXTRA_FILES]
     intros = json.load(open(os.path.join(DOCS, "intros.json"), encoding="utf-8"))["documents"]
     pd = load_pd_editions()
     tasks = []

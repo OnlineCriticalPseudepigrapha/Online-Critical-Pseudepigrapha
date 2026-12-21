@@ -14,6 +14,6 @@ Input: an issue number.
    - Translation: use a public-domain translation if one exists, and name it in `author`. Otherwise mark the version as a new translation and name the model.
    - Intro: cite the sources for every claim. Do not invent dates, manuscripts or bibliography.
    - find-edition: research only, with no transcription. Add a row to `EDITIONS_CHECK.md` that gives the evidence for its copyright status.
-5. Register new files (the `reader.js` OCP_DOCUMENTS entry and the `ocp_xml` value in `data/master_crosswalk.csv`). Then run `scripts/generate_site_catalog.py` and `scripts/update_index_catalog.py`.
+5. Register new files (the `reader.js` OCP_DOCUMENTS entry and the `ocp_xml` value in `data/master_crosswalk.csv`). Then run `scripts/build_scholarly_stubs.py` and then `scripts/update_index_catalog.py`.
 6. Run `python3 scripts/test_all_editions.py` and fix every failure. Then run `python3 scripts/text_change_report.py origin/master`. If a task that should only add material changes more than 2% of the existing readings, find out why before you go on.
 7. Write two lists for the user: **Needs human review** (items you could not verify, with page and line) and **Review notes**. Then offer `/text-pr`.
