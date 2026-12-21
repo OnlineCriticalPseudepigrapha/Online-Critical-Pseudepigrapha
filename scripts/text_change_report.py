@@ -11,6 +11,7 @@ should look at it first.
     python3 scripts/text_change_report.py origin/master
 """
 
+import difflib
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -38,7 +39,8 @@ def tei_readings(root):
             counts[k] = counts.get(k, 0) + 1
             walk(child, anchor, counts[k])
 
-    walk(root, None, 1)
+    body = root.find(TEI + "text")
+    walk(body if body is not None else root, None, 1)
     return out
 
 
@@ -58,6 +60,17 @@ def readings(xml_bytes):
     return out
 
 
+def words_changed(old, new):
+    """Share of the old text's words that are not kept, in reading order.
+    Unlike the keyed counts, this ignores renumbered ids and sigla."""
+    a = " ".join(old.values()).split()
+    b = " ".join(new.values()).split()
+    if not a:
+        return 0.0
+    kept = sum(m.size for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks())
+    return 1 - kept / len(a)
+
+
 def show(ref, path):
     try:
         return subprocess.check_output(["git", "show", f"{ref}:{path}"], stderr=subprocess.DEVNULL)
@@ -69,11 +82,14 @@ def main(base):
     files = subprocess.check_output(
         ["git", "diff", "--name-only", f"{base}...HEAD", "--", "static/docs/*.xml", "static/docs/tei/*.xml"], text=True
     ).split()
+    # TEI copies of Grammateus files are generated; measure the source only.
+    files = [f for f in files if not (f.startswith("static/docs/tei/")
+             and show("HEAD", "static/docs/" + f.rsplit("/", 1)[1]))]
     print("## Text change report\n")
     if not files:
         print("No edition files changed.")
         return
-    print("| File | Existing readings | Changed | Removed | Added | Changed % |")
+    print("| File | Existing readings | Changed | Removed | Added | Words changed % |")
     print("|---|---|---|---|---|---|")
     for f in files:
         old_b, new_b = show(base, f), show("HEAD", f)
@@ -82,10 +98,11 @@ def main(base):
         changed = sum(1 for k in old if k in new and new[k] != old[k])
         removed = sum(1 for k in old if k not in new)
         added = sum(1 for k in new if k not in old)
-        pct = f"{100 * (changed + removed) / len(old):.1f}" if old else "new file"
-        flag = " ⚠️" if old and (changed + removed) / len(old) > 0.02 else ""
+        w = words_changed(old, new)
+        pct = f"{100 * w:.1f}" if old else "new file"
+        flag = " ⚠️" if old and w > 0.02 else ""
         print(f"| `{f}` | {len(old)} | {changed} | {removed} | {added} | {pct}{flag} |")
-    print("\n⚠️ = more than 2% of existing readings changed or removed. "
+    print("\n⚠️ = more than 2% of the existing words changed or removed. "
           "Check that every change is backed by the cited edition.")
 
 
