@@ -25,6 +25,16 @@
             <name>Whittaker</name>
             <bibl>text: Molly Whittaker, Der Hirt des Hermas (2d ed.; vol 1 of Die Apostolischen Väter; GCS 48; Berlin: Akademie, 1967 [1st ed. 1956]), 7, line 3. [Shepherd of Hermas, Visions 2.3.4] (cf. Num 11:26).</bibl>
           </witness>
+          <witness xml:id="S">
+            <abbr type="siglum">S</abbr>
+            <name>Codex Sinaiticus (ℵ)</name>
+            <bibl>Cited from the apparatus of O. de Gebhardt, A. Harnack and Th. Zahn, Patrum apostolicorum opera, fasc. III: Hermae Pastor (Leipzig: Hinrichs, 1877), p. 22, lines 17-18 (siglum ℵ; ℵ* = first hand). Scan: https://archive.org/details/patrumapostolic00zahngoog (leaf 119).</bibl>
+          </witness>
+          <witness xml:id="A">
+            <abbr type="siglum">A</abbr>
+            <name>Codex Athous (Simonides' apograph and leaves)</name>
+            <bibl>Cited from the apparatus of Gebhardt, Harnack and Zahn, Hermae Pastor (1877), p. 22, lines 17-18 (siglum "as"). Scan: https://archive.org/details/patrumapostolic00zahngoog (leaf 119).</bibl>
+          </witness>
           <witness xml:id="OCP-Trans">
             <abbr type="siglum">OCP-Trans</abbr>
             <name>OCP Translation</name>
@@ -72,7 +82,22 @@
             <head>Chapter 3</head>
             <ab type="verse" n="4" xml:id="ElMod.ver_Shepherd_of_Hermas.Visions_2.3.4">
               <app xml:id="u1_ver_Shepherd_of_Hermas">
-                <lem wit="#Whittaker">“Ἐγγὺς κύριος τοῖς ἐπιστρεφομένοις,” ὡς γέγραπται ἐν τῷ Ἐλδὰδ καὶ Μωδάτ, τοῖς προφητεύσασιν ἐν τῇ ἐρήμῳ τῷ λαῷ.</lem>
+                <lem wit="#Whittaker #S #A">“Ἐγγὺς κύριος τοῖς ἐπιστρεφομένοις,”</lem>
+              </app>
+              <app xml:id="u2_ver_Shepherd_of_Hermas">
+                <lem wit="#Whittaker #S">ὡς</lem>
+                <rdg wit="#A" n="1" type="omission"/>
+              </app>
+              <app xml:id="u3_ver_Shepherd_of_Hermas">
+                <lem wit="#Whittaker #S #A">γέγραπται ἐν τῷ</lem>
+              </app>
+              <app xml:id="u4_ver_Shepherd_of_Hermas">
+                <lem wit="#Whittaker">Ἐλδὰδ καὶ Μωδάτ,</lem>
+                <rdg wit="#S" n="1">εελδαδ καὶ Μωδάτ,</rdg>
+                <rdg wit="#A" n="2">ἐλάλη κατὰ μωσῆ δαβίδ,</rdg>
+              </app>
+              <app xml:id="u5_ver_Shepherd_of_Hermas">
+                <lem wit="#Whittaker #S #A">τοῖς προφητεύσασιν ἐν τῇ ἐρήμῳ τῷ λαῷ.</lem>
               </app>
             </ab>
           </div>

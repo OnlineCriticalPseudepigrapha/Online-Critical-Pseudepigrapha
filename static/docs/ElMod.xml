@@ -62,15 +62,36 @@
                     text: Molly Whittaker, Der Hirt des Hermas (2d ed.; vol 1 of Die Apostolischen Väter; GCS 48; Berlin: Akademie, 1967 [1st ed. 1956]), 7, line 3. [Shepherd of Hermas, Visions 2.3.4] (cf. Num 11:26).
                 </bibliography>
       </ms>
+      <ms abbrev="S" language="Greek" show="yes">
+        <name>Codex Sinaiticus (ℵ)</name>
+        <bibliography>Cited from the apparatus of O. de Gebhardt, A. Harnack and Th. Zahn, Patrum apostolicorum opera, fasc. III: Hermae Pastor (Leipzig: Hinrichs, 1877), p. 22, lines 17-18 (siglum ℵ; ℵ* = first hand). Scan: https://archive.org/details/patrumapostolic00zahngoog (leaf 119).</bibliography>
+      </ms>
+      <ms abbrev="A" language="Greek" show="yes">
+        <name>Codex Athous (Simonides' apograph and leaves)</name>
+        <bibliography>Cited from the apparatus of Gebhardt, Harnack and Zahn, Hermae Pastor (1877), p. 22, lines 17-18 (siglum "as"). Scan: https://archive.org/details/patrumapostolic00zahngoog (leaf 119).</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="Visions 2">
         <div number="3">
           <div number="4">
-            <unit id="1" group="0" parallel="">
-              <reading option="0" mss="Whittaker ">
-                                “Ἐγγὺς κύριος τοῖς ἐπιστρεφομένοις,” ὡς γέγραπται ἐν τῷ Ἐλδὰδ καὶ Μωδάτ, τοῖς προφητεύσασιν ἐν τῇ ἐρήμῳ τῷ λαῷ.
-                            </reading>
+<unit id="1" group="0" parallel="">
+              <reading option="0" mss="Whittaker S A ">“Ἐγγὺς κύριος τοῖς ἐπιστρεφομένοις,” </reading>
+            </unit>
+            <unit id="2" group="0" parallel="">
+              <reading option="0" mss="Whittaker S ">ὡς </reading>
+              <reading option="1" mss="A "> </reading>
+            </unit>
+            <unit id="3" group="0" parallel="">
+              <reading option="0" mss="Whittaker S A ">γέγραπται ἐν τῷ </reading>
+            </unit>
+            <unit id="4" group="0" parallel="">
+              <reading option="0" mss="Whittaker ">Ἐλδὰδ καὶ Μωδάτ, </reading>
+              <reading option="1" mss="S ">εελδαδ καὶ Μωδάτ, </reading>
+              <reading option="2" mss="A ">ἐλάλη κατὰ μωσῆ δαβίδ, </reading>
+            </unit>
+            <unit id="5" group="0" parallel="">
+              <reading option="0" mss="Whittaker S A ">τοῖς προφητεύσασιν ἐν τῇ ἐρήμῳ τῷ λαῷ.</reading>
             </unit>
           </div>
         </div>
