@@ -62,6 +62,7 @@ const OCP_DOCUMENTS = [
   { filename: 'TAbB.xml', title: 'Testament of Abraham (Recension B)', lang: 'Greek' },
   { filename: 'TAbr.xml', title: 'Testament of Abraham (Combined)', lang: 'Greek' },
   { filename: 'TAdam.xml', title: 'Testament of Adam', lang: 'Syriac' },
+  { filename: 'THez.xml', title: 'Testament of Hezekiah (Ascension of Isaiah 3:13–4:18)', lang: 'English' },
   { filename: 'Thallus.xml', title: 'Thallus the Chronographer', lang: 'Greek' },
   { filename: 'Theod.xml', title: 'Theodotus', lang: 'Greek' },
   { filename: 'Theoph.xml', title: 'Theophilus', lang: 'Greek' },
