@@ -30,7 +30,7 @@ When one step is merged, the maintainer opens the next.
 ### Claiming
 
 Comment `/claim` on an issue and a workflow assigns it to you. You cannot claim
-an issue someone else holds, and you can hold at most 5 at once. Comment
+an issue someone else holds, and you can hold at most 5 at once (maintainers are exempt). Comment
 `/unclaim` to give one back. A claim with no activity for 30 days may be
 released by the maintainer.
 

@@ -32,6 +32,8 @@ jobs:
       USER: ${{ github.event.comment.user.login }}
       COMMENT_ID: ${{ github.event.comment.id }}
       BODY: ${{ github.event.comment.body }}
+      # OWNER, MEMBER and COLLABORATOR (maintainers) are exempt from the limit.
+      ASSOC: ${{ github.event.comment.author_association }}
       # Most open text-task issues one user can hold at once.
       MAX_CLAIMS: "5"
     steps:
@@ -66,7 +68,7 @@ jobs:
               fi
               held=$(gh issue list -R "$REPO" --label text-task --state open \
                 --assignee "$USER" --limit 200 --json number --jq 'length')
-              if (( held >= MAX_CLAIMS )); then
+              if (( held >= MAX_CLAIMS )) && [[ ! "$ASSOC" =~ ^(OWNER|MEMBER|COLLABORATOR)$ ]]; then
                 reply "you already hold $held open text-task issues (the limit is $MAX_CLAIMS). Finish or \`/unclaim\` some first."
                 exit 0
               fi
