@@ -11,6 +11,7 @@ Input: an issue number.
 4. Do the task:
    - Transcription: render the pages and transcribe with a vision model at low reasoning effort. Tell it to copy exactly and not to correct. Keep a checkpoint file for each page. Compare each page with its image yourself.
    - Variants: encode only readings that are printed in the apparatus, with the edition's sigla in `mss`. Declare every siglum as an `<ms>`.
+     To give a variant its own lemma, split the unit into dotted ids (unit `2` becomes `2.1`, `2.2`, …) so that no later unit is renumbered; the change report keys readings by unit id, so renumbering would mark every later reading as changed.
    - Translation: use a public-domain translation if one exists, and name it in `author`. Otherwise mark the version as a new translation and name the model.
    - Intro: cite the sources for every claim. Do not invent dates, manuscripts or bibliography.
    - Proofread: for a long text, check a stated portion, cite page and line for each correction, and link the PR with `Part of #N`.
