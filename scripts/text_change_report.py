@@ -39,7 +39,8 @@ def tei_readings(root):
             counts[k] = counts.get(k, 0) + 1
             walk(child, anchor, counts[k])
 
-    walk(root, None, 1)
+    body = root.find(TEI + "text")
+    walk(body if body is not None else root, None, 1)
     return out
 
 
