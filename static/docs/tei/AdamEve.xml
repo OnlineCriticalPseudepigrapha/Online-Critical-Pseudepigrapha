@@ -25,6 +25,26 @@
             <name>Tischendorf</name>
             <bibl>C. von Tischendorf, Apocalypses Apocryphae (Leipzig: Mendelssohn, 1866; repr. Hildesheim: Olms, 1966) 1-23</bibl>
           </witness>
+          <witness xml:id="A">
+            <abbr type="siglum">A</abbr>
+            <name>A (Venice, Bibl. Marciana, cod. Nanianus LXIII)</name>
+            <bibl>Codex Venetus Nanianus LXIII, paper, c. 13th century; siglum A in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
+          <witness xml:id="B">
+            <abbr type="siglum">B</abbr>
+            <name>B (Vienna, cod. Lambecius V CCX)</name>
+            <bibl>Vienna codex, paper, 13th or 14th century (Lambecius, Catalogus lib. V no. CCX, fol. 310 sqq.); siglum B in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
+          <witness xml:id="C">
+            <abbr type="siglum">C</abbr>
+            <name>C (Vienna, second codex)</name>
+            <bibl>Vienna codex, parchment, c. 12th century (Lambecius, Catalogus lib. VIII); siglum C in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
+          <witness xml:id="D">
+            <abbr type="siglum">D</abbr>
+            <name>D (Milan, Bibl. Ambrosiana, C 237 inf.)</name>
+            <bibl>Codex Mediolanensis Ambros. C 237 Inf., parchment, c. 11th century, copied only in part by Tischendorf; siglum D in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibl>
+          </witness>
           <witness xml:id="Meyer">
             <abbr type="siglum">Meyer</abbr>
             <name>Meyer Concordance</name>
@@ -108,104 +128,979 @@
         <div type="chapter" n="Prologus" xml:id="AdamEve.ver_Greek.Prologus">
           <head>Chapter Prologus</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.Prologus.0">
-            <app xml:id="u1_ver_Greek_2">
-              <lem wit="#Tischendorf">Διήγησις καὶ πολιτεία Ἀδὰμ καὶ Εὔας τῶν πρωτοπλάστων, ἀποκαλυφθεῖσα παρὰ θεοῦ Μωϋσῇ τῷ θεράποντι αὐτοῦ, ὅτε τὰς πλάκας τοῦ νόμου τῆς διαθήκης ἐκ χειρὸς κυρίου ἐδέξατο, διδαχθεὶς ὑπὸ τοῦ ἀρχαγγέλου Μιχαήλ.</lem>
+            <app xml:id="u1.1_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">Διήγησις καὶ πολιτεία</lem>
+              <rdg wit="#B" n="1">Διήγησις τοῦ μεγάλου θεόπτου Μωυσέως περὶ τῆς πολιτείας</rdg>
+            </app>
+            <app xml:id="u1.2_ver_Greek">
+              <lem wit="#Tischendorf">Ἀδὰμ</lem>
+            </app>
+            <app xml:id="u1.3_ver_Greek">
+              <lem wit="#Tischendorf #A #C">καὶ Εὔας</lem>
+              <rdg wit="#B" n="1">καὶ Ἔβας</rdg>
+              <rdg wit="#D" n="2" type="omission"/>
+            </app>
+            <app xml:id="u1.4_ver_Greek">
+              <lem wit="#Tischendorf #A #B">τῶν πρωτοπλάστων,</lem>
+              <rdg wit="#C #D" n="1" type="omission"/>
+            </app>
+            <app xml:id="u1.5_ver_Greek">
+              <lem wit="#Tischendorf #B #C #D">ἀποκαλυφθεῖσα</lem>
+              <rdg wit="#A" n="1">ἀποκαλυφθὲν</rdg>
+            </app>
+            <app xml:id="u1.6_ver_Greek">
+              <lem wit="#Tischendorf #A #B #D">παρὰ</lem>
+              <rdg wit="#C" n="1">ὑπὸ</rdg>
+            </app>
+            <app xml:id="u1.7_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">θεοῦ</lem>
+              <rdg wit="#B" n="1">τοῦ θεοῦ</rdg>
+            </app>
+            <app xml:id="u1.8_ver_Greek">
+              <lem wit="#Tischendorf #A">Μωϋσῇ</lem>
+              <rdg wit="#C #D" n="1">Μωσῇ</rdg>
+              <rdg wit="#B" n="2" type="omission"/>
+            </app>
+            <app xml:id="u1.9_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">τῷ θεράποντι αὐτοῦ,</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u1.10_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ὅτε τὰς πλάκας τοῦ νόμου</lem>
+              <rdg wit="#C #D" n="1" type="omission"/>
+            </app>
+            <app xml:id="u1.11_ver_Greek">
+              <lem wit="#Tischendorf #A">τῆς διαθήκης</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+              <rdg wit="#C #D" n="2" type="omission"/>
+            </app>
+            <app xml:id="u1.12_ver_Greek">
+              <lem wit="#Tischendorf #A">ἐκ χειρὸς κυρίου ἐδέξατο,</lem>
+              <rdg wit="#B" n="1">ἐδέξατο ἐκ χειρὸς αὐτοῦ,</rdg>
+              <rdg wit="#C #D" n="2" type="omission"/>
+            </app>
+            <app xml:id="u1.13_ver_Greek">
+              <lem wit="#Tischendorf">διδαχθεὶς</lem>
+              <rdg wit="#A #B #D" n="1">διδαχθής</rdg>
+              <rdg wit="#C" n="2">διδαχθῆσα</rdg>
+            </app>
+            <app xml:id="u1.14_ver_Greek">
+              <lem wit="#Tischendorf #A #B #C">ὑπὸ</lem>
+              <rdg wit="#D" n="1">παρὰ</rdg>
+            </app>
+            <app xml:id="u1.15_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">τοῦ ἀρχαγγέλου</lem>
+              <rdg wit="#B" n="1">τοῦ ἀγγέλου</rdg>
+            </app>
+            <app xml:id="u1.16_ver_Greek">
+              <lem wit="#Tischendorf">Μιχαήλ.</lem>
             </app>
           </ab>
         </div>
         <div type="chapter" n="1" xml:id="AdamEve.ver_Greek.1">
           <head>Chapter 1</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.1.0">
-            <app xml:id="u2_ver_Greek">
-              <lem wit="#Tischendorf">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας. Μετὰ τὸ ἐξελθεῖν αὐτοὺς ἐκ τοῦ παραδείσου ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν. καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο, καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς, τὸν Διάφωτον τὸν καλούμενον Κάϊν καὶ τὸν Ἀμιλαβὲς τὸν καλούμενον Ἄβελ.</lem>
+            <app xml:id="u2.1_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας.</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u2.2_ver_Greek">
+              <lem wit="#Tischendorf">Μετὰ τὸ ἐξελθεῖν</lem>
+            </app>
+            <app xml:id="u2.3_ver_Greek">
+              <lem wit="#Tischendorf #A #C #D">αὐτοὺς ἐκ τοῦ</lem>
+              <rdg wit="#B" n="1">τὸν Ἀδὰμ ἀπὸ τοῦ</rdg>
+            </app>
+            <app xml:id="u2.4_ver_Greek">
+              <lem wit="#Tischendorf">παραδείσου</lem>
+            </app>
+            <app xml:id="u2.5_ver_Greek">
+              <lem wit="#Tischendorf #A">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν.</lem>
+              <rdg wit="#C" n="1">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἦλθεν εἰς τὴν ἀνατολήν.</rdg>
+              <rdg wit="#D" n="2">ἔγνω δὲ Ἀδὰμ τὴν Εὔαν καὶ ἐξῆλθαν πρὸς ἀνατολήν</rdg>
+              <rdg wit="#B" n="3">ἀπῆλθον δύο ἀμφότεροι κατὰ τὴν ἀνατολήν</rdg>
+            </app>
+            <app xml:id="u2.6_ver_Greek">
+              <lem wit="#Tischendorf #A #C">καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</lem>
+              <rdg wit="#D" n="1">καὶ ἔμειναν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</rdg>
+              <rdg wit="#B" n="2">καὶ ἦσαν πενθοῦντες χρόνους λ̄</rdg>
+            </app>
+            <app xml:id="u2.7_ver_Greek">
+              <lem wit="#Tischendorf #C #D">καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς,</lem>
+              <rdg wit="#A" n="1">καὶ ἐν γαστρὶ εἴληφεν Εὔα</rdg>
+              <rdg wit="#B" n="2">καὶ μετὰ ταῦτα ἐν γαστρὶ εἴληφεν ἡ Ἔβα καὶ ἐγέννησεν υἱοὺς δύο</rdg>
+            </app>
+            <app xml:id="u2.8_ver_Greek">
+              <lem wit="#Tischendorf #A">τὸν Διάφωτον</lem>
+              <rdg wit="#B" n="1">ὃν μὲν διάφορον</rdg>
+              <rdg wit="#C" n="2">τὸν διάφατον</rdg>
+              <rdg wit="#D" n="3">τὸν ἀδιάφωτον</rdg>
+            </app>
+            <app xml:id="u2.9_ver_Greek">
+              <lem wit="#Tischendorf">τὸν καλούμενον Κάϊν</lem>
+              <rdg wit="#A" n="1">Κάϊν τὸν καλούμενον</rdg>
+              <rdg wit="#D" n="2">τὸν λεγόμενον Κάϊν</rdg>
+            </app>
+            <app xml:id="u2.10_ver_Greek">
+              <lem wit="#Tischendorf #A #D">καὶ τὸν Ἀμιλαβὲς</lem>
+              <rdg wit="#B" n="1">καὶ τόνδε ἀμηλαβές</rdg>
+              <rdg wit="#C" n="2">καὶ τὸν ἀμιλαβέστατον</rdg>
+            </app>
+            <app xml:id="u2.11_ver_Greek">
+              <lem wit="#Tischendorf">τὸν καλούμενον Ἄβελ.</lem>
             </app>
           </ab>
         </div>
         <div type="chapter" n="2" xml:id="AdamEve.ver_Greek.2">
           <head>Chapter 2</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.2.0">
-            <app xml:id="u3_ver_Greek">
-              <lem wit="#Tischendorf">Καὶ μετὰ ταῦτα ἐγένοντο μετὰ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα τῷ κυρίῳ αὐτῆς Ἀδάμ· κύριέ μου, ἴδον ἐγὼ κατ᾽ ὄναρ τῇ νυκτὶ ταύτῃ τὸ αἷμα τοῦ υἱοῦ μου Ἀμιλαβὲς τοῦ ἐπιλεγομένου Ἄβελ βαλλόμενον εἰς τὸ στόμα Κάϊν τοῦ ἀδελφοῦ αὐτοῦ, καὶ ἔπιεν αὐτὸ ἀνελεημόνως. παρεκάλει δὲ αὐτὸν συγχωρῆσαι αὐτῷ ὀλίγον ἐξ αὐτοῦ, αὐτὸς δὲ οὐκ ἤκουσεν αὐτοῦ, ἀλλὰ ὅλον κατέπιεν αὐτό· καὶ οὐκ ἔμεινεν ἐπὶ τὴν κοιλίαν αὐτοῦ, ἀλλ᾽ ἐξῆλθεν ἐκ τοῦ στόματος αὐτοῦ. εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ· ἀναστάντες πορευθῶμεν καὶ ἴδωμεν τί ἐστιν τὸ γεγονὸς αὐτοῖς, μή ποτε πολεμεῖ ὁ ἐχθρός τι πρὸς αὐτούς.</lem>
+            <app xml:id="u3.1_ver_Greek">
+              <lem wit="#Tischendorf #A">Καὶ μετὰ ταῦτα ἐγένοντο μετὰ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα</lem>
+              <rdg wit="#C" n="1">Καὶ μετὰ ταῦτα ἐγένετο μετ᾽ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα</rdg>
+              <rdg wit="#D" n="2">Καὶ μετὰ ταῦτα ἐγένοντο μετ᾽ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα</rdg>
+              <rdg wit="#B" n="3">Μετὰ ταῦτα οὖν κοιμωμένων ἀπ᾽ ἀλλήλων ἐλάλησεν Ἔβα</rdg>
+            </app>
+            <app xml:id="u3.2_ver_Greek">
+              <lem wit="#Tischendorf">τῷ κυρίῳ αὐτῆς Ἀδάμ· κύριέ μου, ἴδον ἐγὼ κατ᾽ ὄναρ τῇ νυκτὶ ταύτῃ</lem>
+            </app>
+            <app xml:id="u3.3_ver_Greek">
+              <lem wit="#Tischendorf #A #C">τὸ αἷμα</lem>
+              <rdg wit="#B" n="1">βαλόμενον τὸ αἷμα</rdg>
+            </app>
+            <app xml:id="u3.4_ver_Greek">
+              <lem wit="#Tischendorf #A">τοῦ υἱοῦ μου</lem>
+              <rdg wit="#B #C" n="1">τοῦ υἱοῦ ἡμῶν</rdg>
+            </app>
+            <app xml:id="u3.5_ver_Greek">
+              <lem wit="#Tischendorf">Ἀμιλαβὲς</lem>
+            </app>
+            <app xml:id="u3.6_ver_Greek">
+              <lem wit="#Tischendorf #A #C">τοῦ ἐπιλεγομένου</lem>
+              <rdg wit="#B" n="1">τοῦ ἐπικαλουμένου</rdg>
+            </app>
+            <app xml:id="u3.7_ver_Greek">
+              <lem wit="#Tischendorf #A #B">Ἄβελ</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u3.8_ver_Greek">
+              <lem wit="#Tischendorf #A #C">βαλλόμενον</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u3.9_ver_Greek">
+              <lem wit="#Tischendorf">εἰς τὸ στόμα Κάϊν τοῦ ἀδελφοῦ αὐτοῦ,</lem>
+            </app>
+            <app xml:id="u3.10_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ ἔπιεν αὐτὸ</lem>
+              <rdg wit="#B" n="1">καὶ ἔπινε τὸ αἷμα αὐτοῦ</rdg>
+              <rdg wit="#C" n="2" type="omission"/>
+            </app>
+            <app xml:id="u3.11_ver_Greek">
+              <lem wit="#Tischendorf">ἀνελεημόνως. παρεκάλει δὲ αὐτὸν</lem>
+            </app>
+            <app xml:id="u3.12_ver_Greek">
+              <lem wit="#Tischendorf #A #C">συγχωρῆσαι</lem>
+              <rdg wit="#B" n="1">σπλαγχνισθῆναι καὶ συγχωρῆσαι</rdg>
+            </app>
+            <app xml:id="u3.13_ver_Greek">
+              <lem wit="#Tischendorf #A #C">αὐτῷ</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u3.14_ver_Greek">
+              <lem wit="#Tischendorf">ὀλίγον ἐξ αὐτοῦ, αὐτὸς δὲ οὐκ</lem>
+            </app>
+            <app xml:id="u3.15_ver_Greek">
+              <lem wit="#Tischendorf #A">ἤκουσεν αὐτοῦ,</lem>
+              <rdg wit="#C" n="1">εἰσήκουσεν αὐτοῦ,</rdg>
+              <rdg wit="#B" n="2">ἤκουεν αὐτόν,</rdg>
+            </app>
+            <app xml:id="u3.16_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἀλλὰ ὅλον κατέπιεν αὐτό· καὶ οὐκ ἔμεινεν ἐπὶ τὴν κοιλίαν αὐτοῦ, ἀλλ᾽ ἐξῆλθεν ἐκ τοῦ στόματος αὐτοῦ.</lem>
+              <rdg wit="#B" n="1">ἀλλ᾽ ὅλον αὐτὸ κατέπινεν ἀνελεημόνως, ὥστε οὐδὲ ἐχωρεύθη ἐν τῇ κοιλίᾳ αὐτοῦ, ἀλλὰ καὶ ἐξῆλθεν ἔξω τοῦ στόματος αὐτοῦ.</rdg>
+            </app>
+            <app xml:id="u3.17_ver_Greek">
+              <lem wit="#Tischendorf #A #C">εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ·</lem>
+              <rdg wit="#B" n="1">εἶπεν οὖν Ἀδὰμ</rdg>
+            </app>
+            <app xml:id="u3.18_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἀναστάντες</lem>
+              <rdg wit="#C" n="1">ἀναστάντες δὲ</rdg>
+            </app>
+            <app xml:id="u3.19_ver_Greek">
+              <lem wit="#Tischendorf">πορευθῶμεν καὶ ἴδωμεν</lem>
+            </app>
+            <app xml:id="u3.20_ver_Greek">
+              <lem wit="#Tischendorf #A">τί ἐστιν τὸ γεγονὸς αὐτοῖς,</lem>
+              <rdg wit="#B" n="1">τί γέγονεν ἐπ᾽ αὐτοῖς,</rdg>
+              <rdg wit="#C" n="2">τί ἐστιν τὸ ὅραμα τοῦτο περὶ τῶν υἱῶν ἡμῶν,</rdg>
+            </app>
+            <app xml:id="u3.21_ver_Greek">
+              <lem wit="#Tischendorf #A #C">μή ποτε</lem>
+              <rdg wit="#B" n="1">μήπως</rdg>
+            </app>
+            <app xml:id="u3.22_ver_Greek">
+              <lem wit="#Tischendorf #B">πολεμεῖ</lem>
+              <rdg wit="#A" n="1">πολεμῇ</rdg>
+              <rdg wit="#C" n="2">ἐλθὼν πολεμεῖ</rdg>
+            </app>
+            <app xml:id="u3.23_ver_Greek">
+              <lem wit="#Tischendorf">ὁ ἐχθρός</lem>
+            </app>
+            <app xml:id="u3.24_ver_Greek">
+              <lem wit="#Tischendorf #A">τι</lem>
+              <rdg wit="#B #C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u3.25_ver_Greek">
+              <lem wit="#Tischendorf #A #C">πρὸς</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u3.26_ver_Greek">
+              <lem wit="#Tischendorf">αὐτούς.</lem>
             </app>
           </ab>
         </div>
         <div type="chapter" n="3" xml:id="AdamEve.ver_Greek.3">
           <head>Chapter 3</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.3.0">
-            <app xml:id="u4_ver_Greek">
-              <lem wit="#Tischendorf">Πορευθέντες δὲ ἀμφότεροι εὗρον πεφονευμένον τὸν Ἄβελ ἀπὸ χειρὸς Κάϊν τοῦ ἀδελφοῦ αὐτοῦ. καὶ λέγει ὁ θεὸς Μιχαὴλ τῷ ἀρχαγγέλῳ· εἰπὲ τῷ Ἀδὰμ ὅτι τὸ μυστήριον ὃ οἶδας μὴ ἀναγγείλῃς Κάϊν τῷ υἱῷ σου, ὅτι ὀργῆς υἱός ἐστιν. ἀλλὰ μὴ λυποῦ· δώσω σοι γὰρ ἀντ᾽ αὐτοῦ ἕτερον υἱόν, οὗτος δηλώσει σοι πάντα ὅσα ποιήσῃς αὐτῷ· σὺ δὲ μὴ εἴπῃς αὐτῷ μηδέν. ταῦτα ὁ θεὸς εἶπεν τῷ ἀγγέλῳ αὐτοῦ, Ἀδὰμ δὲ ἐφύλαξεν τὸ ῥῆμα ἐν τῇ καρδίᾳ αὐτοῦ, μετ᾽ αὐτοῦ δὲ καὶ ἡ Εὔα, ἔχοντες τὴν λύπην περὶ Ἄβελ τοῦ υἱοῦ αὐτῶν.</lem>
+            <app xml:id="u4.1_ver_Greek">
+              <lem wit="#Tischendorf #A #C">Πορευθέντες δὲ ἀμφότεροι εὗρον</lem>
+              <rdg wit="#B" n="1">Καὶ πορευθέντες ἀμφότεροι καὶ εὗρον</rdg>
+            </app>
+            <app xml:id="u4.2_ver_Greek">
+              <lem wit="#Tischendorf">πεφονευμένον τὸν Ἄβελ</lem>
+            </app>
+            <app xml:id="u4.3_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἀπὸ χειρὸς</lem>
+              <rdg wit="#C" n="1">ἐκ χειρός</rdg>
+            </app>
+            <app xml:id="u4.4_ver_Greek">
+              <lem wit="#Tischendorf">Κάϊν τοῦ ἀδελφοῦ αὐτοῦ. καὶ λέγει ὁ θεὸς Μιχαὴλ</lem>
+            </app>
+            <app xml:id="u4.5_ver_Greek">
+              <lem wit="#Tischendorf #A #B">τῷ ἀρχαγγέλῳ· εἰπὲ τῷ</lem>
+              <rdg wit="#C" n="1">τὸν ἀρχάγγελον αὐτοῦ εἰπεῖν τῷ</rdg>
+            </app>
+            <app xml:id="u4.6_ver_Greek">
+              <lem wit="#Tischendorf">Ἀδὰμ</lem>
+            </app>
+            <app xml:id="u4.7_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ὅτι τὸ μυστήριον ὃ οἶδας</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u4.8_ver_Greek">
+              <lem wit="#Tischendorf">μὴ</lem>
+            </app>
+            <app xml:id="u4.9_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἀναγγείλῃς</lem>
+              <rdg wit="#C" n="1">ἀναγγείλοις</rdg>
+            </app>
+            <app xml:id="u4.10_ver_Greek">
+              <lem wit="#Tischendorf #B">Κάϊν</lem>
+              <rdg wit="#C" n="1">καὶ</rdg>
+              <rdg wit="#A" n="2">τῷ Κάϊν</rdg>
+            </app>
+            <app xml:id="u4.11_ver_Greek">
+              <lem wit="#Tischendorf">τῷ υἱῷ σου, ὅτι</lem>
+            </app>
+            <app xml:id="u4.12_ver_Greek">
+              <lem wit="#Tischendorf #B">ὀργῆς υἱός ἐστιν.</lem>
+              <rdg wit="#A" n="1">ὀργίς ἐστιν.</rdg>
+              <rdg wit="#C" n="2">ὀργίσθη ὁ ἀδελφός.</rdg>
+            </app>
+            <app xml:id="u4.13_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἀλλὰ μὴ λυποῦ· δώσω σοι γὰρ</lem>
+              <rdg wit="#B" n="1">μὴ λυποῦ δέ· δώσω σοι</rdg>
+            </app>
+            <app xml:id="u4.14_ver_Greek">
+              <lem wit="#Tischendorf">ἀντ᾽ αὐτοῦ</lem>
+            </app>
+            <app xml:id="u4.15_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἕτερον</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u4.16_ver_Greek">
+              <lem wit="#Tischendorf">υἱόν,</lem>
+            </app>
+            <app xml:id="u4.17_ver_Greek">
+              <lem wit="#Tischendorf #A">οὗτος</lem>
+              <rdg wit="#B" n="1">οὗτος δὲ</rdg>
+              <rdg wit="#C" n="2">ὅστις</rdg>
+            </app>
+            <app xml:id="u4.18_ver_Greek">
+              <lem wit="#Tischendorf">δηλώσει</lem>
+            </app>
+            <app xml:id="u4.19_ver_Greek">
+              <lem wit="#Tischendorf #B #C">σοι</lem>
+              <rdg wit="#A" n="1" type="omission"/>
+            </app>
+            <app xml:id="u4.20_ver_Greek">
+              <lem wit="#Tischendorf">πάντα</lem>
+            </app>
+            <app xml:id="u4.21_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ὅσα ποιήσῃς</lem>
+              <rdg wit="#C" n="1">ὅσα ἂν ποιήσεις</rdg>
+            </app>
+            <app xml:id="u4.22_ver_Greek">
+              <lem wit="#Tischendorf #A">αὐτῷ·</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+              <rdg wit="#C" n="2">αὐτόν·</rdg>
+            </app>
+            <app xml:id="u4.23_ver_Greek">
+              <lem wit="#Tischendorf">σὺ δὲ μὴ εἴπῃς αὐτῷ μηδέν.</lem>
+            </app>
+            <app xml:id="u4.24_ver_Greek">
+              <lem wit="#Tischendorf #A">ταῦτα ὁ θεὸς εἶπεν τῷ ἀγγέλῳ αὐτοῦ, Ἀδὰμ δὲ ἐφύλαξεν</lem>
+              <rdg wit="#C" n="1">ταῦτα ὁ θεὸς εἶπεν τῷ ἀρχαγγέλῳ αὐτοῦ, Ἀδὰμ δὲ ἐφύλαξεν</rdg>
+              <rdg wit="#B" n="2">καὶ ταῦτα πρὸς τὸν Ἀδὰμ λαλήσας ὁ ἀρχάγγελος, ἐφύλαξε</rdg>
+            </app>
+            <app xml:id="u4.25_ver_Greek">
+              <lem wit="#Tischendorf">τὸ ῥῆμα ἐν τῇ καρδίᾳ αὐτοῦ, μετ᾽ αὐτοῦ δὲ καὶ ἡ Εὔα, ἔχοντες τὴν λύπην περὶ Ἄβελ τοῦ υἱοῦ αὐτῶν.</lem>
             </app>
           </ab>
         </div>
         <div type="chapter" n="4" xml:id="AdamEve.ver_Greek.4">
           <head>Chapter 4</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.4.0">
-            <app xml:id="u5_ver_Greek">
-              <lem wit="#Tischendorf">Μετὰ δὲ ταῦτα ἔγνω Ἀδὰμ τὴν γυναῖκα αὐτοῦ, καὶ ἐν γαστρὶ ἔσχεν καὶ ἐγέννησεν τὸν Σήθ. καὶ λέγει ὁ Ἀδὰμ τῇ Εὔᾳ· ἰδοὺ ἐγεννήσαμεν υἱὸν ἀντὶ Ἄβελ, ὃν ἀπέκτεινεν Κάϊν· δώσωμεν δόξαν καὶ θυσίαν τῷ θεῷ.</lem>
+            <app xml:id="u5.1_ver_Greek">
+              <lem wit="#Tischendorf">Μετὰ δὲ ταῦτα ἔγνω</lem>
+            </app>
+            <app xml:id="u5.2_ver_Greek">
+              <lem wit="#Tischendorf #A #B">Ἀδὰμ τὴν γυναῖκα αὐτοῦ,</lem>
+              <rdg wit="#C" n="1">Ἀδὰμ Ἔβαν τὴν γυναῖκα αὐτοῦ,</rdg>
+            </app>
+            <app xml:id="u5.3_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ ἐν γαστρὶ ἔσχεν καὶ ἐγέννησεν</lem>
+              <rdg wit="#B" n="1">καὶ συλλαβοῦσα ἔτεκεν</rdg>
+              <rdg wit="#C" n="2">καὶ ἔτεκεν</rdg>
+            </app>
+            <app xml:id="u5.4_ver_Greek">
+              <lem wit="#Tischendorf">τὸν Σήθ. καὶ λέγει ὁ Ἀδὰμ τῇ Εὔᾳ·</lem>
+            </app>
+            <app xml:id="u5.5_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἰδοὺ ἐγεννήσαμεν</lem>
+              <rdg wit="#B" n="1">Ἰδοὺ γεννήσαντες</rdg>
+            </app>
+            <app xml:id="u5.6_ver_Greek">
+              <lem wit="#Tischendorf">υἱὸν ἀντὶ Ἄβελ, ὃν ἀπέκτεινεν Κάϊν· δώσωμεν δόξαν</lem>
+            </app>
+            <app xml:id="u5.7_ver_Greek">
+              <lem wit="#Tischendorf #A #C">καὶ θυσίαν</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u5.8_ver_Greek">
+              <lem wit="#Tischendorf">τῷ θεῷ.</lem>
             </app>
           </ab>
         </div>
         <div type="chapter" n="5" xml:id="AdamEve.ver_Greek.5">
           <head>Chapter 5</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.5.0">
-            <app xml:id="u6_ver_Greek">
-              <lem wit="#Tischendorf">Ἐποίησεν δὲ Ἀδὰμ υἱοὺς τριάκοντα καὶ θυγατέρας τριάκοντα. καὶ περιπεσὼν εἰς νόσον, καὶ βοήσας φωνῇ μεγάλῃ εἶπεν· ἐλθέτωσαν πρός με οἱ υἱοί μου πάντες, ὅπως ὄψομαι αὐτοὺς πρὶν ἢ ἀποθανεῖν με. καὶ συνήχθησαν πάντες· ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη· καὶ ἦλθον πάντες ἐπὶ τὴν θύραν τοῦ οἴκου ἐν ὧͺ εἰσήρχετο εὔξασθαι τῷ θεῷ. εἶπεν δὲ Σὴθ ὁ υἱὸς αὐτοῦ· πάτερ Ἀδάμ, τί σοί ἐστιν ἡ νόσος; καὶ λέγει· τεκνία μου, πόνος πολὺς συνέχει με. καὶ λέγουσιν· τί ἐστιν πόνος καὶ νόσος;</lem>
+            <app xml:id="u6.1_ver_Greek">
+              <lem wit="#Tischendorf">Ἐποίησεν</lem>
+            </app>
+            <app xml:id="u6.2_ver_Greek">
+              <lem wit="#Tischendorf #A">δὲ</lem>
+              <rdg wit="#B" n="1">οὖν</rdg>
+              <rdg wit="#C" n="2">γὰρ</rdg>
+            </app>
+            <app xml:id="u6.3_ver_Greek">
+              <lem wit="#Tischendorf">Ἀδὰμ</lem>
+            </app>
+            <app xml:id="u6.4_ver_Greek">
+              <lem wit="#Tischendorf #C">υἱοὺς τριάκοντα καὶ θυγατέρας τριάκοντα.</lem>
+              <rdg wit="#A" n="1">υἱοὺς τριάκοντα.</rdg>
+              <rdg wit="#B" n="2">υἱοὺς καὶ θυγατέρας ξ̄.</rdg>
+            </app>
+            <app xml:id="u6.5_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ περιπεσὼν εἰς νόσον, καὶ βοήσας φωνῇ μεγάλῃ εἶπεν·</lem>
+              <rdg wit="#C" n="1">καὶ περιπεσὼν εἰς νόσον μεγάλην, βοήσας εἶπεν·</rdg>
+              <rdg wit="#B" n="2">ἔζησε δὲ Ἀδὰμ ἔτη ϡλ̄· πρὸ δὲ τὸ τέλος αὐτοῦ ὡσηλευτῆς ἐβόησεν φωνὴν μεγάλην λέγων·</rdg>
+            </app>
+            <app xml:id="u6.6_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἐλθέτωσαν πρός με οἱ υἱοί μου πάντες,</lem>
+              <rdg wit="#B" n="1">ἐλθέτωσαν πρός με οἱ ὅλοι παῖδες,</rdg>
+            </app>
+            <app xml:id="u6.7_ver_Greek">
+              <lem wit="#Tischendorf">ὅπως</lem>
+            </app>
+            <app xml:id="u6.8_ver_Greek">
+              <lem wit="#Tischendorf #A">ὄψομαι</lem>
+              <rdg wit="#B #C" n="1">ὄψωμαι</rdg>
+            </app>
+            <app xml:id="u6.9_ver_Greek">
+              <lem wit="#Tischendorf">αὐτοὺς</lem>
+            </app>
+            <app xml:id="u6.10_ver_Greek">
+              <lem wit="#Tischendorf #A">πρὶν ἢ ἀποθανεῖν με.</lem>
+              <rdg wit="#B" n="1">πρὶν ἀποθάνω.</rdg>
+              <rdg wit="#C" n="2">πρὶν ἀποθανοῦμεν. καὶ ἀπέστελλεν υἱὸν αὐτοῦ Σὴθ ἐπὶ πάντας τοῦ λαλῆσαι αὐτοῖς.</rdg>
+            </app>
+            <app xml:id="u6.11_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ συνήχθησαν πάντες· ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη· καὶ ἦλθον πάντες ἐπὶ τὴν θύραν τοῦ οἴκου ἐν ὧͺ εἰσήρχετο εὔξασθαι τῷ θεῷ. εἶπεν δὲ Σὴθ ὁ υἱὸς αὐτοῦ·</lem>
+              <rdg wit="#B" n="1">καὶ συναχθέντων πάντων, ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη, λέγει πρὸς αὐτὸν Σὴθ ὁ υἱὸς αὐτοῦ·</rdg>
+              <rdg wit="#C" n="2">καὶ συνήχθησαν πάντες· ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη· καὶ ἀνελθόντες πάντες ἔμπροσθεν αὐτοῦ ἐν ᾧ εἰσέρχετο προσεύχεσθαι τῷ θεῷ, εἶπεν αὐτῷ ὁ υἱὸς αὐτοῦ ὁ Σήθ·</rdg>
+            </app>
+            <app xml:id="u6.12_ver_Greek">
+              <lem wit="#Tischendorf">πάτερ</lem>
+            </app>
+            <app xml:id="u6.13_ver_Greek">
+              <lem wit="#Tischendorf #A #B">Ἀδάμ,</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u6.14_ver_Greek">
+              <lem wit="#Tischendorf #A #C">τί σοί</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u6.15_ver_Greek">
+              <lem wit="#Tischendorf">ἐστιν</lem>
+            </app>
+            <app xml:id="u6.16_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἡ</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u6.17_ver_Greek">
+              <lem wit="#Tischendorf">νόσος;</lem>
+            </app>
+            <app xml:id="u6.18_ver_Greek">
+              <lem wit="#Tischendorf #A #B">καὶ λέγει·</lem>
+              <rdg wit="#C" n="1">λέγει αὐτῷ ὁ Ἀδάμ·</rdg>
+            </app>
+            <app xml:id="u6.19_ver_Greek">
+              <lem wit="#Tischendorf #A">τεκνία μου,</lem>
+              <rdg wit="#B" n="1">τέκνα μου,</rdg>
+              <rdg wit="#C" n="2" type="omission"/>
+            </app>
+            <app xml:id="u6.20_ver_Greek">
+              <lem wit="#Tischendorf">πόνος πολὺς συνέχει με.</lem>
+            </app>
+            <app xml:id="u6.21_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ λέγουσιν· τί ἐστιν πόνος καὶ νόσος;</lem>
+              <rdg wit="#B" n="1">καὶ λέγουσιν αὐτῷ ἐκεῖνοι· καὶ τί ἐστιν πόνος πάτερ;</rdg>
+              <rdg wit="#C" n="2" type="omission"/>
             </app>
           </ab>
         </div>
         <div type="chapter" n="6" xml:id="AdamEve.ver_Greek.6">
           <head>Chapter 6</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.6.0">
-            <app xml:id="u7_ver_Greek">
-              <lem wit="#Tischendorf">Καὶ ἀποκριθεὶς Σὴθ λέγει αὐτῷ· μὴ ἐμνήσθης, πάτερ, τοῦ παραδείσου ἐξ ὧν ἤσθιες, καὶ ἐλυπήθης ἐπιθυμῆσαι αὐτῶν; ἐὰν οὕτως ἐστίν, ἀνάγγειλόν μοι, καὶ ἐγὼ πορεύσομαι καὶ ἐνέγκω σοι καρπὸν ἀπὸ τοῦ παραδείσου. ἐπιθήσω γὰρ κόπρον ἐπὶ τὴν κεφαλήν μου καὶ κλαύσομαι καὶ προσεύξομαι, καὶ εἰσακούσεταί μου κύριος καὶ ἀποστελεῖ τὸν ἄγγελον αὐτοῦ, καὶ ἐνέγκω σοι ἵνα ἀποπαύσῃ ὁ πόνος ἀπὸ σοῦ. λέγει αὐτῷ ὁ Ἀδάμ· οὐχί, υἱέ μου Σήθ, ἀλλὰ νόσον καὶ πόνον ἔχω. λέγει αὐτῷ Σήθ· καὶ πῶς σοι ἐγένοντο;</lem>
+            <app xml:id="u7.1_ver_Greek">
+              <lem wit="#Tischendorf #A">Καὶ ἀποκριθεὶς Σὴθ λέγει αὐτῷ·</lem>
+              <rdg wit="#B" n="1">Ἀποκριθεὶς οὖν Σὴθ λέγει αὐτῷ·</rdg>
+              <rdg wit="#C" n="2">καὶ λέγει αὐτῷ Σὴθ τῷ περὶ αὐτοῦ·</rdg>
+            </app>
+            <app xml:id="u7.2_ver_Greek">
+              <lem wit="#Tischendorf">μὴ ἐμνήσθης, πάτερ, τοῦ παραδείσου</lem>
+            </app>
+            <app xml:id="u7.3_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἐξ ὧν</lem>
+              <rdg wit="#B" n="1">ἀφ᾽ ὧν</rdg>
+            </app>
+            <app xml:id="u7.4_ver_Greek">
+              <lem wit="#Tischendorf">ἤσθιες, καὶ ἐλυπήθης</lem>
+            </app>
+            <app xml:id="u7.5_ver_Greek">
+              <lem wit="#Tischendorf">ἐπιθυμῆσαι αὐτῶν;</lem>
+              <rdg wit="#A" n="1">ἐπιθυμῆσαι αὐτόν;</rdg>
+              <rdg wit="#B #C" n="2" type="omission"/>
+            </app>
+            <app xml:id="u7.6_ver_Greek">
+              <lem wit="#Tischendorf">ἐὰν οὕτως</lem>
+            </app>
+            <app xml:id="u7.7_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἐστίν,</lem>
+              <rdg wit="#B" n="1">ἔχει,</rdg>
+            </app>
+            <app xml:id="u7.8_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἀνάγγειλόν μοι,</lem>
+              <rdg wit="#B" n="1">ἐρωτῶ σε πάτερ ἀνάγγειλόν μοι,</rdg>
+            </app>
+            <app xml:id="u7.9_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ ἐγὼ</lem>
+              <rdg wit="#C" n="1">κἀγὼ</rdg>
+              <rdg wit="#B" n="2">καὶ</rdg>
+            </app>
+            <app xml:id="u7.10_ver_Greek">
+              <lem wit="#Tischendorf #C">πορεύσομαι</lem>
+              <rdg wit="#A #B" n="1">πορεύομαι</rdg>
+            </app>
+            <app xml:id="u7.11_ver_Greek">
+              <lem wit="#Tischendorf">καὶ ἐνέγκω σοι καρπὸν ἀπὸ τοῦ παραδείσου. ἐπιθήσω γὰρ κόπρον ἐπὶ τὴν κεφαλήν μου καὶ κλαύσομαι καὶ προσεύξομαι, καὶ εἰσακούσεταί μου κύριος καὶ ἀποστελεῖ</lem>
+            </app>
+            <app xml:id="u7.12_ver_Greek">
+              <lem wit="#Tischendorf #A #B">τὸν</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u7.13_ver_Greek">
+              <lem wit="#Tischendorf">ἄγγελον αὐτοῦ, καὶ</lem>
+            </app>
+            <app xml:id="u7.14_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἐνέγκω σοι ἵνα ἀποπαύσῃ ὁ πόνος ἀπὸ σοῦ.</lem>
+              <rdg wit="#B" n="1">ἐνέγκει μοι ἀπὸ τοῦ ξύλου ἐν ᾧ ῥέει τὸ ἔλεος, καὶ ἀναπαύσει ὁ πόνος ἀπὸ σοῦ.</rdg>
+            </app>
+            <app xml:id="u7.15_ver_Greek">
+              <lem wit="#Tischendorf">λέγει αὐτῷ ὁ Ἀδάμ· οὐχί, υἱέ μου Σήθ, ἀλλὰ νόσον καὶ</lem>
+            </app>
+            <app xml:id="u7.16_ver_Greek">
+              <lem wit="#Tischendorf #A #C">πόνον ἔχω.</lem>
+              <rdg wit="#B" n="1">πόνον ἔχω πολύν.</rdg>
+            </app>
+            <app xml:id="u7.17_ver_Greek">
+              <lem wit="#Tischendorf #A">λέγει αὐτῷ Σήθ·</lem>
+              <rdg wit="#C" n="1">καί φησι πρὸς αὐτὸν Σήθ·</rdg>
+              <rdg wit="#B" n="2" type="omission"/>
+            </app>
+            <app xml:id="u7.18_ver_Greek">
+              <lem wit="#Tischendorf">καὶ</lem>
+            </app>
+            <app xml:id="u7.19_ver_Greek">
+              <lem wit="#Tischendorf #A #C">πῶς σοι</lem>
+              <rdg wit="#B" n="1">πόσοι</rdg>
+            </app>
+            <app xml:id="u7.20_ver_Greek">
+              <lem wit="#Tischendorf">ἐγένοντο;</lem>
             </app>
           </ab>
         </div>
         <div type="chapter" n="7" xml:id="AdamEve.ver_Greek.7">
           <head>Chapter 7</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.7.0">
-            <app xml:id="u8_ver_Greek">
-              <lem wit="#Tischendorf">Εἶπεν δὲ αὐτῷ ὁ Ἀδάμ· ὅτε ἐποίησεν ἡμᾶς ὁ θεός, ἐμὲ καὶ τὴν μητέρα ὑμῶν, δι᾽ ἧς καὶ ἀποθνήσκω, ἔδωκεν ἡμῖν πᾶν φυτὸν ἐν τῷ παραδείσῳ, περὶ δὲ ἑνὸς ἐνετείλατο ἡμῖν μὴ ἐσθίειν ἐξ αὐτοῦ, δι᾽ οὗ καὶ ἀποθνήσκωμεν. ἤγγισεν δὲ ἡ ὥρα τῶν ἀγγέλων τῶν φυλασσόντων τὴν μητέρα ὑμῶν τοῦ ἀναβῆναι καὶ προσκυνῆσαι τὸν κύριον· ἔδωκεν δὲ αὐτῇ ὁ ἐχθρὸς καὶ ἔφαγεν ἀπὸ τοῦ ξύλου, ἐγνωκὼς ὅτι οὐκ ἤμην ἐγγὺς αὐτῆς οὔτε οἱ ἅγιοι ἄγγελοι· ἔπειτα ἔδωκεν κἀμοὶ φαγεῖν.</lem>
+            <app xml:id="u8.1_ver_Greek">
+              <lem wit="#Tischendorf">Εἶπεν δὲ</lem>
+            </app>
+            <app xml:id="u8.2_ver_Greek">
+              <lem wit="#Tischendorf #A">αὐτῷ ὁ Ἀδάμ·</lem>
+              <rdg wit="#B" n="1">Ἀδάμ·</rdg>
+              <rdg wit="#C" n="2">Ἀδὰμ πρὸς αὐτόν·</rdg>
+            </app>
+            <app xml:id="u8.3_ver_Greek">
+              <lem wit="#Tischendorf">ὅτε ἐποίησεν ἡμᾶς ὁ θεός, ἐμὲ καὶ τὴν μητέρα ὑμῶν, δι᾽ ἧς καὶ</lem>
+            </app>
+            <app xml:id="u8.4_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἀποθνήσκω,</lem>
+              <rdg wit="#B" n="1">ἀποθνήσκομεν,</rdg>
+            </app>
+            <app xml:id="u8.5_ver_Greek">
+              <lem wit="#Tischendorf #A">ἔδωκεν ἡμῖν πᾶν φυτὸν ἐν τῷ παραδείσῳ,</lem>
+              <rdg wit="#C" n="1">ἔδωκεν ἡμῖν ἐξουσίαν ἐσθίειν ἀπὸ παντὸς ξύλου τοῦ ἐν τῷ παραδείσῳ πλὴν ἑνός,</rdg>
+              <rdg wit="#B" n="2">ἔδωκεν ἡμῖν φυλάσσειν καὶ ἐσθίειν ἀπὸ πάντος φυτοῦ,</rdg>
+            </app>
+            <app xml:id="u8.6_ver_Greek">
+              <lem wit="#Tischendorf #A">περὶ δὲ ἑνὸς ἐνετείλατο ἡμῖν μὴ ἐσθίειν ἐξ αὐτοῦ,</lem>
+              <rdg wit="#B" n="1">περὶ ἑνὸς δὲ ἐνετείλατο μὴ ἐσθίειν ἐξ αὐτοῦ,</rdg>
+              <rdg wit="#C" n="2">ἐκείνου γὰρ τοῦ ἑνὸς καὶ μόνου φυτοῦ παρήγγειλεν ἡμῖν μὴ ἅψασθαι·</rdg>
+            </app>
+            <app xml:id="u8.7_ver_Greek">
+              <lem wit="#Tischendorf #A #B">δι᾽ οὗ καὶ ἀποθνήσκωμεν.</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u8.8_ver_Greek">
+              <lem wit="#Tischendorf #A">ἤγγισεν δὲ ἡ ὥρα τῶν ἀγγέλων τῶν φυλασσόντων τὴν μητέρα ὑμῶν τοῦ ἀναβῆναι καὶ προσκυνῆσαι τὸν κύριον·</lem>
+              <rdg wit="#B" n="1">ἤγγισεν δὲ ἡ ὥρα τῶν ἀγγέλων τῶν φυλασσόντων τὴν μητέρα ὑμῶν τοῦ ἀναβῆναι προσκυνῆσαι τὸν κύριον·</rdg>
+              <rdg wit="#C" n="2">καὶ ὅτε ἐνέβησαν οἱ ἄγγελοι οἱ προσμένοντες μετὰ τῆς μητρὸς ἡμῶν προσκυνῆσαι τὸν κύριον, καθὼς ἦν αὐτοῖς τύπος·</rdg>
+            </app>
+            <app xml:id="u8.9_ver_Greek">
+              <lem wit="#Tischendorf #A">ἔδωκεν δὲ αὐτῇ ὁ ἐχθρὸς καὶ ἔφαγεν ἀπὸ τοῦ ξύλου, ἐγνωκὼς ὅτι οὐκ ἤμην ἐγγὺς αὐτῆς οὔτε οἱ ἅγιοι ἄγγελοι·</lem>
+              <rdg wit="#B" n="1">καὶ ἔδωκεν αὐτῇ ὁ ἐχθρὸς καὶ ἔφαγεν ἀπὸ τοῦ ξύλου οὗ ἐνετείλατο ἡμῖν ὁ θεός, ἐγνωκὼς ὅτι οὐκ ἤμην ἐγγύθεν αὐτῆς·</rdg>
+              <rdg wit="#C" n="2">ἤμην δ᾽ ἐγὼ μακρὰν ἀπ᾽ αὐτῆς. γνοὺς δὲ ὁ ἐχθρὸς ὅτι μόνη ὑπάρχει, δέδωκεν αὐτῇ, καὶ ἔφαγεν ἀπὸ τοῦ ξύλου οὗ παρηγγέλθη μόνον μὴ ἐσθίειν·</rdg>
+            </app>
+            <app xml:id="u8.10_ver_Greek">
+              <lem wit="#Tischendorf">ἔπειτα ἔδωκεν κἀμοὶ φαγεῖν.</lem>
+              <rdg wit="#A" n="1">ἔπειτα ἔδωκεν ἡμῖν φαγεῖν.</rdg>
+              <rdg wit="#B" n="2">ἔπειτα ἔδωκεν κἀμοὶ εἰς φαγεῖν.</rdg>
+              <rdg wit="#C" n="3">κἀκείνη πάλιν μετέδωκεν ἡμῖν, καὶ ἔφαγον.</rdg>
             </app>
           </ab>
         </div>
         <div type="chapter" n="8" xml:id="AdamEve.ver_Greek.8">
           <head>Chapter 8</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.8.0">
-            <app xml:id="u9_ver_Greek">
-              <lem wit="#Tischendorf">Ὅτε δὲ ἐφάγομεν ἀμφότεροι, ὀργίσθη ἡμῖν ὁ θεός. καὶ ἐλθὼν ἐν τῷ παραδείσῳ ὁ δεσπότης ἔθηκεν τὸν θρόνον αὐτοῦ καὶ ἐκάλεσεν φωνῇ φοβερᾷ λέγων· Ἀδάμ, ποῦ εἶ; καὶ ἵνα τί κρύβεσαι ἀπὸ τοῦ προσώπου μου; μὴ δυνήσεται οἰκία τῷ οἰκοδομήσαντι αὐτὴν κρυβῆναι; καὶ λέγει· ἐπειδὴ ἐγκατέλιπες τὴν διαθήκην μου, ὑπήνεγκα τῷ σώματί σου ἑβδομήκοντα πληγάς. πρώτης πόνος πληγῆς ὁ βιασμὸς τῶν ὀφθαλμῶν· δευτέρας πληγῆς τῆς ἀκοῆς ὁ πόνος· καὶ οὕτως καθεξῆς πᾶσαι αἱ πληγαὶ παρακολουθήσουσίν σοι.</lem>
+            <app xml:id="u9.1_ver_Greek">
+              <lem wit="#Tischendorf #A">Ὅτε δὲ ἐφάγομεν ἀμφότεροι, ὀργίσθη ἡμῖν ὁ θεός. καὶ ἐλθὼν ἐν τῷ παραδείσῳ ὁ δεσπότης ἔθηκεν τὸν θρόνον αὐτοῦ καὶ ἐκάλεσεν φωνῇ φοβερᾷ λέγων·</lem>
+              <rdg wit="#B" n="1">Ὅτε δὲ ἐφάγομεν ἀμφότεροι, ὀργίσθη ἡμῖν ὁ θεός. καὶ ἐλθὼν ἐν τῷ παραδείσῳ ὁ δεσπότης ἔθηκεν τὸν θρόνον αὐτοῦ καὶ ἐκάλεσεν ἡμᾶς φωνὴν φοβερὰν λέγων·</rdg>
+              <rdg wit="#C" n="2">καὶ ὀργίσθη ἡμῖν κύριος ὁ θεός· παρουσιασθεὶς ἐν τῷ παραδείσῳ ἐλάλησεν φωνὴν φοβερὰν λέγων·</rdg>
+            </app>
+            <app xml:id="u9.2_ver_Greek">
+              <lem wit="#Tischendorf">Ἀδάμ, ποῦ εἶ;</lem>
+            </app>
+            <app xml:id="u9.3_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ ἵνα τί κρύβεσαι ἀπὸ τοῦ προσώπου μου; μὴ δυνήσεται οἰκία τῷ οἰκοδομήσαντι αὐτὴν κρυβῆναι;</lem>
+              <rdg wit="#B" n="1">καὶ ἵνα τί κρύβησαι ἀπὸ τοῦ προσώπου μου; μὴ δυνήσεται οἰκία τῷ οἰκοδομήσαντι αὐτοῦ κρυβῆναι;</rdg>
+              <rdg wit="#C" n="2">ἐγὼ δὲ δειλιάσας καὶ κρυβηθείς, εἶπεν· ἵνα τί κρύβεσαι ἀπὸ προσώπου μου; μὴ οὖν δυνήσεται κρυβῆναι οἰκία τῷ οἰκοδομήσαντι αὐτήν;</rdg>
+            </app>
+            <app xml:id="u9.4_ver_Greek">
+              <lem wit="#Tischendorf">καὶ λέγει· ἐπειδὴ ἐγκατέλιπες τὴν διαθήκην μου, ὑπήνεγκα τῷ σώματί σου ἑβδομήκοντα πληγάς. πρώτης πόνος πληγῆς ὁ βιασμὸς τῶν ὀφθαλμῶν· δευτέρας πληγῆς τῆς ἀκοῆς ὁ πόνος·</lem>
+              <rdg wit="#A" n="1">καὶ λέγει· ἐπειδὴ ἐγκατέλιπες τὴν διαθήκην μου, ὑπένεγκα τῷ σώματί σου ἑβδομήκοντα πληγάς. πρῶτος πόνος πληγῆς ὁ βιασμὸς τῶν ὀφθαλμῶν· δεύτερον πληγῆς τῆς ἀκοῆς ὁ πόνος·</rdg>
+              <rdg wit="#B" n="2">καὶ λέγει μοι· ἐπειδὴ ἐγκατείλιπας τὴν διαθήκην μου, ὑπένεγκας τῷ σώματί σου ἑβδομήκοντα πληγάς· προστάσο σοι ὀδῶντας καὶ βιασμὸν τῶν ὀφθαλμῶν πονὴν δεύτερον πληγὰς καὶ τῆς ἀκοῆς τὸν πόνον·</rdg>
+              <rdg wit="#C" n="3">ἀλλ᾽ ἐπειδὴ παρέβης τὴν ἐντολήν μου, προσάξω τῷ σώματί σου πληγὰς ο̄· ἀφ᾽ οὗ α´ ὁ πόνος τῶν ὀφθαλμῶν· δευτέρα τῆς ἀκοῆς·</rdg>
+            </app>
+            <app xml:id="u9.5_ver_Greek">
+              <lem wit="#Tischendorf #B">καὶ οὕτως καθεξῆς πᾶσαι αἱ πληγαὶ παρακολουθήσουσίν σοι.</lem>
+              <rdg wit="#A" n="1">καὶ οὕτως καθεξῆς πᾶσαι αἱ πληγαὶ παρακολουθῶσιν.</rdg>
+              <rdg wit="#C" n="2">καὶ καθεξῆς ἕτεραι πληγαὶ τοῦ σώματος.</rdg>
             </app>
           </ab>
         </div>
         <div type="chapter" n="9" xml:id="AdamEve.ver_Greek.9">
           <head>Chapter 9</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.9.0">
-            <app xml:id="u10_ver_Greek">
-              <lem wit="#Tischendorf">Ταῦτα δὲ λέγων ὁ Ἀδὰμ τοῖς υἱοῖς αὐτοῦ ἀνεστέναξεν μεγάλως, καὶ εἶπεν· τί ποιήσω; ἐν μεγάλῃ λύπῃ εἰμί. ἔκλαυσεν δὲ καὶ ἡ Εὔα λέγουσα· κύριέ μου Ἀδάμ, ἀνάστα, δός μοι τὸ ἥμισυ τῆς νόσου σου, καὶ ὑπενέγκω αὐτήν, ὅτι δι᾽ ἐμὲ τοῦτό σοι γέγονεν, δι᾽ ἐμὲ ἐν καμάτοις τυγχάνεις καὶ πόνοις. εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ· ἀνάστα καὶ πορεύου μετὰ τοῦ υἱοῦ ἡμῶν Σὴθ πλησίον τοῦ παραδείσου, καὶ ἐπίθετε γῆν ἐπὶ τὰς κεφαλὰς ὑμῶν καὶ κλαύσατε, δεόμενοι τοῦ θεοῦ ὅπως σπλαγχνισθῇ ἐπ᾽ ἐμέ, καὶ ἀποστείλῃ τὸν ἄγγελον αὐτοῦ εἰς τὸν παράδεισον καὶ δώσῃ μοι ἐκ τοῦ δένδρου ἐν ὧͺ ῥέει τὸ ἔλαιον ἐξ αὐτοῦ, καὶ ἐνέγκῃς μοι, καὶ ἀλείψομαι καὶ ἀναπαύσομαι, καὶ δηλώσω σοι τὸν τρόπον ἐν ὧͺ ἠπατήθημεν τὸ πρότερον.</lem>
+            <app xml:id="u10.1_ver_Greek">
+              <lem wit="#Tischendorf">Ταῦτα</lem>
+            </app>
+            <app xml:id="u10.2_ver_Greek">
+              <lem wit="#Tischendorf #A #B">δὲ</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u10.3_ver_Greek">
+              <lem wit="#Tischendorf #A #B #C">λέγων ὁ Ἀδὰμ τοῖς υἱοῖς αὐτοῦ</lem>
+            </app>
+            <app xml:id="u10.4_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἀνεστέναξεν μεγάλως, καὶ</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u10.5_ver_Greek">
+              <lem wit="#Tischendorf #A #B">εἶπεν·</lem>
+              <rdg wit="#C" n="1">λέγει·</rdg>
+            </app>
+            <app xml:id="u10.6_ver_Greek">
+              <lem wit="#Tischendorf">τί ποιήσω;</lem>
+            </app>
+            <app xml:id="u10.7_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἐν μεγάλῃ λύπῃ εἰμί.</lem>
+              <rdg wit="#B" n="1">ἐν μεγάλῃ ἀνάγκῃ καὶ θλίψει ἡμῖν.</rdg>
+            </app>
+            <app xml:id="u10.8_ver_Greek">
+              <lem wit="#Tischendorf">ἔκλαυσεν δὲ καὶ</lem>
+            </app>
+            <app xml:id="u10.9_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἡ Εὔα λέγουσα·</lem>
+              <rdg wit="#C" n="1">Ἔβα καὶ εἶπεν·</rdg>
+            </app>
+            <app xml:id="u10.10_ver_Greek">
+              <lem wit="#Tischendorf">κύριέ</lem>
+            </app>
+            <app xml:id="u10.11_ver_Greek">
+              <lem wit="#Tischendorf #A #C">μου</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u10.12_ver_Greek">
+              <lem wit="#Tischendorf">Ἀδάμ, ἀνάστα, δός μοι τὸ ἥμισυ</lem>
+            </app>
+            <app xml:id="u10.13_ver_Greek">
+              <lem wit="#Tischendorf #A #B">τῆς νόσου</lem>
+              <rdg wit="#C" n="1">τοῦ πόνου</rdg>
+            </app>
+            <app xml:id="u10.14_ver_Greek">
+              <lem wit="#Tischendorf">σου,</lem>
+            </app>
+            <app xml:id="u10.15_ver_Greek">
+              <lem wit="#Tischendorf">καὶ ὑπενέγκω αὐτήν,</lem>
+              <rdg wit="#A" n="1">καὶ ἐπενέγκω αὐτήν,</rdg>
+              <rdg wit="#C" n="2">καὶ ὑπενέγκω αὐτόν,</rdg>
+              <rdg wit="#B" n="3" type="omission"/>
+            </app>
+            <app xml:id="u10.16_ver_Greek">
+              <lem wit="#Tischendorf">ὅτι δι᾽ ἐμὲ τοῦτό σοι</lem>
+            </app>
+            <app xml:id="u10.17_ver_Greek">
+              <lem wit="#Tischendorf #A #C">γέγονεν,</lem>
+              <rdg wit="#B" n="1">ἐγένετο,</rdg>
+            </app>
+            <app xml:id="u10.18_ver_Greek">
+              <lem wit="#Tischendorf">δι᾽ ἐμὲ</lem>
+            </app>
+            <app xml:id="u10.19_ver_Greek">
+              <lem wit="#Tischendorf #B">ἐν καμάτοις τυγχάνεις καὶ πόνοις.</lem>
+              <rdg wit="#C" n="1">ἐν πόνοις καὶ καμμάτοις τυγχάνεις.</rdg>
+              <rdg wit="#A" n="2">ἐν καμάτοις τυγχάννοις.</rdg>
+            </app>
+            <app xml:id="u10.20_ver_Greek">
+              <lem wit="#Tischendorf">εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ·</lem>
+            </app>
+            <app xml:id="u10.21_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἀνάστα</lem>
+              <rdg wit="#B" n="1">ἀνάστα μόνον</rdg>
+            </app>
+            <app xml:id="u10.22_ver_Greek">
+              <lem wit="#Tischendorf">καὶ πορεύου μετὰ τοῦ υἱοῦ ἡμῶν Σὴθ πλησίον τοῦ παραδείσου, καὶ</lem>
+            </app>
+            <app xml:id="u10.23_ver_Greek">
+              <lem wit="#Tischendorf #A">ἐπίθετε</lem>
+              <rdg wit="#B" n="1">ἐπίθεσθε</rdg>
+              <rdg wit="#C" n="2">ἐπιθήσατε</rdg>
+            </app>
+            <app xml:id="u10.24_ver_Greek">
+              <lem wit="#Tischendorf #B #C">γῆν</lem>
+              <rdg wit="#A" n="1">τὴν γῆν</rdg>
+            </app>
+            <app xml:id="u10.25_ver_Greek">
+              <lem wit="#Tischendorf">ἐπὶ τὰς κεφαλὰς ὑμῶν καὶ</lem>
+            </app>
+            <app xml:id="u10.26_ver_Greek">
+              <lem wit="#Tischendorf #B #C">κλαύσατε,</lem>
+              <rdg wit="#A" n="1">κλαύσεται,</rdg>
+            </app>
+            <app xml:id="u10.27_ver_Greek">
+              <lem wit="#Tischendorf">δεόμενοι</lem>
+            </app>
+            <app xml:id="u10.28_ver_Greek">
+              <lem wit="#Tischendorf #B #C">τοῦ θεοῦ</lem>
+              <rdg wit="#A" n="1">τὸν θεὸν</rdg>
+            </app>
+            <app xml:id="u10.29_ver_Greek">
+              <lem wit="#Tischendorf">ὅπως σπλαγχνισθῇ ἐπ᾽ ἐμέ, καὶ ἀποστείλῃ τὸν ἄγγελον αὐτοῦ εἰς τὸν παράδεισον καὶ</lem>
+            </app>
+            <app xml:id="u10.30_ver_Greek">
+              <lem wit="#Tischendorf #A #B">δώσῃ μοι</lem>
+              <rdg wit="#C" n="1">δώσῃ ἡμῖν</rdg>
+            </app>
+            <app xml:id="u10.31_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ἐκ τοῦ δένδρου</lem>
+              <rdg wit="#B" n="1">ἐκ τὸ δένδρον</rdg>
+            </app>
+            <app xml:id="u10.32_ver_Greek">
+              <lem wit="#Tischendorf #A">ἐν ὧͺ ῥέει τὸ ἔλαιον ἐξ αὐτοῦ,</lem>
+              <rdg wit="#B" n="1">ἐν ᾧ ῥέει τὸ ἔλεος ἐξ αὐτοῦ,</rdg>
+              <rdg wit="#C" n="2">οὗ τὸ ἔλαιον ῥέει ἀπ᾽ αὐτοῦ,</rdg>
+            </app>
+            <app xml:id="u10.33_ver_Greek">
+              <lem wit="#Tischendorf">καὶ ἐνέγκῃς μοι, καὶ</lem>
+            </app>
+            <app xml:id="u10.34_ver_Greek">
+              <lem wit="#Tischendorf">ἀλείψομαι καὶ ἀναπαύσομαι, καὶ δηλώσω σοι τὸν τρόπον ἐν ὧͺ ἠπατήθημεν τὸ πρότερον.</lem>
+              <rdg wit="#A" n="1">ἀλείψομαι καὶ ἀναπαύσομαι, καὶ δηλώσω σοι τὸν τρόπον ἐν ᾧ ὑπατήθημεν τὸ πρότερον.</rdg>
+              <rdg wit="#B" n="2">ἀλείψομαι ἐξ αὐτοῦ καὶ ἀναστήσω με, καὶ δηλώσω σοι τὸν τρόπον ἐν ᾧ ἠπατήθημεν τὸ πρότερον.</rdg>
+              <rdg wit="#C" n="3">ἀλείψομαι καὶ λυτρωθῶ ἐκ τοῦ πόνου.</rdg>
             </app>
           </ab>
         </div>
         <div type="chapter" n="10" xml:id="AdamEve.ver_Greek.10">
           <head>Chapter 10</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.10.0">
-            <app xml:id="u11_ver_Greek">
-              <lem wit="#Tischendorf">Ἐπορεύθη δὲ Σὴθ καὶ ἡ Εὔα εἰς τὰ μέρη τοῦ παραδείσου. καὶ πορευομένων αὐτῶν ἴδεν Εὔα τὸν υἱὸν αὐτῆς καὶ θηρίον πολεμοῦντα αὐτόν. ἔκλαυσεν δὲ Εὔα λέγουσα· οἴμοι οἴμοι, ὅτι ἐὰν ἔλθω εἰς τὴν ἡμέραν τῆς ἀναστάσεως, πάντες οἱ ἁμαρτήσαντες καταράσονταί με, λέγοντες ὅτι οὐκ ἐφύλαξεν ἡ Εὔα τὴν ἐντολὴν τοῦ θεοῦ. ἐβόησεν δὲ ἡ Εὔα πρὸς τὸ θηρίον λέγουσα· ὦ σὺ θηρίον πονηρόν, οὐ φοβήσει τὴν εἰκόνα τοῦ θεοῦ πολεμῆσαι; πῶς ἠνοίγη τὸ στόμα σου; πῶς ἐνίσχυσαν οἱ ὀδόντες σου; πῶς οὐκ ἐμνήσθης τῆς ὑποταγῆς σου, ὅτι πρότερον ὑπετάγης τῇ εἰκόνι τοῦ θεοῦ;</lem>
+            <app xml:id="u11.1_ver_Greek">
+              <lem wit="#Tischendorf #A #B">Ἐπορεύθη</lem>
+              <rdg wit="#C" n="1">Ἐπορεύθησαν</rdg>
+            </app>
+            <app xml:id="u11.2_ver_Greek">
+              <lem wit="#Tischendorf #A">δὲ</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+              <rdg wit="#C" n="2">οὖν</rdg>
+            </app>
+            <app xml:id="u11.3_ver_Greek">
+              <lem wit="#Tischendorf #A #B #C">Σὴθ καὶ ἡ Εὔα εἰς τὰ μέρη τοῦ παραδείσου.</lem>
+            </app>
+            <app xml:id="u11.4_ver_Greek">
+              <lem wit="#Tischendorf #A">καὶ πορευομένων αὐτῶν ἴδεν Εὔα τὸν υἱὸν αὐτῆς καὶ θηρίον πολεμοῦντα αὐτόν. ἔκλαυσεν δὲ Εὔα λέγουσα·</lem>
+              <rdg wit="#B" n="1">πορευομένων δὲ αὐτῶν ἴδεν Εὔα Σὴθ τὸν υἱὸν αὐτῆς θηρίον πολεμοῦντα αὐτόν. καὶ ἔκλαυσεν λέγουσα·</rdg>
+              <rdg wit="#C" n="2">καὶ μακρόθεν θεώρησα ἡ Εὔα τὸν υἱὸν αὐτῆς πολεμούμενον ὑπὸ θηρίου ἔκλαυσεν, καὶ στενάζουσα εἶπεν·</rdg>
+            </app>
+            <app xml:id="u11.5_ver_Greek">
+              <lem wit="#Tischendorf">οἴμοι</lem>
+            </app>
+            <app xml:id="u11.6_ver_Greek">
+              <lem wit="#Tischendorf #A #C">οἴμοι,</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u11.7_ver_Greek">
+              <lem wit="#Tischendorf #A #C">ὅτι ἐὰν</lem>
+              <rdg wit="#B" n="1">ὅτι ἂν</rdg>
+            </app>
+            <app xml:id="u11.8_ver_Greek">
+              <lem wit="#Tischendorf">ἔλθω εἰς τὴν ἡμέραν</lem>
+            </app>
+            <app xml:id="u11.9_ver_Greek">
+              <lem wit="#Tischendorf #A #C">τῆς ἀναστάσεως,</lem>
+              <rdg wit="#B" n="1">τῆς κρίσεως,</rdg>
+            </app>
+            <app xml:id="u11.10_ver_Greek">
+              <lem wit="#Tischendorf">πάντες</lem>
+            </app>
+            <app xml:id="u11.11_ver_Greek">
+              <lem wit="#Tischendorf #A #C">οἱ ἁμαρτήσαντες</lem>
+              <rdg wit="#B" n="1" type="omission"/>
+            </app>
+            <app xml:id="u11.12_ver_Greek">
+              <lem wit="#Tischendorf #A #C">καταράσονταί με,</lem>
+              <rdg wit="#B" n="1">καταράσονταί μοι,</rdg>
+            </app>
+            <app xml:id="u11.13_ver_Greek">
+              <lem wit="#Tischendorf">λέγοντες</lem>
+            </app>
+            <app xml:id="u11.14_ver_Greek">
+              <lem wit="#Tischendorf #A">ὅτι οὐκ ἐφύλαξεν ἡ Εὔα</lem>
+              <rdg wit="#B" n="1">ὅτι ἡ Εὔα οὐκ ἐφύλαξεν</rdg>
+              <rdg wit="#C" n="2">ὅτι οὐκ ἐφύλαξεν Εὔα</rdg>
+            </app>
+            <app xml:id="u11.15_ver_Greek">
+              <lem wit="#Tischendorf">τὴν ἐντολὴν τοῦ θεοῦ.</lem>
+            </app>
+            <app xml:id="u11.16_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἐβόησεν δὲ ἡ Εὔα πρὸς τὸ θηρίον λέγουσα·</lem>
+              <rdg wit="#C" n="1">καὶ ἐλάλησεν πρὸς τὸ θηρίον·</rdg>
+            </app>
+            <app xml:id="u11.17_ver_Greek">
+              <lem wit="#Tischendorf #A">ὦ σὺ</lem>
+              <rdg wit="#B" n="1">ὦ</rdg>
+              <rdg wit="#C" n="2">Οὐαὶ σοί</rdg>
+            </app>
+            <app xml:id="u11.18_ver_Greek">
+              <lem wit="#Tischendorf">θηρίον</lem>
+            </app>
+            <app xml:id="u11.19_ver_Greek">
+              <lem wit="#Tischendorf #A #B">πονηρόν,</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u11.20_ver_Greek">
+              <lem wit="#Tischendorf #A #C">οὐ φοβήσει τὴν εἰκόνα τοῦ θεοῦ πολεμῆσαι;</lem>
+              <rdg wit="#B" n="1">οὐδὲν φοβήσει; τὴν εἰκόνα τοῦ θεοῦ πολεμεῖς;</rdg>
+            </app>
+            <app xml:id="u11.21_ver_Greek">
+              <lem wit="#Tischendorf #A">πῶς ἠνοίγη τὸ στόμα σου; πῶς ἐνίσχυσαν οἱ ὀδόντες σου;</lem>
+              <rdg wit="#C" n="1">πῶς εἰνίκει τὸ στόμα σου;</rdg>
+              <rdg wit="#B" n="2">πῶς ἐνίσχυσεν τὸ στόμα σου;</rdg>
+            </app>
+            <app xml:id="u11.22_ver_Greek">
+              <lem wit="#Tischendorf">πῶς οὐκ ἐμνήσθης</lem>
+            </app>
+            <app xml:id="u11.23_ver_Greek">
+              <lem wit="#Tischendorf #A">τῆς ὑποταγῆς σου, ὅτι πρότερον ὑπετάγης τῇ εἰκόνι τοῦ θεοῦ;</lem>
+              <rdg wit="#C" n="1">τῆς ὑποταγῆς ἧς ὑπετάγης τῇ εἰκόνι τοῦ θεοῦ;</rdg>
+              <rdg wit="#B" n="2">τῆς προτέρας σου ὑπακοῆς, ὅτι πρότερον ἠπάγης τὴν εἰκόναν τοῦ θεοῦ;</rdg>
             </app>
           </ab>
         </div>
         <div type="chapter" n="11" xml:id="AdamEve.ver_Greek.11">
           <head>Chapter 11</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.11.0">
-            <app xml:id="u12_ver_Greek">
-              <lem wit="#Tischendorf">Τότε τὸ θηρίον ἐβόησε λέγον· ὦ Εὔα, οὐ πρὸς ἡμᾶς ἡ πλεονεξία σου οὔτε ὁ κλαυθμός σου, ἀλλὰ πρὸς σέ, ἐπειδὴ ἡ ἀρχὴ τῶν θηρίων ἐκ σοῦ ἐγένετο. πῶς ἠνοίγη τὸ στόμα σου φαγεῖν ἀπὸ τοῦ ξύλου περὶ οὗ ἐνετείλατό σοι ὁ θεὸς μὴ φαγεῖν ἐξ αὐτοῦ; διὰ τοῦτο καὶ ἡμῖν ἡ φύσις μετηλλάγη. νῦν οὖν οὐ δυνήσει ὑπενεγκεῖν, ἐὰν ἀπάρξομαι ἐλέγχειν σε.</lem>
+            <app xml:id="u12.1_ver_Greek">
+              <lem wit="#Tischendorf">Τότε τὸ θηρίον</lem>
+            </app>
+            <app xml:id="u12.2_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἐβόησε</lem>
+              <rdg wit="#C" n="1">ἐβόησε τῇ Εὔᾳ</rdg>
+            </app>
+            <app xml:id="u12.3_ver_Greek">
+              <lem wit="#Tischendorf #C">λέγον·</lem>
+              <rdg wit="#A" n="1">λέγων·</rdg>
+              <rdg wit="#B" n="2" type="omission"/>
+            </app>
+            <app xml:id="u12.4_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ὦ Εὔα,</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u12.5_ver_Greek">
+              <lem wit="#Tischendorf #A #B">οὐ πρὸς ἡμᾶς</lem>
+              <rdg wit="#C" n="1">οὐ παρ᾽ ἡμᾶς</rdg>
+            </app>
+            <app xml:id="u12.6_ver_Greek">
+              <lem wit="#Tischendorf">ἡ πλεονεξία</lem>
+            </app>
+            <app xml:id="u12.7_ver_Greek">
+              <lem wit="#Tischendorf #A #B">σου</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u12.8_ver_Greek">
+              <lem wit="#Tischendorf #B #C">οὔτε</lem>
+              <rdg wit="#A" n="1">οὐδὲ</rdg>
+            </app>
+            <app xml:id="u12.9_ver_Greek">
+              <lem wit="#Tischendorf">ὁ</lem>
+            </app>
+            <app xml:id="u12.10_ver_Greek">
+              <lem wit="#Tischendorf #A">κλαυθμός</lem>
+              <rdg wit="#B #C" n="1">κλαθμός</rdg>
+            </app>
+            <app xml:id="u12.11_ver_Greek">
+              <lem wit="#Tischendorf #A #B">σου,</lem>
+              <rdg wit="#C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u12.12_ver_Greek">
+              <lem wit="#Tischendorf">ἀλλὰ</lem>
+            </app>
+            <app xml:id="u12.13_ver_Greek">
+              <lem wit="#Tischendorf #A #B">πρὸς σέ,</lem>
+              <rdg wit="#C" n="1">παρὰ σοῦ,</rdg>
+            </app>
+            <app xml:id="u12.14_ver_Greek">
+              <lem wit="#Tischendorf">ἐπειδὴ ἡ ἀρχὴ τῶν θηρίων ἐκ σοῦ</lem>
+            </app>
+            <app xml:id="u12.15_ver_Greek">
+              <lem wit="#Tischendorf #A #B">ἐγένετο.</lem>
+              <rdg wit="#C" n="1">γέγονεν.</rdg>
+            </app>
+            <app xml:id="u12.16_ver_Greek">
+              <lem wit="#Tischendorf">πῶς ἠνοίγη τὸ στόμα σου φαγεῖν</lem>
+            </app>
+            <app xml:id="u12.17_ver_Greek">
+              <lem wit="#Tischendorf #B #C">ἀπὸ τοῦ ξύλου</lem>
+              <rdg wit="#A" n="1" type="omission"/>
+            </app>
+            <app xml:id="u12.18_ver_Greek">
+              <lem wit="#Tischendorf #A #B">περὶ οὗ</lem>
+              <rdg wit="#C" n="1">οὗ</rdg>
+            </app>
+            <app xml:id="u12.19_ver_Greek">
+              <lem wit="#Tischendorf">ἐνετείλατό σοι ὁ θεὸς</lem>
+            </app>
+            <app xml:id="u12.20_ver_Greek">
+              <lem wit="#Tischendorf #A">μὴ φαγεῖν ἐξ αὐτοῦ;</lem>
+              <rdg wit="#C" n="1">μὴ ἐσθίειν ἀπ᾽ αὐτοῦ;</rdg>
+              <rdg wit="#B" n="2">μὴ φαγεῖν;</rdg>
+            </app>
+            <app xml:id="u12.21_ver_Greek">
+              <lem wit="#Tischendorf">διὰ τοῦτο καὶ ἡμῖν ἡ φύσις μετηλλάγη.</lem>
+              <rdg wit="#A" n="1">διὰ τοῦτο καὶ ἡμῖν ἡ φύσις μετηλλάγησαν.</rdg>
+              <rdg wit="#C" n="2">διὰ ταύτην σου τὴν παράβασιν ἡ φύσις ἡμῶν μετηλλάγη.</rdg>
+              <rdg wit="#B" n="3" type="omission"/>
+            </app>
+            <app xml:id="u12.22_ver_Greek">
+              <lem wit="#Tischendorf">νῦν οὖν οὐ δυνήσει ὑπενεγκεῖν, ἐὰν ἀπάρξομαι ἐλέγχειν σε.</lem>
+              <rdg wit="#A" n="1">νῦν οὖν οὐ δυνήσει ἐπενεγκεῖν, ἐὰν ἀπάρξομαι ἐλέγχειν σε.</rdg>
+              <rdg wit="#B" n="2">σκοτισθήσει καὶ οὐ δυνήσει ὑπενεγκεῖν· ἐὰν ἀπάρξομαι λέγειν, οὐ δυνάσει βαστάζειν.</rdg>
+              <rdg wit="#C" n="3">ἐὰν ἀπάρξωμαι ἐλέγχειν σε, οὐκ ἰσχύσεις ὑπενεγκεῖν.</rdg>
             </app>
           </ab>
         </div>
         <div type="chapter" n="12" xml:id="AdamEve.ver_Greek.12">
           <head>Chapter 12</head>
           <ab type="verse" n="0" xml:id="AdamEve.ver_Greek.12.0">
-            <app xml:id="u13_ver_Greek">
-              <lem wit="#Tischendorf">Λέγει δὲ ὁ Σὴθ πρὸς τὸ θηρίον· κλεῖσαί σου τὸ στόμα καὶ σίγα, καὶ ἀπόστηθι ἀπὸ τῆς εἰκόνος τοῦ θεοῦ ἕως ἡμέρας τῆς κρίσεως. τότε λέγει τὸ θηρίον τῷ Σήθ· ἰδοὺ ἀφίσταμαι, Σήθ, ἀπὸ τῆς εἰκόνος τοῦ θεοῦ. τότε ἔφυγεν τὸ θηρίον καὶ ἀφῆκεν αὐτὸν πεπληγμένον, καὶ ἐπορεύθη εἰς τὴν σκηνὴν αὐτοῦ.</lem>
+            <app xml:id="u13.1_ver_Greek">
+              <lem wit="#Tischendorf #A #B">Λέγει δὲ</lem>
+              <rdg wit="#C" n="1">τότε λέγει</rdg>
+            </app>
+            <app xml:id="u13.2_ver_Greek">
+              <lem wit="#Tischendorf">ὁ Σὴθ πρὸς τὸ θηρίον· κλεῖσαί</lem>
+            </app>
+            <app xml:id="u13.3_ver_Greek">
+              <lem wit="#Tischendorf #A #B">σου τὸ στόμα</lem>
+              <rdg wit="#C" n="1">τὸ στόμα σου</rdg>
+            </app>
+            <app xml:id="u13.4_ver_Greek">
+              <lem wit="#Tischendorf">καὶ</lem>
+            </app>
+            <app xml:id="u13.5_ver_Greek">
+              <lem wit="#Tischendorf #A #C">σίγα,</lem>
+              <rdg wit="#B" n="1">σιγησάτω,</rdg>
+            </app>
+            <app xml:id="u13.6_ver_Greek">
+              <lem wit="#Tischendorf">καὶ ἀπόστηθι ἀπὸ τῆς εἰκόνος τοῦ θεοῦ</lem>
+            </app>
+            <app xml:id="u13.7_ver_Greek">
+              <lem wit="#Tischendorf #A">ἕως ἡμέρας τῆς κρίσεως. τότε λέγει τὸ θηρίον τῷ Σήθ· ἰδοὺ ἀφίσταμαι, Σήθ, ἀπὸ τῆς εἰκόνος τοῦ θεοῦ.</lem>
+              <rdg wit="#C" n="1">ἕως τῆς ἡμέρας τῆς κρίσεως. καί φησι τὸ θηρίον πρὸς τὸν Σήθ· ἰδοὺ ἀφίσταμαι τῇ εἰκόνι τοῦ θεοῦ.</rdg>
+              <rdg wit="#B" n="2" type="omission"/>
+            </app>
+            <app xml:id="u13.8_ver_Greek">
+              <lem wit="#Tischendorf #A">τότε ἔφυγεν τὸ θηρίον καὶ ἀφῆκεν αὐτὸν πεπληγμένον,</lem>
+              <rdg wit="#B #C" n="1" type="omission"/>
+            </app>
+            <app xml:id="u13.9_ver_Greek">
+              <lem wit="#Tischendorf">καὶ ἐπορεύθη εἰς τὴν</lem>
+            </app>
+            <app xml:id="u13.10_ver_Greek">
+              <lem wit="#Tischendorf #A #B">σκηνὴν</lem>
+              <rdg wit="#C" n="1">κοίτην</rdg>
+            </app>
+            <app xml:id="u13.11_ver_Greek">
+              <lem wit="#Tischendorf">αὐτοῦ.</lem>
             </app>
           </ab>
         </div>

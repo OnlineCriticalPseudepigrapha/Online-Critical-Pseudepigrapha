@@ -10,6 +10,22 @@
         <name>Tischendorf</name>
         <bibliography> C. von Tischendorf, Apocalypses Apocryphae (Leipzig: Mendelssohn, 1866; repr. Hildesheim: Olms, 1966) 1-23</bibliography>
       </ms>
+      <ms abbrev="A" language="Greek" show="yes">
+        <name>A (Venice, Bibl. Marciana, cod. Nanianus LXIII)</name>
+        <bibliography>Codex Venetus Nanianus LXIII, paper, c. 13th century; siglum A in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
+      <ms abbrev="B" language="Greek" show="yes">
+        <name>B (Vienna, cod. Lambecius V CCX)</name>
+        <bibliography>Vienna codex, paper, 13th or 14th century (Lambecius, Catalogus lib. V no. CCX, fol. 310 sqq.); siglum B in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
+      <ms abbrev="C" language="Greek" show="yes">
+        <name>C (Vienna, second codex)</name>
+        <bibliography>Vienna codex, parchment, c. 12th century (Lambecius, Catalogus lib. VIII); siglum C in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
+      <ms abbrev="D" language="Greek" show="yes">
+        <name>D (Milan, Bibl. Ambrosiana, C 237 inf.)</name>
+        <bibliography>Codex Mediolanensis Ambros. C 237 Inf., parchment, c. 11th century, copied only in part by Tischendorf; siglum D in Tischendorf, Apocalypses Apocryphae (1866), Prolegomena p. XI, apparatus pp. 1-23</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="Title">
@@ -21,92 +37,967 @@
       </div>
       <div number="Prologus">
         <div number="0">
-          <unit id="1" group="0" parallel="" linebreak="following">
-            <reading option="0" mss="Tischendorf ">Διήγησις καὶ πολιτεία Ἀδὰμ καὶ Εὔας τῶν πρωτοπλάστων, ἀποκαλυφθεῖσα παρὰ θεοῦ Μωϋσῇ τῷ θεράποντι αὐτοῦ, ὅτε τὰς πλάκας τοῦ νόμου τῆς διαθήκης ἐκ χειρὸς κυρίου ἐδέξατο, διδαχθεὶς ὑπὸ τοῦ ἀρχαγγέλου Μιχαήλ.</reading>
+          <unit id="1.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">Διήγησις καὶ πολιτεία</reading>
+            <reading option="1" mss="B ">Διήγησις τοῦ μεγάλου θεόπτου Μωυσέως περὶ τῆς πολιτείας</reading>
+          </unit>
+          <unit id="1.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ἀδὰμ</reading>
+          </unit>
+          <unit id="1.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">καὶ Εὔας</reading>
+            <reading option="1" mss="B ">καὶ Ἔβας</reading>
+            <reading option="2" mss="D "/>
+          </unit>
+          <unit id="1.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">τῶν πρωτοπλάστων,</reading>
+            <reading option="1" mss="C D "/>
+          </unit>
+          <unit id="1.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B C D ">ἀποκαλυφθεῖσα</reading>
+            <reading option="1" mss="A ">ἀποκαλυφθὲν</reading>
+          </unit>
+          <unit id="1.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B D ">παρὰ</reading>
+            <reading option="1" mss="C ">ὑπὸ</reading>
+          </unit>
+          <unit id="1.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">θεοῦ</reading>
+            <reading option="1" mss="B ">τοῦ θεοῦ</reading>
+          </unit>
+          <unit id="1.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">Μωϋσῇ</reading>
+            <reading option="1" mss="C D ">Μωσῇ</reading>
+            <reading option="2" mss="B "/>
+          </unit>
+          <unit id="1.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">τῷ θεράποντι αὐτοῦ,</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="1.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ὅτε τὰς πλάκας τοῦ νόμου</reading>
+            <reading option="1" mss="C D "/>
+          </unit>
+          <unit id="1.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τῆς διαθήκης</reading>
+            <reading option="1" mss="B "/>
+            <reading option="2" mss="C D "/>
+          </unit>
+          <unit id="1.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἐκ χειρὸς κυρίου ἐδέξατο,</reading>
+            <reading option="1" mss="B ">ἐδέξατο ἐκ χειρὸς αὐτοῦ,</reading>
+            <reading option="2" mss="C D "/>
+          </unit>
+          <unit id="1.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">διδαχθεὶς</reading>
+            <reading option="1" mss="A B D ">διδαχθής</reading>
+            <reading option="2" mss="C ">διδαχθῆσα</reading>
+          </unit>
+          <unit id="1.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B C ">ὑπὸ</reading>
+            <reading option="1" mss="D ">παρὰ</reading>
+          </unit>
+          <unit id="1.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">τοῦ ἀρχαγγέλου</reading>
+            <reading option="1" mss="B ">τοῦ ἀγγέλου</reading>
+          </unit>
+          <unit id="1.16" group="0" parallel="" linebreak="following">
+            <reading option="0" mss="Tischendorf ">Μιχαήλ.</reading>
           </unit>
         </div>
       </div>
       <div number="1">
         <div number="0 ">
-          <unit id="2" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας. Μετὰ τὸ ἐξελθεῖν αὐτοὺς ἐκ τοῦ παραδείσου ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν. καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο, καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς, τὸν Διάφωτον τὸν καλούμενον Κάϊν καὶ τὸν Ἀμιλαβὲς τὸν καλούμενον Ἄβελ.</reading>
+          <unit id="2.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">Αὕτη ἡ διήγησις Ἀδὰμ καὶ Εὔας.</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="2.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Μετὰ τὸ ἐξελθεῖν</reading>
+          </unit>
+          <unit id="2.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C D ">αὐτοὺς ἐκ τοῦ</reading>
+            <reading option="1" mss="B ">τὸν Ἀδὰμ ἀπὸ τοῦ</reading>
+          </unit>
+          <unit id="2.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">παραδείσου</reading>
+          </unit>
+          <unit id="2.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἀνῆλθεν εἰς τὴν ἀνατολήν.</reading>
+            <reading option="1" mss="C ">ἔλαβεν Ἀδὰμ Εὔαν τὴν γυναῖκα αὐτοῦ καὶ ἦλθεν εἰς τὴν ἀνατολήν.</reading>
+            <reading option="2" mss="D ">ἔγνω δὲ Ἀδὰμ τὴν Εὔαν καὶ ἐξῆλθαν πρὸς ἀνατολήν</reading>
+            <reading option="3" mss="B ">ἀπῆλθον δύο ἀμφότεροι κατὰ τὴν ἀνατολήν</reading>
+          </unit>
+          <unit id="2.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">καὶ ἔμεινεν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</reading>
+            <reading option="1" mss="D ">καὶ ἔμειναν ἐκεῖ ἔτη δέκα ὀκτὼ καὶ μῆνας δύο,</reading>
+            <reading option="2" mss="B ">καὶ ἦσαν πενθοῦντες χρόνους λ̄</reading>
+          </unit>
+          <unit id="2.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf C D ">καὶ ἐν γαστρὶ εἴληφεν ἡ Εὔα καὶ ἐγέννησεν δύο υἱούς,</reading>
+            <reading option="1" mss="A ">καὶ ἐν γαστρὶ εἴληφεν Εὔα</reading>
+            <reading option="2" mss="B ">καὶ μετὰ ταῦτα ἐν γαστρὶ εἴληφεν ἡ Ἔβα καὶ ἐγέννησεν υἱοὺς δύο</reading>
+          </unit>
+          <unit id="2.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τὸν Διάφωτον</reading>
+            <reading option="1" mss="B ">ὃν μὲν διάφορον</reading>
+            <reading option="2" mss="C ">τὸν διάφατον</reading>
+            <reading option="3" mss="D ">τὸν ἀδιάφωτον</reading>
+          </unit>
+          <unit id="2.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τὸν καλούμενον Κάϊν</reading>
+            <reading option="1" mss="A ">Κάϊν τὸν καλούμενον</reading>
+            <reading option="2" mss="D ">τὸν λεγόμενον Κάϊν</reading>
+          </unit>
+          <unit id="2.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A D ">καὶ τὸν Ἀμιλαβὲς</reading>
+            <reading option="1" mss="B ">καὶ τόνδε ἀμηλαβές</reading>
+            <reading option="2" mss="C ">καὶ τὸν ἀμιλαβέστατον</reading>
+          </unit>
+          <unit id="2.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τὸν καλούμενον Ἄβελ.</reading>
           </unit>
         </div>
       </div>
       <div number="2">
         <div number="0 ">
-          <unit id="3" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Καὶ μετὰ ταῦτα ἐγένοντο μετὰ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα τῷ κυρίῳ αὐτῆς Ἀδάμ· κύριέ μου, ἴδον ἐγὼ κατ᾽ ὄναρ τῇ νυκτὶ ταύτῃ τὸ αἷμα τοῦ υἱοῦ μου Ἀμιλαβὲς τοῦ ἐπιλεγομένου Ἄβελ βαλλόμενον εἰς τὸ στόμα Κάϊν τοῦ ἀδελφοῦ αὐτοῦ, καὶ ἔπιεν αὐτὸ ἀνελεημόνως. παρεκάλει δὲ αὐτὸν συγχωρῆσαι αὐτῷ ὀλίγον ἐξ αὐτοῦ, αὐτὸς δὲ οὐκ ἤκουσεν αὐτοῦ, ἀλλὰ ὅλον κατέπιεν αὐτό· καὶ οὐκ ἔμεινεν ἐπὶ τὴν κοιλίαν αὐτοῦ, ἀλλ᾽ ἐξῆλθεν ἐκ τοῦ στόματος αὐτοῦ. εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ· ἀναστάντες πορευθῶμεν καὶ ἴδωμεν τί ἐστιν τὸ γεγονὸς αὐτοῖς, μή ποτε πολεμεῖ ὁ ἐχθρός τι πρὸς αὐτούς. </reading>
+          <unit id="3.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">Καὶ μετὰ ταῦτα ἐγένοντο μετὰ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα</reading>
+            <reading option="1" mss="C ">Καὶ μετὰ ταῦτα ἐγένετο μετ᾽ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα</reading>
+            <reading option="2" mss="D ">Καὶ μετὰ ταῦτα ἐγένοντο μετ᾽ ἀλλήλων Ἀδὰμ καὶ Εὔα· κοιμωμένων δὲ αὐτῶν εἶπεν Εὔα</reading>
+            <reading option="3" mss="B ">Μετὰ ταῦτα οὖν κοιμωμένων ἀπ᾽ ἀλλήλων ἐλάλησεν Ἔβα</reading>
+          </unit>
+          <unit id="3.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τῷ κυρίῳ αὐτῆς Ἀδάμ· κύριέ μου, ἴδον ἐγὼ κατ᾽ ὄναρ τῇ νυκτὶ ταύτῃ</reading>
+          </unit>
+          <unit id="3.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">τὸ αἷμα</reading>
+            <reading option="1" mss="B ">βαλόμενον τὸ αἷμα</reading>
+          </unit>
+          <unit id="3.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τοῦ υἱοῦ μου</reading>
+            <reading option="1" mss="B C ">τοῦ υἱοῦ ἡμῶν</reading>
+          </unit>
+          <unit id="3.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ἀμιλαβὲς</reading>
+          </unit>
+          <unit id="3.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">τοῦ ἐπιλεγομένου</reading>
+            <reading option="1" mss="B ">τοῦ ἐπικαλουμένου</reading>
+          </unit>
+          <unit id="3.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">Ἄβελ</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="3.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">βαλλόμενον</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="3.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">εἰς τὸ στόμα Κάϊν τοῦ ἀδελφοῦ αὐτοῦ,</reading>
+          </unit>
+          <unit id="3.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ ἔπιεν αὐτὸ</reading>
+            <reading option="1" mss="B ">καὶ ἔπινε τὸ αἷμα αὐτοῦ</reading>
+            <reading option="2" mss="C "/>
+          </unit>
+          <unit id="3.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἀνελεημόνως. παρεκάλει δὲ αὐτὸν</reading>
+          </unit>
+          <unit id="3.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">συγχωρῆσαι</reading>
+            <reading option="1" mss="B ">σπλαγχνισθῆναι καὶ συγχωρῆσαι</reading>
+          </unit>
+          <unit id="3.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">αὐτῷ</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="3.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὀλίγον ἐξ αὐτοῦ, αὐτὸς δὲ οὐκ</reading>
+          </unit>
+          <unit id="3.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἤκουσεν αὐτοῦ,</reading>
+            <reading option="1" mss="C ">εἰσήκουσεν αὐτοῦ,</reading>
+            <reading option="2" mss="B ">ἤκουεν αὐτόν,</reading>
+          </unit>
+          <unit id="3.16" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἀλλὰ ὅλον κατέπιεν αὐτό· καὶ οὐκ ἔμεινεν ἐπὶ τὴν κοιλίαν αὐτοῦ, ἀλλ᾽ ἐξῆλθεν ἐκ τοῦ στόματος αὐτοῦ.</reading>
+            <reading option="1" mss="B ">ἀλλ᾽ ὅλον αὐτὸ κατέπινεν ἀνελεημόνως, ὥστε οὐδὲ ἐχωρεύθη ἐν τῇ κοιλίᾳ αὐτοῦ, ἀλλὰ καὶ ἐξῆλθεν ἔξω τοῦ στόματος αὐτοῦ.</reading>
+          </unit>
+          <unit id="3.17" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ·</reading>
+            <reading option="1" mss="B ">εἶπεν οὖν Ἀδὰμ</reading>
+          </unit>
+          <unit id="3.18" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἀναστάντες</reading>
+            <reading option="1" mss="C ">ἀναστάντες δὲ</reading>
+          </unit>
+          <unit id="3.19" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πορευθῶμεν καὶ ἴδωμεν</reading>
+          </unit>
+          <unit id="3.20" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τί ἐστιν τὸ γεγονὸς αὐτοῖς,</reading>
+            <reading option="1" mss="B ">τί γέγονεν ἐπ᾽ αὐτοῖς,</reading>
+            <reading option="2" mss="C ">τί ἐστιν τὸ ὅραμα τοῦτο περὶ τῶν υἱῶν ἡμῶν,</reading>
+          </unit>
+          <unit id="3.21" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">μή ποτε</reading>
+            <reading option="1" mss="B ">μήπως</reading>
+          </unit>
+          <unit id="3.22" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B ">πολεμεῖ</reading>
+            <reading option="1" mss="A ">πολεμῇ</reading>
+            <reading option="2" mss="C ">ἐλθὼν πολεμεῖ</reading>
+          </unit>
+          <unit id="3.23" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὁ ἐχθρός</reading>
+          </unit>
+          <unit id="3.24" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τι</reading>
+            <reading option="1" mss="B C "/>
+          </unit>
+          <unit id="3.25" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">πρὸς</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="3.26" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">αὐτούς.</reading>
           </unit>
         </div>
       </div>
       <div number="3">
         <div number="0 ">
-          <unit id="4" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Πορευθέντες δὲ ἀμφότεροι εὗρον πεφονευμένον τὸν Ἄβελ ἀπὸ χειρὸς Κάϊν τοῦ ἀδελφοῦ αὐτοῦ. καὶ λέγει ὁ θεὸς Μιχαὴλ τῷ ἀρχαγγέλῳ· εἰπὲ τῷ Ἀδὰμ ὅτι τὸ μυστήριον ὃ οἶδας μὴ ἀναγγείλῃς Κάϊν τῷ υἱῷ σου, ὅτι ὀργῆς υἱός ἐστιν. ἀλλὰ μὴ λυποῦ· δώσω σοι γὰρ ἀντ᾽ αὐτοῦ ἕτερον υἱόν, οὗτος δηλώσει σοι πάντα ὅσα ποιήσῃς αὐτῷ· σὺ δὲ μὴ εἴπῃς αὐτῷ μηδέν. ταῦτα ὁ θεὸς εἶπεν τῷ ἀγγέλῳ αὐτοῦ, Ἀδὰμ δὲ ἐφύλαξεν τὸ ῥῆμα ἐν τῇ καρδίᾳ αὐτοῦ, μετ᾽ αὐτοῦ δὲ καὶ ἡ Εὔα, ἔχοντες τὴν λύπην περὶ Ἄβελ τοῦ υἱοῦ αὐτῶν. </reading>
+          <unit id="4.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">Πορευθέντες δὲ ἀμφότεροι εὗρον</reading>
+            <reading option="1" mss="B ">Καὶ πορευθέντες ἀμφότεροι καὶ εὗρον</reading>
+          </unit>
+          <unit id="4.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πεφονευμένον τὸν Ἄβελ</reading>
+          </unit>
+          <unit id="4.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἀπὸ χειρὸς</reading>
+            <reading option="1" mss="C ">ἐκ χειρός</reading>
+          </unit>
+          <unit id="4.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Κάϊν τοῦ ἀδελφοῦ αὐτοῦ. καὶ λέγει ὁ θεὸς Μιχαὴλ</reading>
+          </unit>
+          <unit id="4.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">τῷ ἀρχαγγέλῳ· εἰπὲ τῷ</reading>
+            <reading option="1" mss="C ">τὸν ἀρχάγγελον αὐτοῦ εἰπεῖν τῷ</reading>
+          </unit>
+          <unit id="4.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ἀδὰμ</reading>
+          </unit>
+          <unit id="4.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ὅτι τὸ μυστήριον ὃ οἶδας</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="4.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">μὴ</reading>
+          </unit>
+          <unit id="4.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἀναγγείλῃς</reading>
+            <reading option="1" mss="C ">ἀναγγείλοις</reading>
+          </unit>
+          <unit id="4.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B ">Κάϊν</reading>
+            <reading option="1" mss="C ">καὶ</reading>
+            <reading option="2" mss="A ">τῷ Κάϊν</reading>
+          </unit>
+          <unit id="4.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τῷ υἱῷ σου, ὅτι</reading>
+          </unit>
+          <unit id="4.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B ">ὀργῆς υἱός ἐστιν.</reading>
+            <reading option="1" mss="A ">ὀργίς ἐστιν.</reading>
+            <reading option="2" mss="C ">ὀργίσθη ὁ ἀδελφός.</reading>
+          </unit>
+          <unit id="4.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἀλλὰ μὴ λυποῦ· δώσω σοι γὰρ</reading>
+            <reading option="1" mss="B ">μὴ λυποῦ δέ· δώσω σοι</reading>
+          </unit>
+          <unit id="4.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἀντ᾽ αὐτοῦ</reading>
+          </unit>
+          <unit id="4.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἕτερον</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="4.16" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">υἱόν,</reading>
+          </unit>
+          <unit id="4.17" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">οὗτος</reading>
+            <reading option="1" mss="B ">οὗτος δὲ</reading>
+            <reading option="2" mss="C ">ὅστις</reading>
+          </unit>
+          <unit id="4.18" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">δηλώσει</reading>
+          </unit>
+          <unit id="4.19" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B C ">σοι</reading>
+            <reading option="1" mss="A "/>
+          </unit>
+          <unit id="4.20" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πάντα</reading>
+          </unit>
+          <unit id="4.21" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ὅσα ποιήσῃς</reading>
+            <reading option="1" mss="C ">ὅσα ἂν ποιήσεις</reading>
+          </unit>
+          <unit id="4.22" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">αὐτῷ·</reading>
+            <reading option="1" mss="B "/>
+            <reading option="2" mss="C ">αὐτόν·</reading>
+          </unit>
+          <unit id="4.23" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">σὺ δὲ μὴ εἴπῃς αὐτῷ μηδέν.</reading>
+          </unit>
+          <unit id="4.24" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ταῦτα ὁ θεὸς εἶπεν τῷ ἀγγέλῳ αὐτοῦ, Ἀδὰμ δὲ ἐφύλαξεν</reading>
+            <reading option="1" mss="C ">ταῦτα ὁ θεὸς εἶπεν τῷ ἀρχαγγέλῳ αὐτοῦ, Ἀδὰμ δὲ ἐφύλαξεν</reading>
+            <reading option="2" mss="B ">καὶ ταῦτα πρὸς τὸν Ἀδὰμ λαλήσας ὁ ἀρχάγγελος, ἐφύλαξε</reading>
+          </unit>
+          <unit id="4.25" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τὸ ῥῆμα ἐν τῇ καρδίᾳ αὐτοῦ, μετ᾽ αὐτοῦ δὲ καὶ ἡ Εὔα, ἔχοντες τὴν λύπην περὶ Ἄβελ τοῦ υἱοῦ αὐτῶν.</reading>
           </unit>
         </div>
       </div>
       <div number="4">
         <div number="0 ">
-          <unit id="5" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Μετὰ δὲ ταῦτα ἔγνω Ἀδὰμ τὴν γυναῖκα αὐτοῦ, καὶ ἐν γαστρὶ ἔσχεν καὶ ἐγέννησεν τὸν Σήθ. καὶ λέγει ὁ Ἀδὰμ τῇ Εὔᾳ· ἰδοὺ ἐγεννήσαμεν υἱὸν ἀντὶ Ἄβελ, ὃν ἀπέκτεινεν Κάϊν· δώσωμεν δόξαν καὶ θυσίαν τῷ θεῷ.</reading>
+          <unit id="5.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Μετὰ δὲ ταῦτα ἔγνω</reading>
+          </unit>
+          <unit id="5.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">Ἀδὰμ τὴν γυναῖκα αὐτοῦ,</reading>
+            <reading option="1" mss="C ">Ἀδὰμ Ἔβαν τὴν γυναῖκα αὐτοῦ,</reading>
+          </unit>
+          <unit id="5.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ ἐν γαστρὶ ἔσχεν καὶ ἐγέννησεν</reading>
+            <reading option="1" mss="B ">καὶ συλλαβοῦσα ἔτεκεν</reading>
+            <reading option="2" mss="C ">καὶ ἔτεκεν</reading>
+          </unit>
+          <unit id="5.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τὸν Σήθ. καὶ λέγει ὁ Ἀδὰμ τῇ Εὔᾳ·</reading>
+          </unit>
+          <unit id="5.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἰδοὺ ἐγεννήσαμεν</reading>
+            <reading option="1" mss="B ">Ἰδοὺ γεννήσαντες</reading>
+          </unit>
+          <unit id="5.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">υἱὸν ἀντὶ Ἄβελ, ὃν ἀπέκτεινεν Κάϊν· δώσωμεν δόξαν</reading>
+          </unit>
+          <unit id="5.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">καὶ θυσίαν</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="5.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τῷ θεῷ.</reading>
           </unit>
         </div>
       </div>
       <div number="5">
         <div number="0 ">
-          <unit id="6" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Ἐποίησεν δὲ Ἀδὰμ υἱοὺς τριάκοντα καὶ θυγατέρας τριάκοντα. καὶ περιπεσὼν εἰς νόσον, καὶ βοήσας φωνῇ μεγάλῃ εἶπεν· ἐλθέτωσαν πρός με οἱ υἱοί μου πάντες, ὅπως ὄψομαι αὐτοὺς πρὶν ἢ ἀποθανεῖν με. καὶ συνήχθησαν πάντες· ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη· καὶ ἦλθον πάντες ἐπὶ τὴν θύραν τοῦ οἴκου ἐν ὧͺ εἰσήρχετο εὔξασθαι τῷ θεῷ. εἶπεν δὲ Σὴθ ὁ υἱὸς αὐτοῦ· πάτερ Ἀδάμ, τί σοί ἐστιν ἡ νόσος; καὶ λέγει· τεκνία μου, πόνος πολὺς συνέχει με. καὶ λέγουσιν· τί ἐστιν πόνος καὶ νόσος; </reading>
+          <unit id="6.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ἐποίησεν</reading>
+          </unit>
+          <unit id="6.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">δὲ</reading>
+            <reading option="1" mss="B ">οὖν</reading>
+            <reading option="2" mss="C ">γὰρ</reading>
+          </unit>
+          <unit id="6.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ἀδὰμ</reading>
+          </unit>
+          <unit id="6.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf C ">υἱοὺς τριάκοντα καὶ θυγατέρας τριάκοντα.</reading>
+            <reading option="1" mss="A ">υἱοὺς τριάκοντα.</reading>
+            <reading option="2" mss="B ">υἱοὺς καὶ θυγατέρας ξ̄.</reading>
+          </unit>
+          <unit id="6.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ περιπεσὼν εἰς νόσον, καὶ βοήσας φωνῇ μεγάλῃ εἶπεν·</reading>
+            <reading option="1" mss="C ">καὶ περιπεσὼν εἰς νόσον μεγάλην, βοήσας εἶπεν·</reading>
+            <reading option="2" mss="B ">ἔζησε δὲ Ἀδὰμ ἔτη ϡλ̄· πρὸ δὲ τὸ τέλος αὐτοῦ ὡσηλευτῆς ἐβόησεν φωνὴν μεγάλην λέγων·</reading>
+          </unit>
+          <unit id="6.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἐλθέτωσαν πρός με οἱ υἱοί μου πάντες,</reading>
+            <reading option="1" mss="B ">ἐλθέτωσαν πρός με οἱ ὅλοι παῖδες,</reading>
+          </unit>
+          <unit id="6.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὅπως</reading>
+          </unit>
+          <unit id="6.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ὄψομαι</reading>
+            <reading option="1" mss="B C ">ὄψωμαι</reading>
+          </unit>
+          <unit id="6.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">αὐτοὺς</reading>
+          </unit>
+          <unit id="6.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">πρὶν ἢ ἀποθανεῖν με.</reading>
+            <reading option="1" mss="B ">πρὶν ἀποθάνω.</reading>
+            <reading option="2" mss="C ">πρὶν ἀποθανοῦμεν. καὶ ἀπέστελλεν υἱὸν αὐτοῦ Σὴθ ἐπὶ πάντας τοῦ λαλῆσαι αὐτοῖς.</reading>
+          </unit>
+          <unit id="6.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ συνήχθησαν πάντες· ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη· καὶ ἦλθον πάντες ἐπὶ τὴν θύραν τοῦ οἴκου ἐν ὧͺ εἰσήρχετο εὔξασθαι τῷ θεῷ. εἶπεν δὲ Σὴθ ὁ υἱὸς αὐτοῦ·</reading>
+            <reading option="1" mss="B ">καὶ συναχθέντων πάντων, ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη, λέγει πρὸς αὐτὸν Σὴθ ὁ υἱὸς αὐτοῦ·</reading>
+            <reading option="2" mss="C ">καὶ συνήχθησαν πάντες· ἦν γὰρ οἰκισθεῖσα ἡ γῆ εἰς τρία μέρη· καὶ ἀνελθόντες πάντες ἔμπροσθεν αὐτοῦ ἐν ᾧ εἰσέρχετο προσεύχεσθαι τῷ θεῷ, εἶπεν αὐτῷ ὁ υἱὸς αὐτοῦ ὁ Σήθ·</reading>
+          </unit>
+          <unit id="6.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πάτερ</reading>
+          </unit>
+          <unit id="6.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">Ἀδάμ,</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="6.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">τί σοί</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="6.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἐστιν</reading>
+          </unit>
+          <unit id="6.16" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἡ</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="6.17" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">νόσος;</reading>
+          </unit>
+          <unit id="6.18" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">καὶ λέγει·</reading>
+            <reading option="1" mss="C ">λέγει αὐτῷ ὁ Ἀδάμ·</reading>
+          </unit>
+          <unit id="6.19" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τεκνία μου,</reading>
+            <reading option="1" mss="B ">τέκνα μου,</reading>
+            <reading option="2" mss="C "/>
+          </unit>
+          <unit id="6.20" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πόνος πολὺς συνέχει με.</reading>
+          </unit>
+          <unit id="6.21" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ λέγουσιν· τί ἐστιν πόνος καὶ νόσος;</reading>
+            <reading option="1" mss="B ">καὶ λέγουσιν αὐτῷ ἐκεῖνοι· καὶ τί ἐστιν πόνος πάτερ;</reading>
+            <reading option="2" mss="C "/>
           </unit>
         </div>
       </div>
       <div number="6">
         <div number="0 ">
-          <unit id="7" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Καὶ ἀποκριθεὶς Σὴθ λέγει αὐτῷ· μὴ ἐμνήσθης, πάτερ, τοῦ παραδείσου ἐξ ὧν ἤσθιες, καὶ ἐλυπήθης ἐπιθυμῆσαι αὐτῶν; ἐὰν οὕτως ἐστίν, ἀνάγγειλόν μοι, καὶ ἐγὼ πορεύσομαι καὶ ἐνέγκω σοι καρπὸν ἀπὸ τοῦ παραδείσου. ἐπιθήσω γὰρ κόπρον ἐπὶ τὴν κεφαλήν μου καὶ κλαύσομαι καὶ προσεύξομαι, καὶ εἰσακούσεταί μου κύριος καὶ ἀποστελεῖ τὸν ἄγγελον αὐτοῦ, καὶ ἐνέγκω σοι ἵνα ἀποπαύσῃ ὁ πόνος ἀπὸ σοῦ. λέγει αὐτῷ ὁ Ἀδάμ· οὐχί, υἱέ μου Σήθ, ἀλλὰ νόσον καὶ πόνον ἔχω. λέγει αὐτῷ Σήθ· καὶ πῶς σοι ἐγένοντο; </reading>
+          <unit id="7.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">Καὶ ἀποκριθεὶς Σὴθ λέγει αὐτῷ·</reading>
+            <reading option="1" mss="B ">Ἀποκριθεὶς οὖν Σὴθ λέγει αὐτῷ·</reading>
+            <reading option="2" mss="C ">καὶ λέγει αὐτῷ Σὴθ τῷ περὶ αὐτοῦ·</reading>
+          </unit>
+          <unit id="7.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">μὴ ἐμνήσθης, πάτερ, τοῦ παραδείσου</reading>
+          </unit>
+          <unit id="7.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἐξ ὧν</reading>
+            <reading option="1" mss="B ">ἀφ᾽ ὧν</reading>
+          </unit>
+          <unit id="7.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἤσθιες, καὶ ἐλυπήθης</reading>
+          </unit>
+          <unit id="7.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἐπιθυμῆσαι αὐτῶν;</reading>
+            <reading option="1" mss="A ">ἐπιθυμῆσαι αὐτόν;</reading>
+            <reading option="2" mss="B C "/>
+          </unit>
+          <unit id="7.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἐὰν οὕτως</reading>
+          </unit>
+          <unit id="7.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἐστίν,</reading>
+            <reading option="1" mss="B ">ἔχει,</reading>
+          </unit>
+          <unit id="7.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἀνάγγειλόν μοι,</reading>
+            <reading option="1" mss="B ">ἐρωτῶ σε πάτερ ἀνάγγειλόν μοι,</reading>
+          </unit>
+          <unit id="7.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ ἐγὼ</reading>
+            <reading option="1" mss="C ">κἀγὼ</reading>
+            <reading option="2" mss="B ">καὶ</reading>
+          </unit>
+          <unit id="7.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf C ">πορεύσομαι</reading>
+            <reading option="1" mss="A B ">πορεύομαι</reading>
+          </unit>
+          <unit id="7.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ ἐνέγκω σοι καρπὸν ἀπὸ τοῦ παραδείσου. ἐπιθήσω γὰρ κόπρον ἐπὶ τὴν κεφαλήν μου καὶ κλαύσομαι καὶ προσεύξομαι, καὶ εἰσακούσεταί μου κύριος καὶ ἀποστελεῖ</reading>
+          </unit>
+          <unit id="7.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">τὸν</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="7.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἄγγελον αὐτοῦ, καὶ</reading>
+          </unit>
+          <unit id="7.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἐνέγκω σοι ἵνα ἀποπαύσῃ ὁ πόνος ἀπὸ σοῦ.</reading>
+            <reading option="1" mss="B ">ἐνέγκει μοι ἀπὸ τοῦ ξύλου ἐν ᾧ ῥέει τὸ ἔλεος, καὶ ἀναπαύσει ὁ πόνος ἀπὸ σοῦ.</reading>
+          </unit>
+          <unit id="7.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">λέγει αὐτῷ ὁ Ἀδάμ· οὐχί, υἱέ μου Σήθ, ἀλλὰ νόσον καὶ</reading>
+          </unit>
+          <unit id="7.16" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">πόνον ἔχω.</reading>
+            <reading option="1" mss="B ">πόνον ἔχω πολύν.</reading>
+          </unit>
+          <unit id="7.17" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">λέγει αὐτῷ Σήθ·</reading>
+            <reading option="1" mss="C ">καί φησι πρὸς αὐτὸν Σήθ·</reading>
+            <reading option="2" mss="B "/>
+          </unit>
+          <unit id="7.18" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ</reading>
+          </unit>
+          <unit id="7.19" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">πῶς σοι</reading>
+            <reading option="1" mss="B ">πόσοι</reading>
+          </unit>
+          <unit id="7.20" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἐγένοντο;</reading>
           </unit>
         </div>
       </div>
       <div number="7">
         <div number="0 ">
-          <unit id="8" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Εἶπεν δὲ αὐτῷ ὁ Ἀδάμ· ὅτε ἐποίησεν ἡμᾶς ὁ θεός, ἐμὲ καὶ τὴν μητέρα ὑμῶν, δι᾽ ἧς καὶ ἀποθνήσκω, ἔδωκεν ἡμῖν πᾶν φυτὸν ἐν τῷ παραδείσῳ, περὶ δὲ ἑνὸς ἐνετείλατο ἡμῖν μὴ ἐσθίειν ἐξ αὐτοῦ, δι᾽ οὗ καὶ ἀποθνήσκωμεν. ἤγγισεν δὲ ἡ ὥρα τῶν ἀγγέλων τῶν φυλασσόντων τὴν μητέρα ὑμῶν τοῦ ἀναβῆναι καὶ προσκυνῆσαι τὸν κύριον· ἔδωκεν δὲ αὐτῇ ὁ ἐχθρὸς καὶ ἔφαγεν ἀπὸ τοῦ ξύλου, ἐγνωκὼς ὅτι οὐκ ἤμην ἐγγὺς αὐτῆς οὔτε οἱ ἅγιοι ἄγγελοι· ἔπειτα ἔδωκεν κἀμοὶ φαγεῖν. </reading>
+          <unit id="8.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Εἶπεν δὲ</reading>
+          </unit>
+          <unit id="8.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">αὐτῷ ὁ Ἀδάμ·</reading>
+            <reading option="1" mss="B ">Ἀδάμ·</reading>
+            <reading option="2" mss="C ">Ἀδὰμ πρὸς αὐτόν·</reading>
+          </unit>
+          <unit id="8.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὅτε ἐποίησεν ἡμᾶς ὁ θεός, ἐμὲ καὶ τὴν μητέρα ὑμῶν, δι᾽ ἧς καὶ</reading>
+          </unit>
+          <unit id="8.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἀποθνήσκω,</reading>
+            <reading option="1" mss="B ">ἀποθνήσκομεν,</reading>
+          </unit>
+          <unit id="8.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἔδωκεν ἡμῖν πᾶν φυτὸν ἐν τῷ παραδείσῳ,</reading>
+            <reading option="1" mss="C ">ἔδωκεν ἡμῖν ἐξουσίαν ἐσθίειν ἀπὸ παντὸς ξύλου τοῦ ἐν τῷ παραδείσῳ πλὴν ἑνός,</reading>
+            <reading option="2" mss="B ">ἔδωκεν ἡμῖν φυλάσσειν καὶ ἐσθίειν ἀπὸ πάντος φυτοῦ,</reading>
+          </unit>
+          <unit id="8.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">περὶ δὲ ἑνὸς ἐνετείλατο ἡμῖν μὴ ἐσθίειν ἐξ αὐτοῦ,</reading>
+            <reading option="1" mss="B ">περὶ ἑνὸς δὲ ἐνετείλατο μὴ ἐσθίειν ἐξ αὐτοῦ,</reading>
+            <reading option="2" mss="C ">ἐκείνου γὰρ τοῦ ἑνὸς καὶ μόνου φυτοῦ παρήγγειλεν ἡμῖν μὴ ἅψασθαι·</reading>
+          </unit>
+          <unit id="8.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">δι᾽ οὗ καὶ ἀποθνήσκωμεν.</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="8.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἤγγισεν δὲ ἡ ὥρα τῶν ἀγγέλων τῶν φυλασσόντων τὴν μητέρα ὑμῶν τοῦ ἀναβῆναι καὶ προσκυνῆσαι τὸν κύριον·</reading>
+            <reading option="1" mss="B ">ἤγγισεν δὲ ἡ ὥρα τῶν ἀγγέλων τῶν φυλασσόντων τὴν μητέρα ὑμῶν τοῦ ἀναβῆναι προσκυνῆσαι τὸν κύριον·</reading>
+            <reading option="2" mss="C ">καὶ ὅτε ἐνέβησαν οἱ ἄγγελοι οἱ προσμένοντες μετὰ τῆς μητρὸς ἡμῶν προσκυνῆσαι τὸν κύριον, καθὼς ἦν αὐτοῖς τύπος·</reading>
+          </unit>
+          <unit id="8.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἔδωκεν δὲ αὐτῇ ὁ ἐχθρὸς καὶ ἔφαγεν ἀπὸ τοῦ ξύλου, ἐγνωκὼς ὅτι οὐκ ἤμην ἐγγὺς αὐτῆς οὔτε οἱ ἅγιοι ἄγγελοι·</reading>
+            <reading option="1" mss="B ">καὶ ἔδωκεν αὐτῇ ὁ ἐχθρὸς καὶ ἔφαγεν ἀπὸ τοῦ ξύλου οὗ ἐνετείλατο ἡμῖν ὁ θεός, ἐγνωκὼς ὅτι οὐκ ἤμην ἐγγύθεν αὐτῆς·</reading>
+            <reading option="2" mss="C ">ἤμην δ᾽ ἐγὼ μακρὰν ἀπ᾽ αὐτῆς. γνοὺς δὲ ὁ ἐχθρὸς ὅτι μόνη ὑπάρχει, δέδωκεν αὐτῇ, καὶ ἔφαγεν ἀπὸ τοῦ ξύλου οὗ παρηγγέλθη μόνον μὴ ἐσθίειν·</reading>
+          </unit>
+          <unit id="8.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἔπειτα ἔδωκεν κἀμοὶ φαγεῖν.</reading>
+            <reading option="1" mss="A ">ἔπειτα ἔδωκεν ἡμῖν φαγεῖν.</reading>
+            <reading option="2" mss="B ">ἔπειτα ἔδωκεν κἀμοὶ εἰς φαγεῖν.</reading>
+            <reading option="3" mss="C ">κἀκείνη πάλιν μετέδωκεν ἡμῖν, καὶ ἔφαγον.</reading>
           </unit>
         </div>
       </div>
       <div number="8">
         <div number="0 ">
-          <unit id="9" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Ὅτε δὲ ἐφάγομεν ἀμφότεροι, ὀργίσθη ἡμῖν ὁ θεός. καὶ ἐλθὼν ἐν τῷ παραδείσῳ ὁ δεσπότης ἔθηκεν τὸν θρόνον αὐτοῦ καὶ ἐκάλεσεν φωνῇ φοβερᾷ λέγων· Ἀδάμ, ποῦ εἶ; καὶ ἵνα τί κρύβεσαι ἀπὸ τοῦ προσώπου μου; μὴ δυνήσεται οἰκία τῷ οἰκοδομήσαντι αὐτὴν κρυβῆναι; καὶ λέγει· ἐπειδὴ ἐγκατέλιπες τὴν διαθήκην μου, ὑπήνεγκα τῷ σώματί σου ἑβδομήκοντα πληγάς. πρώτης πόνος πληγῆς ὁ βιασμὸς τῶν ὀφθαλμῶν· δευτέρας πληγῆς τῆς ἀκοῆς ὁ πόνος· καὶ οὕτως καθεξῆς πᾶσαι αἱ πληγαὶ παρακολουθήσουσίν σοι. </reading>
+          <unit id="9.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">Ὅτε δὲ ἐφάγομεν ἀμφότεροι, ὀργίσθη ἡμῖν ὁ θεός. καὶ ἐλθὼν ἐν τῷ παραδείσῳ ὁ δεσπότης ἔθηκεν τὸν θρόνον αὐτοῦ καὶ ἐκάλεσεν φωνῇ φοβερᾷ λέγων·</reading>
+            <reading option="1" mss="B ">Ὅτε δὲ ἐφάγομεν ἀμφότεροι, ὀργίσθη ἡμῖν ὁ θεός. καὶ ἐλθὼν ἐν τῷ παραδείσῳ ὁ δεσπότης ἔθηκεν τὸν θρόνον αὐτοῦ καὶ ἐκάλεσεν ἡμᾶς φωνὴν φοβερὰν λέγων·</reading>
+            <reading option="2" mss="C ">καὶ ὀργίσθη ἡμῖν κύριος ὁ θεός· παρουσιασθεὶς ἐν τῷ παραδείσῳ ἐλάλησεν φωνὴν φοβερὰν λέγων·</reading>
+          </unit>
+          <unit id="9.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ἀδάμ, ποῦ εἶ;</reading>
+          </unit>
+          <unit id="9.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ ἵνα τί κρύβεσαι ἀπὸ τοῦ προσώπου μου; μὴ δυνήσεται οἰκία τῷ οἰκοδομήσαντι αὐτὴν κρυβῆναι;</reading>
+            <reading option="1" mss="B ">καὶ ἵνα τί κρύβησαι ἀπὸ τοῦ προσώπου μου; μὴ δυνήσεται οἰκία τῷ οἰκοδομήσαντι αὐτοῦ κρυβῆναι;</reading>
+            <reading option="2" mss="C ">ἐγὼ δὲ δειλιάσας καὶ κρυβηθείς, εἶπεν· ἵνα τί κρύβεσαι ἀπὸ προσώπου μου; μὴ οὖν δυνήσεται κρυβῆναι οἰκία τῷ οἰκοδομήσαντι αὐτήν;</reading>
+          </unit>
+          <unit id="9.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ λέγει· ἐπειδὴ ἐγκατέλιπες τὴν διαθήκην μου, ὑπήνεγκα τῷ σώματί σου ἑβδομήκοντα πληγάς. πρώτης πόνος πληγῆς ὁ βιασμὸς τῶν ὀφθαλμῶν· δευτέρας πληγῆς τῆς ἀκοῆς ὁ πόνος·</reading>
+            <reading option="1" mss="A ">καὶ λέγει· ἐπειδὴ ἐγκατέλιπες τὴν διαθήκην μου, ὑπένεγκα τῷ σώματί σου ἑβδομήκοντα πληγάς. πρῶτος πόνος πληγῆς ὁ βιασμὸς τῶν ὀφθαλμῶν· δεύτερον πληγῆς τῆς ἀκοῆς ὁ πόνος·</reading>
+            <reading option="2" mss="B ">καὶ λέγει μοι· ἐπειδὴ ἐγκατείλιπας τὴν διαθήκην μου, ὑπένεγκας τῷ σώματί σου ἑβδομήκοντα πληγάς· προστάσο σοι ὀδῶντας καὶ βιασμὸν τῶν ὀφθαλμῶν πονὴν δεύτερον πληγὰς καὶ τῆς ἀκοῆς τὸν πόνον·</reading>
+            <reading option="3" mss="C ">ἀλλ᾽ ἐπειδὴ παρέβης τὴν ἐντολήν μου, προσάξω τῷ σώματί σου πληγὰς ο̄· ἀφ᾽ οὗ α´ ὁ πόνος τῶν ὀφθαλμῶν· δευτέρα τῆς ἀκοῆς·</reading>
+          </unit>
+          <unit id="9.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B ">καὶ οὕτως καθεξῆς πᾶσαι αἱ πληγαὶ παρακολουθήσουσίν σοι.</reading>
+            <reading option="1" mss="A ">καὶ οὕτως καθεξῆς πᾶσαι αἱ πληγαὶ παρακολουθῶσιν.</reading>
+            <reading option="2" mss="C ">καὶ καθεξῆς ἕτεραι πληγαὶ τοῦ σώματος.</reading>
           </unit>
         </div>
       </div>
       <div number="9">
         <div number="0 ">
-          <unit id="10" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Ταῦτα δὲ λέγων ὁ Ἀδὰμ τοῖς υἱοῖς αὐτοῦ ἀνεστέναξεν μεγάλως, καὶ εἶπεν· τί ποιήσω; ἐν μεγάλῃ λύπῃ εἰμί. ἔκλαυσεν δὲ καὶ ἡ Εὔα λέγουσα· κύριέ μου Ἀδάμ, ἀνάστα, δός μοι τὸ ἥμισυ τῆς νόσου σου, καὶ ὑπενέγκω αὐτήν, ὅτι δι᾽ ἐμὲ τοῦτό σοι γέγονεν, δι᾽ ἐμὲ ἐν καμάτοις τυγχάνεις καὶ πόνοις. εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ· ἀνάστα καὶ πορεύου μετὰ τοῦ υἱοῦ ἡμῶν Σὴθ πλησίον τοῦ παραδείσου, καὶ ἐπίθετε γῆν ἐπὶ τὰς κεφαλὰς ὑμῶν καὶ κλαύσατε, δεόμενοι τοῦ θεοῦ ὅπως σπλαγχνισθῇ ἐπ᾽ ἐμέ, καὶ ἀποστείλῃ τὸν ἄγγελον αὐτοῦ εἰς τὸν παράδεισον καὶ δώσῃ μοι ἐκ τοῦ δένδρου ἐν ὧͺ ῥέει τὸ ἔλαιον ἐξ αὐτοῦ, καὶ ἐνέγκῃς μοι, καὶ ἀλείψομαι καὶ ἀναπαύσομαι, καὶ δηλώσω σοι τὸν τρόπον ἐν ὧͺ ἠπατήθημεν τὸ πρότερον. </reading>
+          <unit id="10.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ταῦτα</reading>
+          </unit>
+          <unit id="10.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">δὲ</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="10.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B C ">λέγων ὁ Ἀδὰμ τοῖς υἱοῖς αὐτοῦ</reading>
+          </unit>
+          <unit id="10.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἀνεστέναξεν μεγάλως, καὶ</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="10.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">εἶπεν·</reading>
+            <reading option="1" mss="C ">λέγει·</reading>
+          </unit>
+          <unit id="10.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τί ποιήσω;</reading>
+          </unit>
+          <unit id="10.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἐν μεγάλῃ λύπῃ εἰμί.</reading>
+            <reading option="1" mss="B ">ἐν μεγάλῃ ἀνάγκῃ καὶ θλίψει ἡμῖν.</reading>
+          </unit>
+          <unit id="10.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἔκλαυσεν δὲ καὶ</reading>
+          </unit>
+          <unit id="10.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἡ Εὔα λέγουσα·</reading>
+            <reading option="1" mss="C ">Ἔβα καὶ εἶπεν·</reading>
+          </unit>
+          <unit id="10.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">κύριέ</reading>
+          </unit>
+          <unit id="10.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">μου</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="10.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Ἀδάμ, ἀνάστα, δός μοι τὸ ἥμισυ</reading>
+          </unit>
+          <unit id="10.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">τῆς νόσου</reading>
+            <reading option="1" mss="C ">τοῦ πόνου</reading>
+          </unit>
+          <unit id="10.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">σου,</reading>
+          </unit>
+          <unit id="10.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ ὑπενέγκω αὐτήν,</reading>
+            <reading option="1" mss="A ">καὶ ἐπενέγκω αὐτήν,</reading>
+            <reading option="2" mss="C ">καὶ ὑπενέγκω αὐτόν,</reading>
+            <reading option="3" mss="B "/>
+          </unit>
+          <unit id="10.16" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὅτι δι᾽ ἐμὲ τοῦτό σοι</reading>
+          </unit>
+          <unit id="10.17" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">γέγονεν,</reading>
+            <reading option="1" mss="B ">ἐγένετο,</reading>
+          </unit>
+          <unit id="10.18" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">δι᾽ ἐμὲ</reading>
+          </unit>
+          <unit id="10.19" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B ">ἐν καμάτοις τυγχάνεις καὶ πόνοις.</reading>
+            <reading option="1" mss="C ">ἐν πόνοις καὶ καμμάτοις τυγχάνεις.</reading>
+            <reading option="2" mss="A ">ἐν καμάτοις τυγχάννοις.</reading>
+          </unit>
+          <unit id="10.20" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">εἶπεν δὲ Ἀδὰμ τῇ Εὔᾳ·</reading>
+          </unit>
+          <unit id="10.21" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἀνάστα</reading>
+            <reading option="1" mss="B ">ἀνάστα μόνον</reading>
+          </unit>
+          <unit id="10.22" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ πορεύου μετὰ τοῦ υἱοῦ ἡμῶν Σὴθ πλησίον τοῦ παραδείσου, καὶ</reading>
+          </unit>
+          <unit id="10.23" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἐπίθετε</reading>
+            <reading option="1" mss="B ">ἐπίθεσθε</reading>
+            <reading option="2" mss="C ">ἐπιθήσατε</reading>
+          </unit>
+          <unit id="10.24" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B C ">γῆν</reading>
+            <reading option="1" mss="A ">τὴν γῆν</reading>
+          </unit>
+          <unit id="10.25" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἐπὶ τὰς κεφαλὰς ὑμῶν καὶ</reading>
+          </unit>
+          <unit id="10.26" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B C ">κλαύσατε,</reading>
+            <reading option="1" mss="A ">κλαύσεται,</reading>
+          </unit>
+          <unit id="10.27" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">δεόμενοι</reading>
+          </unit>
+          <unit id="10.28" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B C ">τοῦ θεοῦ</reading>
+            <reading option="1" mss="A ">τὸν θεὸν</reading>
+          </unit>
+          <unit id="10.29" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὅπως σπλαγχνισθῇ ἐπ᾽ ἐμέ, καὶ ἀποστείλῃ τὸν ἄγγελον αὐτοῦ εἰς τὸν παράδεισον καὶ</reading>
+          </unit>
+          <unit id="10.30" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">δώσῃ μοι</reading>
+            <reading option="1" mss="C ">δώσῃ ἡμῖν</reading>
+          </unit>
+          <unit id="10.31" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ἐκ τοῦ δένδρου</reading>
+            <reading option="1" mss="B ">ἐκ τὸ δένδρον</reading>
+          </unit>
+          <unit id="10.32" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἐν ὧͺ ῥέει τὸ ἔλαιον ἐξ αὐτοῦ,</reading>
+            <reading option="1" mss="B ">ἐν ᾧ ῥέει τὸ ἔλεος ἐξ αὐτοῦ,</reading>
+            <reading option="2" mss="C ">οὗ τὸ ἔλαιον ῥέει ἀπ᾽ αὐτοῦ,</reading>
+          </unit>
+          <unit id="10.33" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ ἐνέγκῃς μοι, καὶ</reading>
+          </unit>
+          <unit id="10.34" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἀλείψομαι καὶ ἀναπαύσομαι, καὶ δηλώσω σοι τὸν τρόπον ἐν ὧͺ ἠπατήθημεν τὸ πρότερον.</reading>
+            <reading option="1" mss="A ">ἀλείψομαι καὶ ἀναπαύσομαι, καὶ δηλώσω σοι τὸν τρόπον ἐν ᾧ ὑπατήθημεν τὸ πρότερον.</reading>
+            <reading option="2" mss="B ">ἀλείψομαι ἐξ αὐτοῦ καὶ ἀναστήσω με, καὶ δηλώσω σοι τὸν τρόπον ἐν ᾧ ἠπατήθημεν τὸ πρότερον.</reading>
+            <reading option="3" mss="C ">ἀλείψομαι καὶ λυτρωθῶ ἐκ τοῦ πόνου.</reading>
           </unit>
         </div>
       </div>
       <div number="10">
         <div number="0 ">
-          <unit id="11" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Ἐπορεύθη δὲ Σὴθ καὶ ἡ Εὔα εἰς τὰ μέρη τοῦ παραδείσου. καὶ πορευομένων αὐτῶν ἴδεν Εὔα τὸν υἱὸν αὐτῆς καὶ θηρίον πολεμοῦντα αὐτόν. ἔκλαυσεν δὲ Εὔα λέγουσα· οἴμοι οἴμοι, ὅτι ἐὰν ἔλθω εἰς τὴν ἡμέραν τῆς ἀναστάσεως, πάντες οἱ ἁμαρτήσαντες καταράσονταί με, λέγοντες ὅτι οὐκ ἐφύλαξεν ἡ Εὔα τὴν ἐντολὴν τοῦ θεοῦ. ἐβόησεν δὲ ἡ Εὔα πρὸς τὸ θηρίον λέγουσα· ὦ σὺ θηρίον πονηρόν, οὐ φοβήσει τὴν εἰκόνα τοῦ θεοῦ πολεμῆσαι; πῶς ἠνοίγη τὸ στόμα σου; πῶς ἐνίσχυσαν οἱ ὀδόντες σου; πῶς οὐκ ἐμνήσθης τῆς ὑποταγῆς σου, ὅτι πρότερον ὑπετάγης τῇ εἰκόνι τοῦ θεοῦ; </reading>
+          <unit id="11.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">Ἐπορεύθη</reading>
+            <reading option="1" mss="C ">Ἐπορεύθησαν</reading>
+          </unit>
+          <unit id="11.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">δὲ</reading>
+            <reading option="1" mss="B "/>
+            <reading option="2" mss="C ">οὖν</reading>
+          </unit>
+          <unit id="11.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B C ">Σὴθ καὶ ἡ Εὔα εἰς τὰ μέρη τοῦ παραδείσου.</reading>
+          </unit>
+          <unit id="11.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">καὶ πορευομένων αὐτῶν ἴδεν Εὔα τὸν υἱὸν αὐτῆς καὶ θηρίον πολεμοῦντα αὐτόν. ἔκλαυσεν δὲ Εὔα λέγουσα·</reading>
+            <reading option="1" mss="B ">πορευομένων δὲ αὐτῶν ἴδεν Εὔα Σὴθ τὸν υἱὸν αὐτῆς θηρίον πολεμοῦντα αὐτόν. καὶ ἔκλαυσεν λέγουσα·</reading>
+            <reading option="2" mss="C ">καὶ μακρόθεν θεώρησα ἡ Εὔα τὸν υἱὸν αὐτῆς πολεμούμενον ὑπὸ θηρίου ἔκλαυσεν, καὶ στενάζουσα εἶπεν·</reading>
+          </unit>
+          <unit id="11.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">οἴμοι</reading>
+          </unit>
+          <unit id="11.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">οἴμοι,</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="11.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">ὅτι ἐὰν</reading>
+            <reading option="1" mss="B ">ὅτι ἂν</reading>
+          </unit>
+          <unit id="11.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἔλθω εἰς τὴν ἡμέραν</reading>
+          </unit>
+          <unit id="11.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">τῆς ἀναστάσεως,</reading>
+            <reading option="1" mss="B ">τῆς κρίσεως,</reading>
+          </unit>
+          <unit id="11.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πάντες</reading>
+          </unit>
+          <unit id="11.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">οἱ ἁμαρτήσαντες</reading>
+            <reading option="1" mss="B "/>
+          </unit>
+          <unit id="11.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">καταράσονταί με,</reading>
+            <reading option="1" mss="B ">καταράσονταί μοι,</reading>
+          </unit>
+          <unit id="11.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">λέγοντες</reading>
+          </unit>
+          <unit id="11.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ὅτι οὐκ ἐφύλαξεν ἡ Εὔα</reading>
+            <reading option="1" mss="B ">ὅτι ἡ Εὔα οὐκ ἐφύλαξεν</reading>
+            <reading option="2" mss="C ">ὅτι οὐκ ἐφύλαξεν Εὔα</reading>
+          </unit>
+          <unit id="11.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">τὴν ἐντολὴν τοῦ θεοῦ.</reading>
+          </unit>
+          <unit id="11.16" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἐβόησεν δὲ ἡ Εὔα πρὸς τὸ θηρίον λέγουσα·</reading>
+            <reading option="1" mss="C ">καὶ ἐλάλησεν πρὸς τὸ θηρίον·</reading>
+          </unit>
+          <unit id="11.17" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ὦ σὺ</reading>
+            <reading option="1" mss="B ">ὦ</reading>
+            <reading option="2" mss="C ">Οὐαὶ σοί</reading>
+          </unit>
+          <unit id="11.18" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">θηρίον</reading>
+          </unit>
+          <unit id="11.19" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">πονηρόν,</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="11.20" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">οὐ φοβήσει τὴν εἰκόνα τοῦ θεοῦ πολεμῆσαι;</reading>
+            <reading option="1" mss="B ">οὐδὲν φοβήσει; τὴν εἰκόνα τοῦ θεοῦ πολεμεῖς;</reading>
+          </unit>
+          <unit id="11.21" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">πῶς ἠνοίγη τὸ στόμα σου; πῶς ἐνίσχυσαν οἱ ὀδόντες σου;</reading>
+            <reading option="1" mss="C ">πῶς εἰνίκει τὸ στόμα σου;</reading>
+            <reading option="2" mss="B ">πῶς ἐνίσχυσεν τὸ στόμα σου;</reading>
+          </unit>
+          <unit id="11.22" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πῶς οὐκ ἐμνήσθης</reading>
+          </unit>
+          <unit id="11.23" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τῆς ὑποταγῆς σου, ὅτι πρότερον ὑπετάγης τῇ εἰκόνι τοῦ θεοῦ;</reading>
+            <reading option="1" mss="C ">τῆς ὑποταγῆς ἧς ὑπετάγης τῇ εἰκόνι τοῦ θεοῦ;</reading>
+            <reading option="2" mss="B ">τῆς προτέρας σου ὑπακοῆς, ὅτι πρότερον ἠπάγης τὴν εἰκόναν τοῦ θεοῦ;</reading>
           </unit>
         </div>
       </div>
       <div number="11">
         <div number="0 ">
-          <unit id="12" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Τότε τὸ θηρίον ἐβόησε λέγον· ὦ Εὔα, οὐ πρὸς ἡμᾶς ἡ πλεονεξία σου οὔτε ὁ κλαυθμός σου, ἀλλὰ πρὸς σέ, ἐπειδὴ ἡ ἀρχὴ τῶν θηρίων ἐκ σοῦ ἐγένετο. πῶς ἠνοίγη τὸ στόμα σου φαγεῖν ἀπὸ τοῦ ξύλου περὶ οὗ ἐνετείλατό σοι ὁ θεὸς μὴ φαγεῖν ἐξ αὐτοῦ; διὰ τοῦτο καὶ ἡμῖν ἡ φύσις μετηλλάγη. νῦν οὖν οὐ δυνήσει ὑπενεγκεῖν, ἐὰν ἀπάρξομαι ἐλέγχειν σε. </reading>
+          <unit id="12.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">Τότε τὸ θηρίον</reading>
+          </unit>
+          <unit id="12.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἐβόησε</reading>
+            <reading option="1" mss="C ">ἐβόησε τῇ Εὔᾳ</reading>
+          </unit>
+          <unit id="12.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf C ">λέγον·</reading>
+            <reading option="1" mss="A ">λέγων·</reading>
+            <reading option="2" mss="B "/>
+          </unit>
+          <unit id="12.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ὦ Εὔα,</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="12.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">οὐ πρὸς ἡμᾶς</reading>
+            <reading option="1" mss="C ">οὐ παρ᾽ ἡμᾶς</reading>
+          </unit>
+          <unit id="12.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἡ πλεονεξία</reading>
+          </unit>
+          <unit id="12.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">σου</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="12.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B C ">οὔτε</reading>
+            <reading option="1" mss="A ">οὐδὲ</reading>
+          </unit>
+          <unit id="12.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὁ</reading>
+          </unit>
+          <unit id="12.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">κλαυθμός</reading>
+            <reading option="1" mss="B C ">κλαθμός</reading>
+          </unit>
+          <unit id="12.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">σου,</reading>
+            <reading option="1" mss="C "/>
+          </unit>
+          <unit id="12.12" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἀλλὰ</reading>
+          </unit>
+          <unit id="12.13" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">πρὸς σέ,</reading>
+            <reading option="1" mss="C ">παρὰ σοῦ,</reading>
+          </unit>
+          <unit id="12.14" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἐπειδὴ ἡ ἀρχὴ τῶν θηρίων ἐκ σοῦ</reading>
+          </unit>
+          <unit id="12.15" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">ἐγένετο.</reading>
+            <reading option="1" mss="C ">γέγονεν.</reading>
+          </unit>
+          <unit id="12.16" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">πῶς ἠνοίγη τὸ στόμα σου φαγεῖν</reading>
+          </unit>
+          <unit id="12.17" group="0" parallel="">
+            <reading option="0" mss="Tischendorf B C ">ἀπὸ τοῦ ξύλου</reading>
+            <reading option="1" mss="A "/>
+          </unit>
+          <unit id="12.18" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">περὶ οὗ</reading>
+            <reading option="1" mss="C ">οὗ</reading>
+          </unit>
+          <unit id="12.19" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ἐνετείλατό σοι ὁ θεὸς</reading>
+          </unit>
+          <unit id="12.20" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">μὴ φαγεῖν ἐξ αὐτοῦ;</reading>
+            <reading option="1" mss="C ">μὴ ἐσθίειν ἀπ᾽ αὐτοῦ;</reading>
+            <reading option="2" mss="B ">μὴ φαγεῖν;</reading>
+          </unit>
+          <unit id="12.21" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">διὰ τοῦτο καὶ ἡμῖν ἡ φύσις μετηλλάγη.</reading>
+            <reading option="1" mss="A ">διὰ τοῦτο καὶ ἡμῖν ἡ φύσις μετηλλάγησαν.</reading>
+            <reading option="2" mss="C ">διὰ ταύτην σου τὴν παράβασιν ἡ φύσις ἡμῶν μετηλλάγη.</reading>
+            <reading option="3" mss="B "/>
+          </unit>
+          <unit id="12.22" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">νῦν οὖν οὐ δυνήσει ὑπενεγκεῖν, ἐὰν ἀπάρξομαι ἐλέγχειν σε.</reading>
+            <reading option="1" mss="A ">νῦν οὖν οὐ δυνήσει ἐπενεγκεῖν, ἐὰν ἀπάρξομαι ἐλέγχειν σε.</reading>
+            <reading option="2" mss="B ">σκοτισθήσει καὶ οὐ δυνήσει ὑπενεγκεῖν· ἐὰν ἀπάρξομαι λέγειν, οὐ δυνάσει βαστάζειν.</reading>
+            <reading option="3" mss="C ">ἐὰν ἀπάρξωμαι ἐλέγχειν σε, οὐκ ἰσχύσεις ὑπενεγκεῖν.</reading>
           </unit>
         </div>
       </div>
       <div number="12">
         <div number="0 ">
-          <unit id="13" group="0" parallel="">
-            <reading option="0" mss="Tischendorf ">Λέγει δὲ ὁ Σὴθ πρὸς τὸ θηρίον· κλεῖσαί σου τὸ στόμα καὶ σίγα, καὶ ἀπόστηθι ἀπὸ τῆς εἰκόνος τοῦ θεοῦ ἕως ἡμέρας τῆς κρίσεως. τότε λέγει τὸ θηρίον τῷ Σήθ· ἰδοὺ ἀφίσταμαι, Σήθ, ἀπὸ τῆς εἰκόνος τοῦ θεοῦ. τότε ἔφυγεν τὸ θηρίον καὶ ἀφῆκεν αὐτὸν πεπληγμένον, καὶ ἐπορεύθη εἰς τὴν σκηνὴν αὐτοῦ. </reading>
+          <unit id="13.1" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">Λέγει δὲ</reading>
+            <reading option="1" mss="C ">τότε λέγει</reading>
+          </unit>
+          <unit id="13.2" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">ὁ Σὴθ πρὸς τὸ θηρίον· κλεῖσαί</reading>
+          </unit>
+          <unit id="13.3" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">σου τὸ στόμα</reading>
+            <reading option="1" mss="C ">τὸ στόμα σου</reading>
+          </unit>
+          <unit id="13.4" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ</reading>
+          </unit>
+          <unit id="13.5" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A C ">σίγα,</reading>
+            <reading option="1" mss="B ">σιγησάτω,</reading>
+          </unit>
+          <unit id="13.6" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ ἀπόστηθι ἀπὸ τῆς εἰκόνος τοῦ θεοῦ</reading>
+          </unit>
+          <unit id="13.7" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">ἕως ἡμέρας τῆς κρίσεως. τότε λέγει τὸ θηρίον τῷ Σήθ· ἰδοὺ ἀφίσταμαι, Σήθ, ἀπὸ τῆς εἰκόνος τοῦ θεοῦ.</reading>
+            <reading option="1" mss="C ">ἕως τῆς ἡμέρας τῆς κρίσεως. καί φησι τὸ θηρίον πρὸς τὸν Σήθ· ἰδοὺ ἀφίσταμαι τῇ εἰκόνι τοῦ θεοῦ.</reading>
+            <reading option="2" mss="B "/>
+          </unit>
+          <unit id="13.8" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A ">τότε ἔφυγεν τὸ θηρίον καὶ ἀφῆκεν αὐτὸν πεπληγμένον,</reading>
+            <reading option="1" mss="B C "/>
+          </unit>
+          <unit id="13.9" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">καὶ ἐπορεύθη εἰς τὴν</reading>
+          </unit>
+          <unit id="13.10" group="0" parallel="">
+            <reading option="0" mss="Tischendorf A B ">σκηνὴν</reading>
+            <reading option="1" mss="C ">κοίτην</reading>
+          </unit>
+          <unit id="13.11" group="0" parallel="">
+            <reading option="0" mss="Tischendorf ">αὐτοῦ.</reading>
           </unit>
         </div>
       </div>
