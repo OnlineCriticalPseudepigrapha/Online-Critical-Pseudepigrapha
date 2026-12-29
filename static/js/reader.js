@@ -28,6 +28,7 @@ const OCP_DOCUMENTS = [
   { filename: 'CithDavid.xml', title: 'Citharismus regis David contra daemonium Saulis', lang: 'Latin' },
   { filename: 'ClMal.xml', title: 'Cleodemus Malchus', lang: 'Greek' },
   { filename: 'ConfEsdr.xml', title: 'Confessio Esdrae (Oratio Esdrae)', lang: 'Latin' },
+  { filename: 'ConflictAdam.xml', title: 'Conflict of Adam and Eve with Satan', lang: 'English' },
   { filename: 'DeAdam.xml', title: 'De Adami compositione et nomine', lang: 'Latin' },
   { filename: 'DeathJos.xml', title: 'Death of Joseph (Mors Joseph, CAVT 117)', lang: 'Ethiopic' },
   { filename: 'Demetr.xml', title: 'Demetrius the Chronographer', lang: 'Greek' },
