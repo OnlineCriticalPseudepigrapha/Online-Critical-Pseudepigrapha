@@ -176,6 +176,14 @@ def main():
         if f.endswith('.md'):
             dossiers[f] = parse_dossier(os.path.join(DOSSIERS_DIR, f))
 
+    # Hand-set values that the crosswalk does not carry are kept from the
+    # existing catalog: the 'lost' and 'redirect' statuses, and extra keys such
+    # as note, redirect_to and zotero_url.
+    previous = {}
+    if os.path.exists(CATALOG_PATH):
+        with open(CATALOG_PATH, 'r', encoding='utf-8') as f:
+            previous = {e['id']: e for e in json.load(f)}
+
     generated_stubs = []
     catalog_entries = []
 
@@ -191,12 +199,16 @@ def main():
         status_raw = row['status']
 
         has_xml = bool(xml_file and os.path.exists(os.path.join(DOCS_DIR, xml_file)))
-        if has_xml:
-            status = 'live'
-        elif status_raw == 'In Progress / Staged':
+        if status_raw == 'In Progress / Staged':
+            # Staged wins even if a file exists, until the crosswalk says Live.
             status = 'staged'
+            has_xml = False
+        elif has_xml:
+            status = 'live'
         else:
             status = 'gap'
+        prev = previous.get(ocp_id, {})
+        catalog_status = prev['status'] if status == 'gap' and prev.get('status') in ('lost', 'redirect') else status
 
         # Gather modular data
         overview_html = ""
@@ -307,7 +319,7 @@ def main():
             'title': title,
             'section': section,
             'lang': lang,
-            'status': status,
+            'status': catalog_status,
             'filename': xml_file if has_xml else '',
             'stub_url': f"texts/{stub_filename}",
             'dossier': dossier_file,
@@ -326,6 +338,8 @@ def main():
                 'cavt_verbatim': cavt_verbatim
             }
         })
+        for key, value in prev.items():
+            catalog_entries[-1].setdefault(key, value)
 
     # Update static/data/catalog.json
     with open(CATALOG_PATH, 'w', encoding='utf-8') as f:
