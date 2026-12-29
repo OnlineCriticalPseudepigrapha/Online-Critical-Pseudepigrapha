@@ -60,6 +60,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-008** | 8 | [Euangelium Euae](texts/CAVT-008.html) | Multi/Other | — | Ch. 4 (Primary Adam Literature (Gospel of Eve)) | — | — | — | **Live Edition** (`EvEve.xml`) |
 | **CAVT-010** | 10 | [De Adami compositione et nomine](texts/CAVT-010.html) | Latin | — | Ch. 4 (Primary Adam Literature (Composition and Name of Adam)) | — | — | — | **Live Edition** (`DeAdam.xml`) |
 | **CAVT-011** | 11 | [Cauerna Thesaurorum](texts/CAVT-011.html) | Multi/Other | — | Ch. 6 (Testament of Adam (Cave of Treasures)) | OTP 2:256 (Cave of Treasures) | — | — | **In Progress / Staged** (`CavThes.xml`) |
+| **CAVT-014** | 14 | [Conflictus Adae et Euae cum Satana](texts/CAVT-014.html) | Multi/Other | — | Ch. 6 (Testament of Adam (Conflict of Adam and Eve)) | — | — | — | **Live Edition** (`ConflictAdam.xml`) |
 | **CAVT-016** | 16 | [Historia creationis et transgressionis Adae](texts/CAVT-016.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Creation and Transgression)) | — | — | — | **Live Edition** (`HistCreatAdam.xml`) |
 | **CAVT-017** | 17 | [Historia expulsionis Adae e paradiso](texts/CAVT-017.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Expulsion from Paradise)) | — | — | — | **Live Edition** (`HistExpulAdam.xml`) |
 | **CAVT-018** | 18 | [Historia paenitentiae Adae et Euae (armeniace)](texts/CAVT-018.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Armenian Penitence)) | — | — | — | **Live Edition** (`PenAdam.xml`) |
@@ -185,7 +186,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 117
+- **Active Live Editions in OCP XML**: 118
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
