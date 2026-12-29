@@ -126,6 +126,7 @@ const OCP_DOCUMENTS = [
   { filename: 'HistJosGr.xml', title: "Historia Joseph (Greek fragments)", lang: 'Greek' },
   { filename: 'HistJosSyr.xml', title: "Historia Joseph (Syriac: the origin of Aseneth)", lang: 'Syriac' },
   { filename: 'ConflictAdam.xml', title: "Conflict of Adam and Eve with Satan", lang: 'English' },
+  { filename: 'Ginza.xml', title: "Ginza (Liber Adami)", lang: 'German' },
   { filename: '5Macc.xml', title: "5 Maccabees", lang: 'English' },
   { filename: 'SermoDan.xml', title: "Sermo Johannis Chrysostomi e visionibus Danielis", lang: 'Greek' },
   { filename: 'Aphikia.xml', title: "The Story of Aphikia", lang: 'English' },
