@@ -52,6 +52,7 @@ const OCP_DOCUMENTS = [
   { filename: 'PhEPoet.xml', title: 'Philo the Epic Poet', lang: 'Greek' },
   { filename: 'Ps-Eup.xml', title: 'Pseudo-Eupolemus', lang: 'Greek' },
   { filename: 'Ps151.xml', title: 'Psalm 151', lang: 'Hebrew' },
+  { filename: 'PsMeth.xml', title: 'Apocalypsis Pseudo-Methodii (Latin)', lang: 'Latin' },
   { filename: 'PsHecat.xml', title: 'Pseudo-Hecataeus', lang: 'Greek' },
   { filename: 'PsOrph.xml', title: 'Pseudo-Orpheus (Testament)', lang: 'Greek' },
   { filename: 'PsPhoc.xml', title: 'Sentences of Pseudo-Phocylides', lang: 'Greek' },
