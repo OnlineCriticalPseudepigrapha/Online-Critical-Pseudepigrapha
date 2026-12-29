@@ -107,6 +107,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-134** | 134 | [Assumptio Moysi](texts/CAVT-134.html) | Greek | — | Ch. 34 (Testament/Assumption of Moses) | OTP 1:919-934 (Testament of Moses) | APOT 2:407-424 (Assumption of Moses) | AOT 601-616 (Assumption of Moses) | **Live Edition** (`Mois.xml`) |
 | **CAVT-137** | 137 | [Narratio de Moyse et Josue (graece)](texts/CAVT-137.html) | Greek | — | — | — | — | — | **Live Edition** (`NarrMois.xml`) |
 | **CAVT-138** | 138 | [Oratio Moysi (latine)](texts/CAVT-138.html) | Latin | — | — | — | — | — | **Live Edition** (`OrMois.xml`) |
+| **CAVT-144** | 144 | [Liber Monas (graece)](texts/CAVT-144.html) | Greek | — | — | — | — | — | **Live Edition** (`LibMon.xml`) |
 | **CAVT-145** | 145 | [Qumran. Psalmi Josue (4Q378, 4Q379) (hebraice)](texts/CAVT-145.html) | Hebrew | — | — | — | — | — | **Live Edition** (`Q_CAVT145.xml`) |
 | **CAVT-147** | 147 | [Visio Kenaz (latine)](texts/CAVT-147.html) | Latin | — | Ch. 36 (Pseudo-Philo / Vision of Kenaz (LAB 25-28)) | — | — | — | **Live Edition** (`VisKenaz.xml`) |
 | **CAVT-148** | 148 | [Threnus Seilae filiae Jephtae (latine)](texts/CAVT-148.html) | Latin | — | Ch. 36 (Pseudo-Philo / Lament of Seila (LAB 39-40)) | — | — | — | **Live Edition** (`ThrenSeila.xml`) |
@@ -182,7 +183,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 114
+- **Active Live Editions in OCP XML**: 115
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
