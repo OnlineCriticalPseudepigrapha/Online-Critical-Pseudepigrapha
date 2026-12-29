@@ -55,3 +55,17 @@ produced usable results.
 4. Tiers still unsearched: the Armenian/Arabic/Ethiopic/Georgian clusters need their own
    repertoires (Issaverdens covers some Armenian; the Arabic and Ethiopic ones largely need
    print ILL).
+
+## Verified Stage 1 → Stage 2 PD additions (2026-12-29)
+
+| CAVT | Work | Editor / edition | Year | Archive.org ID | Notes |
+|---|---|---|---|---|---|
+| 014 | Conflictus Adae et Euae cum Satana | Malan, *The Book of Adam and Eve* (English) | 1882 | `TheConflictOfAdamEveAgainstSatan1882S.C.Malan275.pg` | Verified 2026-12-29 via IA advancedsearch |
+| 015 | Liber Adami (Mandaean *Ginza*) | Lidzbarski, *Ginzā: Der Schatz der Mandäer* | 1925 | `ginza.-der-schatz-der-mandaer` | Verified 2026-12-29 via IA advancedsearch |
+| 168 | Apocalypsis Eliae hebraica | Buttenwieser, *Die hebräische Elias-Apokalypse* | 1897 | `diehebrischeeli00buttgoog` | Verified 2026-12-29 via IA advancedsearch |
+| 200 | 5 Maccabaeorum | Cotton, *The Five Books of Maccabees in English* | 1832 | `fivebooksofmacca00cot` | Verified 2026-12-29 via IA advancedsearch |
+| 234 | Fragmentum latinum Apocalypsis Baruch syriacae | Ceriani, *Monumenta sacra et profana* V | 1868 | `Ceriani1868MonumentaSacraEtProfanaTom.V` | Verified 2026-12-29 via IA advancedsearch |
+| 254 | Apocalypsis pseudo-Methodii | Sackur, *Sibyllinische Texte und Forschungen* | 1898 | `b24854773` | Same volume as CAVT-275; verified 2026-12-29 |
+| 275 | Sibylla Tiburtina | Sackur, *Sibyllinische Texte und Forschungen* | 1898 | `b24854773` | Verified 2026-12-29 via IA advancedsearch |
+| JH-17 | Hellenistic Synagogal Prayers (*Const. Ap.* 7–8) | Funk, *Didascalia et Constitutiones apostolorum* | 1905 | `didascaliaetcon00funkgoog` | Verified 2026-12-29 via IA advancedsearch |
+| JH-18 | Sentences of the Syriac Menander | Land, *Anecdota syriaca* I | 1862 | `bub_gb_YyIpAAAAYAAJ` | Verified 2026-12-29 via IA advancedsearch |
