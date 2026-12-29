@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     xmlns:sch="http://purl.oclc.org/dsdl/schematron"
+     xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Online Critical Pseudepigrapha (OCP) TEI ODD</title>
+        <editor role="editor">Ken M. Penner</editor>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Online Critical Pseudepigrapha</authority>
+        <pubPlace>Antigonish, NS</pubPlace>
+        <date>2026</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Replacement schema contract for legacy grammateus.dtd (46 lines). Preserves strict simplicity while adding full TEI P5 parallel-segmentation critical apparatus, rich provenance headers, and direct interchange with THREAD3 and DTS/CapiTainS.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p>Minimal strict TEI P5 customization for OCP digital critical editions.</p>
+      <schemaSpec ident="ocp" start="TEI" prefix="tei_" targetLang="en" docLang="en">
+        <moduleRef key="tei"/>
+        <moduleRef key="core" include="p head abbr name bibl title editor respStmt resp date pubPlace authority availability licence note lb gap supplied unclear del add"/>
+        <moduleRef key="header" include="teiHeader fileDesc titleStmt publicationStmt sourceDesc encodingDesc projectDesc editorialDecl refsDecl refState profileDesc langUsage language revisionDesc change"/>
+        <moduleRef key="textstructure" include="TEI text body div"/>
+        <moduleRef key="linking" include="ab seg"/>
+        <moduleRef key="textcrit" include="listWit witness app lem rdg"/>
+        <moduleRef key="analysis" include="w"/>
+
+        <elementSpec ident="witness" module="textcrit" mode="change">
+          <attList>
+            <attDef ident="xml:id" mode="change" usage="req"/>
+          </attList>
+        </elementSpec>
+
+        <elementSpec ident="app" module="textcrit" mode="change">
+          <constraintSpec ident="ocp-app-has-lem" scheme="schematron">
+            <constraint>
+              <sch:rule context="tei:app">
+                <sch:assert test="tei:lem">Every OCP &lt;app&gt; must contain a &lt;lem&gt; base reading.</sch:assert>
+              </sch:rule>
+            </constraint>
+          </constraintSpec>
+        </elementSpec>
+
+        <elementSpec ident="div" module="textstructure" mode="change">
+          <constraintSpec ident="ocp-edition-div-lang" scheme="schematron">
+            <constraint>
+              <sch:rule context="tei:div[@type='edition' or @type='translation']">
+                <sch:assert test="@xml:lang">Every edition or translation &lt;div&gt; must declare @xml:lang.</sch:assert>
+              </sch:rule>
+            </constraint>
+          </constraintSpec>
+        </elementSpec>
+
+        <elementSpec ident="lem" module="textcrit" mode="change">
+          <attList>
+            <attDef ident="wit" mode="change" usage="req"/>
+          </attList>
+        </elementSpec>
+
+        <elementSpec ident="rdg" module="textcrit" mode="change">
+          <attList>
+            <attDef ident="wit" mode="change" usage="req"/>
+          </attList>
+        </elementSpec>
+      </schemaSpec>
+    </body>
+  </text>
+</TEI>
