@@ -125,6 +125,7 @@ const OCP_DOCUMENTS = [
   { filename: 'BaruchGnost.xml', title: "Baruch Gnosticus (Justin the Gnostic)", lang: 'Greek' },
   { file: 'ParaphrSeth.xml', title: 'Paraphrasis Seth (Refutatio V.19–22)', lang: 'Greek' },
   { file: 'VisDanUlt.xml', title: 'Visio Danielis (Vassiliev 1893)', lang: 'Greek' },
+  { file: 'HistJosGr.xml', title: 'Historia Joseph (Greek Fragments, P. Lond. 113)', lang: 'Greek' },
   { file: 'SermoDan.xml', title: 'Sermo Johannis Chrysostomi e visionibus Danielis', lang: 'Greek' },
   { file: 'HistMelch.xml', title: 'Historia de Melchisedech (Palaea historica)', lang: 'Greek' },
   { filename: 'HistJosSyr.xml', title: 'History of Joseph (Syriac, Bedjan 1891)', lang: 'Syriac' },
