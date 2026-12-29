@@ -140,6 +140,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-197** | 197 | [2 Maccabaeorum](texts/CAVT-197.html) | Multi/Other | — | — | — | APOT 1:125-154 (2 Maccabees) | — | **In Progress / Staged** (`2Macc.xml`) |
 | **CAVT-198** | 198 | [3 Maccabaeorum](texts/CAVT-198.html) | Multi/Other | — | Ch. 30 (3 Maccabees) | OTP 2:509-529 (3 Maccabees) | APOT 1:155-173 (3 Maccabees) | — | **Live Edition** (`3Macc.xml`) |
 | **CAVT-199** | 199 | [4 Maccabaeorum](texts/CAVT-199.html) | Multi/Other | — | Ch. 31 (4 Maccabees) | OTP 2:531-564 (4 Maccabees) | APOT 2:653-685 (4 Maccabees) | — | **Live Edition** (`4Macc.xml`) |
+| **CAVT-200** | 200 | [5 Maccabaeorum](texts/CAVT-200.html) | Multi/Other | — | Ch. 31 (5 Maccabees (Arabic/Syriac Maccabees)) | — | — | — | **Live Edition** (`5Macc.xml`) |
 | **CAVT-202** | 202 | [Psalmus 151](texts/CAVT-202.html) | Multi/Other | — | Ch. 43 (Syriac Apocryphal Psalms / Psalm 151 (11Q5, LXX)) | OTP 2:609-624 (More Psalms of David) | — | — | **Live Edition** (`Ps151.xml`) |
 | **CAVT-203** | 203 | [Qumran. Psalmi apocryphi (4Q88, 4Q380, 4Q381, 4Q448, 11Q11) (hebraice)](texts/CAVT-203.html) | Hebrew | — | Ch. 43 (Syriac Apocryphal Psalms / Qumran Psalms (11Q5, 4Q88)) | OTP 2:609-624 (More Psalms of David) | — | — | **In Progress / Staged** (`Ps152-155.xml`) |
 | **CAVT-204** | 204 | [Psalmi apocryphi syriaci](texts/CAVT-204.html) | Syriac | — | Ch. 43 (Syriac Apocryphal Psalms I-V (Pss 151-155)) | — | — | — | **Live Edition** (`PsalmiSyr.xml`) |
@@ -184,7 +185,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 116
+- **Active Live Editions in OCP XML**: 117
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
