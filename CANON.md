@@ -114,7 +114,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-151** | 151 | [Qumran. Apocryphon Dauid ? (2Q22) (hebraice)](texts/CAVT-151.html) | Hebrew | — | — | — | — | — | **Live Edition** (`Q_CAVT151.xml`) |
 | **CAVT-152** | 152 | [Citharismus Dauid (latine)](texts/CAVT-152.html) | Latin | — | — | — | — | — | **Live Edition** (`CithDavid.xml`) |
 | **CAVT-162** | 162 | [Testamentum Salomonis ad Roboam filium suum](texts/CAVT-162.html) | Multi/Other | — | Ch. 42 (Testament of Solomon) | OTP 1:935-987 (Testament of Solomon) | — | AOT 733-751 (Testament of Solomon) | **Live Edition** (`TSol.xml`) |
-| **CAVT-165** | 165 | [Aphikia (arabice)](texts/CAVT-165.html) | Arabic | — | — | — | — | — | **Live Edition** (`Aphikia.xml`) |
+| **CAVT-165** | 165 | [Aphikia (arabice)](texts/CAVT-165.html) | Arabic | — | Ch. 7 (Ahiqar (History of the Wise Aphikia)) | — | — | — | **Live Edition** (`Aphikia.xml`) |
 | **CAVT-166** | 166 | [Historia Rechabitarum](texts/CAVT-166.html) | Multi/Other | — | Ch. 46 (History of the Rechabites (Story of Zosimus)) | — | — | — | **Live Edition** (`HistRech.xml`) |
 | **CAVT-167** | 167 | [Apocalypsis Eliae](texts/CAVT-167.html) | Coptic | — | Ch. 14 (Apocalypse of Elijah (Coptic / Chester Beatty 2018)) | OTP 1:721-753 (Apocalypse of Elijah) | — | AOT 753-773 (Apocalypse of Elijah) | **In Progress / Staged** (`ApocEl.xml`) |
 | **CAVT-169** | 169 | [Visio Eliae (latine)](texts/CAVT-169.html) | Latin | — | Ch. 14 (Vision of Elijah (Latin Epistula Titi)) | — | — | — | **Live Edition** (`VisEl.xml`) |
@@ -153,7 +153,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-235** | 235 | [Apocalypsis Baruch graeca](texts/CAVT-235.html) | Greek | — | Ch. 10 (3 Baruch (Greek Apocalypse of Baruch)) | OTP 1:653-679 (3 Baruch / Greek Apocalypse) | APOT 2:527-541 (3 Baruch) | AOT 897-914 (3 Baruch) | **Live Edition** (`3Bar.xml`) |
 | **CAVT-240** | 240 | [Qumran. Lamentationes apocryphae (4Q179, 4Q501) (hebraice)](texts/CAVT-240.html) | Hebrew | — | — | — | — | — | **Live Edition** (`Q_CAVT240.xml`) |
 | **CAVT-242** | 242 | [Qumran. Pseudo-Ezechiel (4Q385, 4Q386, 4Q387, 4Q388, 4Q391?) (hebraice)](texts/CAVT-242.html) | Hebrew | — | Ch. 18 (Apocryphon of Ezekiel / 4Q385-391 Pseudo-Ezekiel) | — | — | — | **Live Edition** (`Q_CAVT242.xml`) |
-| **CAVT-243** | 243 | [Qumran. Noua Jerusalem (1Q32, 2Q24, 4Q232?, 4Q554, 4Q555, 5Q15, 11Q18) (hebraice et aramaice)](texts/CAVT-243.html) | Aramaic | — | — | — | — | — | **Live Edition** (`Q_CAVT243.xml`) |
+| **CAVT-243** | 243 | [Qumran. Noua Jerusalem (1Q32, 2Q24, 4Q232?, 4Q554, 4Q555, 5Q15, 11Q18) (hebraice et aramaice)](texts/CAVT-243.html) | Aramaic | — | Ch. 18 (Apocryphon of Ezekiel (Qumran New Jerusalem Text)) | — | — | — | **Live Edition** (`Q_CAVT243.xml`) |
 | **CAVT-244** | 244 | [Apocryphon Ezechielis (fragmenta graeca)](texts/CAVT-244.html) | Greek | — | Ch. 18 (Apocryphon of Ezekiel (Greek fragments 1-5)) | OTP 1:487-495 (Apocryphon of Ezekiel) | — | — | **Live Edition** (`ApocrEzek.xml`) |
 | **CAVT-248** | 248 | [Qumran. Apocryphon Danielis (4Q243, 4Q244, 4Q245) (aramaice)](texts/CAVT-248.html) | Aramaic | — | Ch. 12 (Daniel Pseudepigrapha / 4Q243-245 Pseudo-Daniel) | — | — | — | **Live Edition** (`Q_CAVT248.xml`) |
 | **CAVT-249** | 249 | [Qumran. Pseudo-Daniel (4Q246) (aramaice)](texts/CAVT-249.html) | Aramaic | — | Ch. 12 (Daniel Pseudepigrapha / 4Q246 Aramaic Apocalypse) | — | — | — | **Live Edition** (`Q_CAVT249.xml`) |
@@ -161,9 +161,9 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-251** | 251 | [Qumran. Oratio Nabonid (4Q242) (aramaice)](texts/CAVT-251.html) | Aramaic | — | Ch. 12 (Daniel Pseudepigrapha / 4Q242 Prayer of Nabonidus) | — | — | — | **Live Edition** (`Q_CAVT251.xml`) |
 | **CAVT-252** | 252 | [Qumran. Daniel et Susanna ? (4Q551) (aramaice)](texts/CAVT-252.html) | Aramaic | — | Ch. 12 (Daniel Pseudepigrapha / 4Q551 Daniel and Susanna) | — | — | — | **Live Edition** (`Q_CAVT252.xml`) |
 | **CAVT-253** | 253 | [Apocalypsis Danielis graeca](texts/CAVT-253.html) | Greek | Denis 2000 Ch. 38.2 (pp. 1291-1304) | Ch. 12 (Greek Apocalypse of Daniel (Diegesis Danielis)) | OTP 1:755-770 (Apocalypse of Daniel) | — | — | **Live Edition** (`ApDan.xml`) |
-| **CAVT-255** | 255 | [Ultima uisio Danielis (graece)](texts/CAVT-255.html) | Greek | — | — | — | — | — | **Live Edition** (`VisDanUlt.xml`) |
-| **CAVT-257** | 257 | [Visio Danielis de tempore nouissimo et de fine mundi (graece)](texts/CAVT-257.html) | Greek | — | — | — | — | — | **Live Edition** (`VisDanNov.xml`) |
-| **CAVT-258** | 258 | [Sermo Johannis Chrysostomi e uisionibus Danielis (graece)](texts/CAVT-258.html) | Greek | — | — | — | — | — | **Live Edition** (`SermoDan.xml`) |
+| **CAVT-255** | 255 | [Ultima uisio Danielis (graece)](texts/CAVT-255.html) | Greek | — | Ch. 12 (Daniel Pseudepigrapha (Last Vision of Daniel)) | — | — | — | **Live Edition** (`VisDanUlt.xml`) |
+| **CAVT-257** | 257 | [Visio Danielis de tempore nouissimo et de fine mundi (graece)](texts/CAVT-257.html) | Greek | — | Ch. 12 (Daniel Pseudepigrapha (Vision of Daniel on the Last Times)) | — | — | — | **Live Edition** (`VisDanNov.xml`) |
+| **CAVT-258** | 258 | [Sermo Johannis Chrysostomi e uisionibus Danielis (graece)](texts/CAVT-258.html) | Greek | — | Ch. 12 (Daniel Pseudepigrapha (Discourses of John Chrysostom)) | — | — | — | **Live Edition** (`SermoDan.xml`) |
 | **CAVT-273** | 273 | [Epistula pseudo-Aristeae (graece)](texts/CAVT-273.html) | Greek | Denis 2000 Ch. 31 (pp. 910-946) | Ch. 8 (Letter of Aristeas) | OTP 2:7-34 (Letter of Aristeas) | APOT 2:83-122 (Letter of Aristeas) | — | **Live Edition** (`LetAris.xml`) |
 | **CAVT-274** | 274 | [Oracula Sibyllina](texts/CAVT-274.html) | Multi/Other | Denis 2000 Ch. 32 (pp. 947-992) | Ch. 39 (Sibylline Oracles) | OTP 1:317-472 (Sibylline Oracles) | APOT 2:368-406 (Sibylline Oracles) | — | **Live Edition** (`SibOr.xml`) |
 
