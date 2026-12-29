@@ -123,6 +123,7 @@ const OCP_DOCUMENTS = [
   { filename: 'Aphikia.xml', title: "The Story of Aphikia", lang: 'English' },
   { filename: 'EvEve.xml', title: "Gospel of Eve (Euangelium Euae)", lang: 'Greek' },
   { filename: 'BaruchGnost.xml', title: "Baruch Gnosticus (Justin the Gnostic)", lang: 'Greek' },
+  { file: 'ParaphrSeth.xml', title: 'Paraphrasis Seth (Refutatio V.19–22)', lang: 'Greek' },
   { filename: 'HistJosSyr.xml', title: 'History of Joseph (Syriac, Bedjan 1891)', lang: 'Syriac' },
 ];
 
