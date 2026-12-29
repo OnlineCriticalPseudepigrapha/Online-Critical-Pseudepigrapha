@@ -25,3 +25,12 @@ This lists only the editions I looked for and couldn't get. Most of the 211 gap 
 - The tier A works marked "PD?" have not been searched for, apart from the Greek/Syriac and Latin batches recorded in EDITIONS_CHECK.md.
 - Tiers B and C have not been searched for at all.
 - The M variants for 5–6 Ezra are in Bensly 1895, which we already have; they just haven't been extracted.
+
+
+## Needed from Ken / ILL (2026-12-29)
+
+- **`CAVT-104`** (*Apocryphon de Jacob et Joseph*, Greek): confirmed absent from Fabricius 1713 vol. 1 (`codexpseudepigr00josegoog`, contains *Testament of Joseph* and *Joseph and Aseneth*) and Fabricius 1722 (`A086B248`, 3 mentions of `Joseph`, 0 of `Oratio Joseph`). Needs the specific edition/MS reference or ILL.
+- **`CAVT-109`** (*Historia Joseph*, Syriac): archive.org returned no scholarly edition scan (Oppenheim 1886 is `CAVT-105`, *Joseph and Aseneth*). Needs an ILL request or scan.
+- **`CAVT-234`** (*Fragmentum latinum Apocalypsis Baruch syriacae*): downloaded Ceriani 1868 *Monumenta sacra et profana* Tom. V (`Ceriani1868MonumentaSacraEtProfanaTom.V`), which contains *Apocalypsis Moysi* and preface discussion of Syriac *2 Baruch*, **not** the Latin fragment. Needs the correct Ceriani fascicle or scan.
+- **Stage 1 (`find-edition`, 200 remaining):** copyrighted / post-1964 / unedited works (e.g., DJD Qumran volumes) require StFX Primo / ILL requests and/or copyright sign-off before transcription.
+- **LCP loans:** any Readium-encrypted `.lcpdf` loan requires the user's passphrase and `license.lcpl`.
