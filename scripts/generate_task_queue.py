@@ -85,8 +85,8 @@ def load_pd_editions():
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if not cells or cells[0] in ("CAVT", "#"):
                 continue
-            m = re.match(r"(\d+)", cells[0])
-            num = m.group(1) if m else last
+            m = re.match(r"^(JH-\d+|\d+)", cells[0])
+            num = m.group(1).lstrip("0") if m and not m.group(1).startswith("JH-") else (m.group(1) if m else last)
             last = num
             if not num:
                 continue
