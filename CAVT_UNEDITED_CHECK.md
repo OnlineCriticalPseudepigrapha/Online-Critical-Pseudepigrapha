@@ -18,7 +18,7 @@ Each was checked by reading its entry in `raw/cavt/pages/`. Both automated signa
 | 170 | Historia Eliae prophetae (ar.) | Dayr Abū Maqār 414 (Hag. 48) | also Graf refs |
 | ~~208~~ | De iusto Job (gr., BHG 939t) | Oxford, Bodl., Holkham gr. 24, fol. 173v–175v (codex unicus) | **Withdrawn**: per Pinakes (recension 647) an anonymous abridgement of Ps.-Chrysostom, In Iob sermo 4 (PG 56, 576–582); Datema, AnBoll 103 (1985) 303f.; **edited** with German tr. by J. Dochhorn, ZAC 10 (2006) 187–194 (fol. 173v–175r) — confirmed from `raw/editions/dochhorn2006_de_iusto_job.pdf` |
 | 209 | Historia Job (ar.) | Leiden 14238; Dayr Abū Maqār 394, 414 | |
-| 214 | Historia Jonae (syr./ar.) | Sbath 125 + Mingana syr. 88 (syr.) | Arabic: Graf refs only |
+| 214 | Historia Jonae (syr./ar.) | Sbath 125 + Mingana syr. 88 (syr.?) | Arabic: Graf refs only. The "Syriac" version is probably Garshuni: see "Syriac or Garshuni?" (2026-12-24) below |
 | 215 | Apocryphon Habacuc (ar./eth.) | Dayr Abū Maqār 408 | It. tr. Conti Rossini 1945 |
 | 269 | Colloquium Josephi et Nabuchodonosor (ar.) | Sbath 125 + Mingana syr. 88 | |
 
@@ -221,3 +221,10 @@ Source: A. M. Butts, K. Heal, G. Moseley & J. Witztum, "Notes on the History of 
 - Net: 117 (EMML 1939, fols. 162r–168r) is still unedited, but someone else (Butts) has claimed it. Before publishing any OCP edition, check whether Butts's edition has appeared.
 - Follow-up (2026-11-28): Butts's edition of 117 has **not appeared**. Swanson, *Copto-Arabic Studies: Bibliography 2016–2022* (draft of 3 July 2022) lists only Butts 2016 (Jacob of Serugh), Butts et al. 2017 and Butts 2021 ("From Syriac to Arabic to Ethiopic", Orientalia Ambrosiana 7). His Hamburg page (changed Dec. 2025) has no Joseph item, published or forthcoming. Before going further with the OCP edition, consider emailing Butts.
 - 2026-11-28, Butts to Penner (email): 116=117 Arabic+Ethiopic editions with Jonas Karlsson finished bar introduction, expected 2027; 113=114 Ethiopic edition maybe 2027, Witztum on the Arabic; 143 Christian and Beta Israel Ethiopic editions with Michael Hensley, expected 2027 (see Butts 2020, "Loci of Change", pp. 49–53, raw/editions/butts2020_loci_of_change.pdf). OK to keep our 117 draft online.
+
+## Syriac or Garshuni? Corrections to 214 and 130 (2026-12-24)
+From library catalogues; none of these texts has been read in the manuscripts, except p. 1 of Harvard Syriac 166.
+- **214 Historia Jonae:** the "Versio syriaca" in CAVT is probably Arabic in Syriac script. Sbath's catalogue (*Bibliothèque de manuscrits Paul Sbath* I, no. 125) describes Sbath 125 as "écriture carchouni", copied in 1440, with incipits in Arabic. It lists no Jonah, but notes that the leaves are out of order. Mingana's catalogue lists no Jonah in Mingana syr. 88. Sbath 125 is online: https://digi.vatlib.it/view/MSS_Sbath.125. Still to do: find the text there, or read Sauget 1976. Until then, don't count 214 as an unedited Syriac work.
+- **130 Colloquium Moysi, Harvard Syriac 89 and 90:** CAVT lists both under the Syriac version, but Harvard's catalogue says both are Garshuni (89: ff. 2v-8r, 16th c.; 90: ff. 42r-55r, perhaps 18th c.). They belong with the Arabic version.
+- **130, Harvard Syriac 59:** a probable Syriac witness that CAVT does not list. Harvard's catalogue gives "Dialogue between God and Moses on Mt. Sinai", ff. 105r-117r, in a Syriac manuscript dated 1856. Not yet compared with 166, and no digital copy is listed.
+- **130, Harvard Syriac 166:** Syriac, 1885, pp. 1-15; the base of Hall, *Hebraica* 7 (1891) 161-177. Online: https://nrs.harvard.edu/urn-3:FHCL.HOUGH:11009142. No later Syriac edition was found (syri.ac and web search). The language of the Tehran manuscript (Desreumaux 1994) has not been checked.
