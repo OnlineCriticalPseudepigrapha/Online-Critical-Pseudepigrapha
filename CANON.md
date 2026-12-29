@@ -169,6 +169,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-258** | 258 | [Sermo Johannis Chrysostomi e uisionibus Danielis (graece)](texts/CAVT-258.html) | Greek | — | Ch. 12 (Daniel Pseudepigrapha (Discourses of John Chrysostom)) | — | — | — | **Live Edition** (`SermoDan.xml`) |
 | **CAVT-273** | 273 | [Epistula pseudo-Aristeae (graece)](texts/CAVT-273.html) | Greek | Denis 2000 Ch. 31 (pp. 910-946) | Ch. 8 (Letter of Aristeas) | OTP 2:7-34 (Letter of Aristeas) | APOT 2:83-122 (Letter of Aristeas) | — | **Live Edition** (`LetAris.xml`) |
 | **CAVT-274** | 274 | [Oracula Sibyllina](texts/CAVT-274.html) | Multi/Other | Denis 2000 Ch. 32 (pp. 947-992) | Ch. 39 (Sibylline Oracles) | OTP 1:317-472 (Sibylline Oracles) | APOT 2:368-406 (Sibylline Oracles) | — | **Live Edition** (`SibOr.xml`) |
+| **CAVT-275** | 275 | [Sibylla Tiburtina](texts/CAVT-275.html) | Latin | — | Ch. 39 (Sibylline Oracles / Tiburtine Sibyl) | — | — | — | **Live Edition** (`SibTib.xml`) |
 
 ---
 
@@ -180,7 +181,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 112
+- **Active Live Editions in OCP XML**: 113
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
