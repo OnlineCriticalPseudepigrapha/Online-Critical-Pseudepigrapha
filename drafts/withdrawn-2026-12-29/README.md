@@ -7,7 +7,6 @@ from the site in `_config.yml`. Each needs the work below before it goes back to
 | File | CAVT | Before republishing |
 |---|---|---|
 | HistJosSyr | 109 | Every line is stored in reverse character order. Reverse it (watch combining marks), then proofread the HTR. |
-| BaruchGnost | 236 | Breaks off mid-word in V.26. Needs the rest of V.26-28 and a clean transcription. |
 | SibTib | 275 | Includes Sackur's apparatus, book index and imprint. |
 | PsMeth | 254 | Raw OCR with apparatus numbered as text. |
 | Ginza | 15 | Raw OCR with notes and indexes numbered as text. |
@@ -16,4 +15,4 @@ from the site in `_config.yml`. Each needs the work below before it goes back to
 | LibMon | 144 | Apparatus notes are numbered as text units; move them to readings or notes. |
 | PsalmiSyr | 204 | Syriac only (the corrected English is live). Psalms I-II are an unproofread transcription with [?] marks; Psalms III-V are HTR with every line reversed. Retranscribe from Wright 1887, pp. 258-263. |
 
-Repaired and republished on 2026-12-29: Aphikia (165), SermoDan (258), VisDanUlt (255, now Vassiliev 5 gamma, pp. 43-47); Vassiliev 5 beta is the new VisDanNov (257). The Clavis (Haelewyck, pp. 206-208) gives these page ranges. SeferEliyahu (168) was also repaired and republished, with the notes turned into variant readings. ParaphrSeth (51) and HistJosGr (108, now with Milne no. 227) were retranscribed from page images and republished.
+Repaired and republished on 2026-12-29: Aphikia (165), SermoDan (258), VisDanUlt (255, now Vassiliev 5 gamma, pp. 43-47); Vassiliev 5 beta is the new VisDanNov (257). The Clavis (Haelewyck, pp. 206-208) gives these page ranges. SeferEliyahu (168) was also repaired and republished, with the notes turned into variant readings. ParaphrSeth (51) and HistJosGr (108, now with Milne no. 227) were retranscribed from page images and republished. BaruchGnost (236) was retranscribed in full and republished.

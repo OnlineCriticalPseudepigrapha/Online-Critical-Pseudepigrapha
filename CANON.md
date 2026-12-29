@@ -153,6 +153,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-225** | 225 | [Paralipomena Jeremiae](texts/CAVT-225.html) | Multi/Other | — | Ch. 11 (4 Baruch (Paraleipomena Jeremiou)) | OTP 2:413-425 (4 Baruch / Paraleipomena Jeremiou) | — | AOT 813-833 (4 Baruch) | **Live Edition** (`4Bar.xml`) |
 | **CAVT-233** | 233 | [Apocalypsis Baruch syriaca](texts/CAVT-233.html) | Syriac | — | Ch. 9 (2 Baruch (Syriac Apocalypse of Baruch)) | OTP 1:615-652 (2 Baruch / Syriac Apocalypse) | APOT 2:470-526 (2 Baruch) | AOT 835-895 (2 Baruch) | **Live Edition** (`2Bar.xml`) |
 | **CAVT-235** | 235 | [Apocalypsis Baruch graeca](texts/CAVT-235.html) | Greek | — | Ch. 10 (3 Baruch (Greek Apocalypse of Baruch)) | OTP 1:653-679 (3 Baruch / Greek Apocalypse) | APOT 2:527-541 (3 Baruch) | AOT 897-914 (3 Baruch) | **Live Edition** (`3Bar.xml`) |
+| **CAVT-236** | 236 | [Baruch Gnosticus, auctore Justino Gnostico](texts/CAVT-236.html) | Greek | — | — | — | — | — | **Live Edition** (`BaruchGnost.xml`) |
 | **CAVT-240** | 240 | [Qumran. Lamentationes apocryphae (4Q179, 4Q501) (hebraice)](texts/CAVT-240.html) | Hebrew | — | — | — | — | — | **Live Edition** (`Q_CAVT240.xml`) |
 | **CAVT-242** | 242 | [Qumran. Pseudo-Ezechiel (4Q385, 4Q386, 4Q387, 4Q388, 4Q391?) (hebraice)](texts/CAVT-242.html) | Hebrew | — | Ch. 18 (Apocryphon of Ezekiel / 4Q385-391 Pseudo-Ezekiel) | — | — | — | **Live Edition** (`Q_CAVT242.xml`) |
 | **CAVT-243** | 243 | [Qumran. Noua Jerusalem (1Q32, 2Q24, 4Q232?, 4Q554, 4Q555, 5Q15, 11Q18) (hebraice et aramaice)](texts/CAVT-243.html) | Aramaic | — | Ch. 18 (Apocryphon of Ezekiel (Qumran New Jerusalem Text)) | — | — | — | **Live Edition** (`Q_CAVT243.xml`) |
@@ -179,7 +180,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 111
+- **Active Live Editions in OCP XML**: 112
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
