@@ -60,6 +60,7 @@ const OCP_DOCUMENTS = [
   { filename: 'PssSol.xml', title: 'Psalms of Solomon', lang: 'Greek' },
   { filename: 'RevEsdr.xml', title: 'Revelatio Esdrae de qualitatibus anni', lang: 'Latin' },
   { filename: 'Sedrach.xml', title: 'Apocalypse of Sedrach', lang: 'Greek' },
+  { filename: 'SeferEliyahu.xml', title: 'Sefer Eliyahu (Hebrew Apocalypse of Elijah)', lang: 'Hebrew' }, title: 'Apocalypse of Sedrach', lang: 'Greek' },
   { filename: 'SibTib.xml', title: 'Sibylla Tiburtina', lang: 'Latin' },
   { filename: 'SibOr.xml', title: 'Sibylline Oracles', lang: 'Greek' },
   { filename: 'T12P.xml', title: 'Testaments of the Twelve Patriarchs', lang: 'Greek' },
