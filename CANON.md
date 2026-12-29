@@ -41,9 +41,9 @@
 | **CAVT-JH-16** | [Pseudo-Orpheus — Diatheke (Testament of Orpheus)](texts/CAVT-JH-16.html) | Greek | Denis 2000 Ch. 35 (pp. 1062–1106) | Ch. 58 (Orphica) | OTP 2:795-801 (Orphica) | — | — | **Live Edition** (`PsOrph.xml`) |
 | **CAVT-JH-17** | [Hellenistic Synagogal Prayers — 16 Synagogal Prayers in Apostolic Constitutions 7-8](texts/CAVT-JH-17.html) | Greek | Denis 2000 Ch. 38 §10 (pp. 1280–1282) | Ch. 20 (Hellenistic Synagogal Prayers) | OTP 2:671-697 (Hellenistic Synagogal Prayers) | — | — | **Gap** (—) |
 | **CAVT-JH-18** | [Sentences of the Syriac Menander — Syriac Sapiential Florilegium](texts/CAVT-JH-18.html) | Syriac | — | Ch. 33 (Syriac Menander) | OTP 2:583-606 (Syriac Menander) | — | — | **Gap** (—) |
-| **CAVT-JH-19** | [Damascus Document (Zadokite Fragments / CD)](texts/CAVT-JH-19.html) | Hebrew | — | Ch. 14 (Damascus Document) | — | APOT 2:785-834 (Fragments of a Zadokite Work) | — | **In Progress** (`CD.xml`) |
+| **CAVT-JH-19** | [Damascus Document (Zadokite Fragments / CD)](texts/CAVT-JH-19.html) | Hebrew | — | — | — | APOT 2:785-834 (Fragments of a Zadokite Work) | — | **In Progress** (`CD.xml`) |
 | **CAVT-JH-20** | [Pirke Aboth (Sayings of the Jewish Fathers)](texts/CAVT-JH-20.html) | Hebrew | — | — | — | APOT 2:686-714 (Pirke Aboth) | — | **Gap** (—) |
-| **CAVT-JH-21** | [Apocalypse of Sedrach (independent unit)](texts/CAVT-JH-21.html) | Greek | — | Ch. 40 (Apocalypse of Sedrach) | OTP 1:605-613 (Apocalypse of Sedrach) | — | AOT 953-966 (Apocalypse of Sedrach) | **Live Edition** (`Sedrach.xml`) |
+| **CAVT-JH-21** | [Apocalypse of Sedrach (independent unit)](texts/CAVT-JH-21.html) | Greek | — | — | OTP 1:605-613 (Apocalypse of Sedrach) | — | AOT 953-966 (Apocalypse of Sedrach) | **Live Edition** (`Sedrach.xml`) |
 | **CAVT-JH-22** | [Visio Beati Esdrae (Latin)](texts/CAVT-JH-22.html) | Latin | — | Ch. 19 (Vision of Ezra) | OTP 1:581-590 (Vision of Ezra) | — | AOT 943-951 (Vision of Esdras) | **Live Edition** (`Esdl.xml`) |
 
 ---
