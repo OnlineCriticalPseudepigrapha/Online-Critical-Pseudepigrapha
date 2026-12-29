@@ -33,6 +33,7 @@
 <!ATTLIST unit id CDATA #REQUIRED>
 <!ATTLIST unit group CDATA "0">
 <!ATTLIST unit parallel CDATA #IMPLIED>
+<!ATTLIST unit linebreak CDATA #IMPLIED>
 <!ELEMENT reading (#PCDATA | w)*>
 <!ATTLIST reading option CDATA #REQUIRED>
 <!ATTLIST reading mss CDATA #REQUIRED>
