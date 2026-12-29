@@ -33,6 +33,35 @@ CATALOG_PATH = os.path.join(BASE_DIR, 'static', 'data', 'catalog.json')
 OVERRIDES_DIR = os.path.join(BASE_DIR, 'static', 'data', 'overrides')
 
 
+# Works whose crosswalk `dossier` is mainly about a different work (the dossier
+# mentions them only in an appendix or index). Its overview, witness and edition
+# sections describe that other work, so they must not appear on these pages.
+# The pages fall back to the work's own Clavis entry instead.
+SECONDARY_IN_DOSSIER = {
+    # 1_Enoch.md
+    'CAVT-060', 'CAVT-062', 'CAVT-063', 'CAVT-064', 'CAVT-065', 'CAVT-068',
+    'CAVT-069', 'CAVT-071', 'CAVT-076', 'CAVT-082',
+    # 4_Ezra.md
+    'CAVT-184', 'CAVT-185', 'CAVT-186', 'CAVT-188', 'CAVT-189', 'CAVT-266',
+    'CAVT-JH-21', 'CAVT-JH-22',
+    'CAVT-200',                                      # 4_Maccabees.md
+    'CAVT-168', 'CAVT-169',                          # Apocalypse_of_Elijah.md
+    'CAVT-242',                                      # Apocryphon_of_Ezekiel.md
+    'CAVT-109',                                      # History_of_Joseph.md
+    'CAVT-079',                                      # Jubilees.md
+    'CAVT-106',                                      # Prayer_of_Joseph.md
+    'CAVT-011',                                      # Primary_Adam_Literature.md
+    'CAVT-275',                                      # Sibylline_Oracles.md
+    'CAVT-098', 'CAVT-099', 'CAVT-100',              # Testament_of_Abraham.md
+    'CAVT-122', 'CAVT-123', 'CAVT-124', 'CAVT-125',  # Testament_of_Moses.md
+    'CAVT-161',                                      # Testament_of_Solomon.md
+    'CAVT-120', 'CAVT-153',                          # Testaments_of_the_Twelve_Patriarchs.md
+}
+
+# Supplement entries described in the Clavis under another number.
+CLAVIS_ALIAS = {'CAVT-JH-21': '184'}  # Sedrach is no. 184.ii
+
+
 def load_overrides():
     """Return {ID: override} from static/data/overrides/<ID>.json.
 
@@ -226,7 +255,7 @@ def main():
             if fields.get('bibliography'): biblio_html = markdown_to_html(fields['bibliography'])
 
         # 2. From Dossier (for both live and gap texts)
-        if dossier_file in dossiers:
+        if dossier_file in dossiers and ocp_id not in SECONDARY_IN_DOSSIER:
             d_sections = dossiers[dossier_file]
             if not overview_html:
                 for k, v in d_sections.items():
@@ -245,10 +274,10 @@ def main():
                         break
 
         # 3. From CAVT Snippets
-        cavt_info = parse_cavt_snippet(cavt_no)
+        cavt_info = parse_cavt_snippet(CLAVIS_ALIAS.get(ocp_id, cavt_no))
         if cavt_info.get('raw_cavt'):
             cavt_verbatim = cavt_info['raw_cavt']
-            if not mss_html and not biblio_html:
+            if not biblio_html:
                 cavt_entry_lines = cavt_verbatim.split('\n')
                 biblio_html = f'<pre class="stub-codebox"><code>{cavt_verbatim}</code></pre>'
 
