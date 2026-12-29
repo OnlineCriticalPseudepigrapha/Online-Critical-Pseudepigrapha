@@ -14,6 +14,7 @@ const OCP_DOCUMENTS = [
   { filename: '4Macc.xml', title: '4 Maccabees', lang: 'Greek' },
   { filename: '4Q548.xml', title: '4Q548 (Dead Sea Scrolls)', lang: 'Aramaic' },
   { filename: '5Ezra.xml', title: '5 Ezra (Latin)', lang: 'Latin' },
+  { filename: '5Macc.xml', title: '5 Maccabees', lang: 'English' }, title: '5 Ezra (Latin)', lang: 'Latin' },
   { filename: '6Ezra.xml', title: '6 Ezra (Latin)', lang: 'Latin' },
   { filename: 'AdamEve.xml', title: 'Life of Adam and Eve', lang: 'Greek' },
   { filename: 'Amram.xml', title: 'Visions of Amram', lang: 'Aramaic' },
