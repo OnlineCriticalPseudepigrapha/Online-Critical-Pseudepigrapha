@@ -720,10 +720,44 @@ class OcpReaderApp {
     return this.introsPromise;
   }
 
+  async loadZoteroLinks() {
+    if (!this.zoteroPromise) {
+      this.zoteroPromise = Promise.all([
+        fetch('static/data/catalog.json').then(r => r.ok ? r.json() : []).catch(() => []),
+        fetch('static/data/zotero_links.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
+      ]).then(([catalog, zotero]) => ({ catalog, zotero }))
+        .catch(() => {
+          this.zoteroPromise = null;
+          return { catalog: [], zotero: {} };
+        });
+    }
+    return this.zoteroPromise;
+  }
+
+  zoteroSectionHtml() {
+    const entry = this.zoteroData;
+    if (!entry) return '';
+    const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const items = (entry.public_items || []).slice(0, 10);
+    const listHtml = items.length > 0
+      ? `<ul style="padding-left:18px; margin-top:8px; font-size:0.88rem; color:var(--text-muted);">
+          ${items.map(it => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.citation)}</a> <a href="${esc(it.zotero_url)}" target="_blank" rel="noopener" style="font-size:0.82em; opacity:0.8;">[Zotero]</a></li>`).join('')}
+        </ul>`
+      : '';
+    return `
+      <div class="drawer-section">
+        <h4>Bibliography (Zotero)</h4>
+        <p><a href="${esc(entry.collection_url)}" target="_blank" rel="noopener" class="btn-header" style="display:inline-flex;">Browse ${entry.item_count} items in Zotero &nearr;</a></p>
+        ${listHtml}
+      </div>`;
+  }
+
   async populateInfoDrawer() {
     if (!this.book) return;
     const drawerTitle = document.getElementById('drawerDocTitle');
     const drawerBody = document.getElementById('drawerDocBody');
+    const requestedDoc = this.activeDoc;
+    this.zoteroData = null;
 
     // Render everything except the intro immediately, then stream the
     // introduction/body fields in when the JSON arrives.
@@ -754,6 +788,7 @@ class OcpReaderApp {
         <p><strong>Versions:</strong> ${this.book.versions.map(v => v.title + ' (' + v.language + ')').join(', ')}</p>
       </div>
       ${mssListHtml}
+      ${this.zoteroSectionHtml()}
       <div class="drawer-section">
         <h4>How to Cite This Edition</h4>
         <div style="background:var(--bg-panel-secondary); padding:12px; border-radius:6px; font-family:var(--font-body); font-size:0.95rem;">
@@ -771,16 +806,18 @@ class OcpReaderApp {
 
     drawerBody.innerHTML = drawerHtml();
 
-    const intros = await this.loadIntros();
+    const [intros, zdata] = await Promise.all([this.loadIntros(), this.loadZoteroLinks()]);
+    if (this.activeDoc !== requestedDoc) return;
     // Re-render only if the user hasn't switched documents while we waited.
     const introKey = intros && (intros.documents[this.activeDoc] ? this.activeDoc : INTRO_ALIASES[this.activeDoc]);
     if (introKey && intros.documents[introKey]) {
       this.introData = Object.assign({_docKey: this.activeDoc}, intros.documents[introKey]);
-      drawerBody.innerHTML = drawerHtml();
     } else if (!intros) {
       this.introData = null;
-      drawerBody.innerHTML = drawerHtml(); // leaves "not available" placeholder in place
     }
+    const catMatch = (zdata.catalog || []).find(e => e.filename === this.activeDoc);
+    this.zoteroData = (catMatch && zdata.zotero && zdata.zotero[catMatch.id]) || null;
+    drawerBody.innerHTML = drawerHtml();
   }
 
   // Per-document "how to cite" text (with that document's own editors),
