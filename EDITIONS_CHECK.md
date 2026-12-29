@@ -104,3 +104,18 @@ Zotero: the 2nd and 3rd batches are not yet added. ~/.config/zotero/config.json 
 | 135 | `AdamEve.xml` | Greek counterpart of CAVT-001 (Vita Adae et Euae / Apocalypsis Moysi); see AdamEve.xml. |
 | 266 | `Sedrach.xml` | Duplicate catalog entry of CAVT-JH-21 (Apocalypse of Sedrach); see Sedrach.xml. |
 | 002 | `VitaAdaeSync.xml` | Syncellus excerpt of Life of Adam, Dindorf 1829 pp. 7-9 (commit 7facc79). |
+
+## Newly Placed PDFs in `raw/editions/` (2026-12-29)
+
+| File | CAVT | Licence / Status | Notes |
+|---|---|---|---|
+| `Bedjan1891_HistoireJoseph_text.pdf` | `CAVT-109` | **PD** (Paris/Leipzig 1891) | 390 pp.; Syriac text begins PDF p. 17. Kraken OCR (`syr_print_seg03_91.mlmodel` + `omnisyr_best.mlmodel`) running on `kpenner-desktop` GPU (`cuda:0`). |
+| `monumentasacrae01monugoog.pdf` | — | PD | Verified to be *Monumenta sacra et profana* **Tom. I, Fasc. I**, not Fasc. II (1866) needed for `CAVT-234`. |
+| `booksofenocharam0000mili.pdf` | `CAVT-062` | Copyright (local ref only) | Milik 1976; do not publish to public CC BY 4.0 repo. |
+| `Stuckenbruck1997_Book_of_Giants_from_Qumran_TSAJ63.pdf` | `CAVT-062` | Copyright (local ref only) | Stuckenbruck 1997 (TSAJ 63); do not publish to public repo. |
+| `Nickelsburg1976_Studies_on_the_Testament_of_Abraham_SCS6.pdf` | `CAVT-070` | Copyright (local ref only) | Pearson 1976 (*Fragmenta coptica Henoch I*); do not publish to public repo. |
+| `OrlovBoccaccini2012_New_Perspectives_on_2_Enoch.pdf` | `CAVT-071` | Copyright (local ref only) | Hagen 2012 (*Fragmenta coptica Henoch II*); do not publish to public repo. |
+| `facsimileedition0005unse.pdf` | `CAVT-012` | Copyright (local ref only) | NHC V,5 facsimile (*Apocalypsis Adae*); do not publish to public repo. |
+| `Morard1985_LApocalypse_dAdam_BCNH15.pdf` | `CAVT-012` | Copyright (local ref only) | Morard 1985 (BCNH 15); do not publish to public repo. |
+| `textsconcordance0000ston.pdf` | — | Copyright (local ref only) | Stone, *Texts and Concordances of the Armenian Adam Literature* (local ref). |
+| `armenianapocryph0000unse.pdf` | — | Copyright (local ref only) | Stone, *Armenian Apocrypha* (local ref). |
