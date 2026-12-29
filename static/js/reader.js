@@ -118,6 +118,8 @@ const OCP_DOCUMENTS = [
   { filename: 'VisDanUlt.xml', title: "Ultima visio Danielis (Last Vision of Daniel)", lang: 'Greek' },
   { filename: 'VisDanNov.xml', title: "Visio Danielis de tempore novissimo", lang: 'Greek' },
   { filename: 'SeferEliyahu.xml', title: "Sefer Eliyahu (Hebrew Apocalypse of Elijah)", lang: 'Hebrew' },
+  { filename: 'ParaphrSeth.xml', title: "Paraphrasis Seth (Hippolytus, Refutatio V.19–22)", lang: 'Greek' },
+  { filename: 'HistJosGr.xml', title: "Historia Joseph (Greek fragments)", lang: 'Greek' },
   { filename: 'SermoDan.xml', title: "Sermo Johannis Chrysostomi e visionibus Danielis", lang: 'Greek' },
   { filename: 'Aphikia.xml', title: "The Story of Aphikia", lang: 'English' },
 ];

@@ -65,6 +65,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-018** | 18 | [Historia paenitentiae Adae et Euae (armeniace)](texts/CAVT-018.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Armenian Penitence)) | — | — | — | **Live Edition** (`PenAdam.xml`) |
 | **CAVT-019** | 19 | [Dicta Adae ad Seth (armeniace)](texts/CAVT-019.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Words of Adam to Seth)) | — | — | — | **Live Edition** (`WordsAdamSeth.xml`) |
 | **CAVT-020** | 20 | [Mors Adae (armeniace)](texts/CAVT-020.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Death of Adam)) | — | — | — | **Live Edition** (`DeathAdamArm.xml`) |
+| **CAVT-051** | 51 | [Paraphrasis Seth](texts/CAVT-051.html) | Greek | — | — | — | — | — | **Live Edition** (`ParaphrSeth.xml`) |
 | **CAVT-060** | 60 | [Qumran. Oratio Enosh (4Q369) (hebraice)](texts/CAVT-060.html) | Hebrew | — | Ch. 15 (1 Enoch / Qumran (4Q369 Prayer of Enosh)) | — | — | — | **Live Edition** (`Q_CAVT060.xml`) |
 | **CAVT-061** | 61 | [Henoch aethiopicus](texts/CAVT-061.html) | Greek | — | Ch. 15 (1 Enoch (Ethiopic Enoch / Aramaic 4Q201-212)) | OTP 1:5-89 (1 Enoch / Ethiopic Enoch) | APOT 2:163-281 (Book of Enoch) | AOT 169-319 (1 Enoch) | **Live Edition** (`1En.xml`) |
 | **CAVT-064** | 64 | [Qumran. Dicta Michael (4Q529, 6Q23) (aramaice)](texts/CAVT-064.html) | Aramaic | — | Ch. 15 (1 Enoch / Words of Michael (4Q529, 6Q23)) | — | — | — | **Live Edition** (`Q_CAVT064.xml`) |
@@ -87,7 +88,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-105** | 105 | [Joseph et Aseneth](texts/CAVT-105.html) | Multi/Other | — | Ch. 26 (Joseph and Aseneth (Greek, Syriac, Latin)) | OTP 2:177-247 (Joseph and Aseneth) | — | AOT 465-503 (Joseph and Aseneth) | **Live Edition** (`JosAsen.xml`) |
 | **CAVT-106** | 106 | [Qumran. Apocryphon Joseph (2Q22, 4Q371, 4Q372, 4Q373) (hebraice)](texts/CAVT-106.html) | Hebrew | — | Ch. 28 (Prayer of Joseph / 4Q371-373 Apocryphon of Joseph) | — | — | — | **Live Edition** (`Q_CAVT106.xml`) |
 | **CAVT-107** | 107 | [Oratio Joseph (fragmenta graeca in citationibus)](texts/CAVT-107.html) | Greek | — | Ch. 28 (Prayer of Joseph (Origen citations)) | OTP 2:699-714 (Prayer of Joseph) | — | — | **Live Edition** (`OrJos.xml`) |
-| **CAVT-108** | 108 | [Historia Joseph (fragmenta graeca)](texts/CAVT-108.html) | Greek | — | Ch. 27 (History of Joseph (P. Lond. 121, Bodl. gr. th. d. 3)) | OTP 2:467-475 (History of Joseph) | — | — | **Gap** (—) |
+| **CAVT-108** | 108 | [Historia Joseph (fragmenta graeca)](texts/CAVT-108.html) | Greek | — | Ch. 27 (History of Joseph (P. Lond. 113, Bodl. gr. th. d. 3)) | OTP 2:467-475 (History of Joseph) | — | — | **Live Edition** (`HistJosGr.xml`) |
 | **CAVT-117** | 117 | [Mors Joseph (aethiopice)](texts/CAVT-117.html) | Ethiopic | — | — | — | — | — | **Live Edition** (`DeathJos.xml`) |
 | **CAVT-118** | 118 | [Testamentum XII patriarcharum](texts/CAVT-118.html) | Multi/Other | — | Ch. 44 (Testaments of the Twelve Patriarchs) | OTP 1:775-828 (Testaments of the Twelve Patriarchs) | APOT 2:282-367 (Testaments of the XII Patriarchs) | AOT 505-600 (Testaments of the Twelve Patriarchs) | **Live Edition** (`T12P.xml`) |
 | **CAVT-120** | 120 | [Qumran. Testamentum Qahat (4Q542) (aramaice)](texts/CAVT-120.html) | Aramaic | — | Ch. 44 (Testaments of Twelve Patriarchs / 4Q542 Testament of Qahat) | — | — | — | **Live Edition** (`Q_CAVT120.xml`) |
@@ -178,7 +179,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 109
+- **Active Live Editions in OCP XML**: 111
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
