@@ -42,6 +42,7 @@ const OCP_DOCUMENTS = [
   { filename: 'Justus.xml', title: 'Justus of Tiberias', lang: 'Greek' },
   { filename: 'LAB.xml', title: 'Liber Antiquitatum Biblicarum (Pseudo-Philo, Latin)', lang: 'Latin' },
   { filename: 'LetAris.xml', title: 'Letter of Aristeas to Philocrates', lang: 'Greek' },
+  { filename: 'LibMon.xml', title: 'Liber Monas (Eighth Book of Moses)', lang: 'Greek' },
   { filename: 'LivPro.xml', title: 'Lives of the Prophets', lang: 'Greek' },
   { filename: 'Mois.xml', title: 'Assumption of Moses', lang: 'Latin' },
   { filename: 'NarrMois.xml', title: 'Narratio de Moyse et Josue', lang: 'Greek' },
