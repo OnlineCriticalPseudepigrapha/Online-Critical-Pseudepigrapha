@@ -19,11 +19,17 @@
             <name>4Q242</name>
             <bibl>Qumran manuscript 4Q242 (Abegg/ETCBC DSS, used by permission).</bibl>
           </witness>
+          <witness xml:id="LEDSS">
+            <abbr type="siglum">LEDSS</abbr>
+            <name>Lexham English Dead Sea Scrolls</name>
+            <bibl>Lexham English Dead Sea Scrolls (used by permission).</bibl>
+          </witness>
         </listWit>
       </sourceDesc>
     </fileDesc>
     <profileDesc><langUsage>
       <language ident="und">und</language>
+      <language ident="en">en</language>
     </langUsage></profileDesc>
   </teiHeader>
   <text xml:lang="und">
@@ -74,6 +80,23 @@
           </app>
           <app xml:id="u13_ver_Aramaic">
             <lem wit="#4Q242">[...][...] [...][...].</lem>
+          </app>
+        </div>
+      </div>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <div type="section" n="4Q242" xml:id="Q_CAVT251.ver_English.4Q242">
+          <app xml:id="uen_0_ver_English">
+            <lem wit="#LEDSS">::: {custom-style="ScrollIntro"}</lem>
+          </app>
+          <app xml:id="uen_1_ver_English">
+            <lem wit="#LEDSS">4Q242, known as the Prayer of Nabonidus, presents an account of the Babylonian king’s encounter with divine intervention. It highlights themes of repentance and healing through prayer, illustrating how Nabonidus sought redemption from his afflictions.</lem>
+          </app>
+          <app xml:id="uen_2_ver_English">
+            <lem wit="#LEDSS">:::</lem>
+          </app>
+          <app xml:id="uen_3_ver_English">
+            <lem wit="#LEDSS">[f1_3]{custom-style="Column"} [1]{custom-style="LineNumber"} The words of the prayer that Nebuchadnezzar, king of Babylon, the great king, prayed when he was stricken with a disease in a man by the word of God in the south. I, Nebuchadnezzar, was stricken with a disease in a man in the south by the word of God for seven years. And when God set his face upon me, he healed me and forgave my sin. He is a Jew from the exiles. He came to me and said, 'Hoi,' and wrote to do honor and greatness for the name of God upon me. And thus I wrote: I, Nebuchadnezzar, was stricken with a disease in a man in the south by the word of God upon me for seven years. I prayed before the God of silver and gold, bronze, iron, wood, and stone, and precious stones, from when I thought that the gods of the nations … wealth or … peace … [f4]{custom-style="Column"} [1]{custom-style="LineNumber"} … outside the multitude I dreamed … from it I will change. Peace, my well-being will return to me … mercy I could not … as you are …</lem>
           </app>
         </div>
       </div>

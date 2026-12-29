@@ -19,11 +19,17 @@
             <name>4Q464</name>
             <bibl>Qumran manuscript 4Q464 (Abegg/ETCBC DSS, used by permission).</bibl>
           </witness>
+          <witness xml:id="LEDSS">
+            <abbr type="siglum">LEDSS</abbr>
+            <name>Lexham English Dead Sea Scrolls</name>
+            <bibl>Lexham English Dead Sea Scrolls (used by permission).</bibl>
+          </witness>
         </listWit>
       </sourceDesc>
     </fileDesc>
     <profileDesc><langUsage>
       <language ident="he">he</language>
+      <language ident="en">en</language>
     </langUsage></profileDesc>
   </teiHeader>
   <text xml:lang="he">
@@ -255,6 +261,32 @@
           </app>
           <app xml:id="u66_ver_Hebrew">
             <lem wit="#4Q464">[...] [...]ל[...].</lem>
+          </app>
+        </div>
+      </div>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <div type="section" n="4Q464" xml:id="Q_CAVT092.ver_English.4Q464">
+          <app xml:id="uen_0_ver_English">
+            <lem wit="#LEDSS">::: {custom-style="ScrollIntro"}</lem>
+          </app>
+          <app xml:id="uen_1_ver_English">
+            <lem wit="#LEDSS">This manuscript comprises eleven poorly preserved fragments written by the same scribe, coming from the same composition based on inferred subject matter, and arranged according to biblical chronology. It contains more than one column of writing, featuring upper margins, intercolumnar spaces, and horizontal and vertical dry lines. Several blank lines appear throughout the text, following passages involving promises or incidents given eschatological interpretations. The presence of the word פשר, biblical citations with formulaic introductions, and eschatological character based on narratives about the patriarchs indicate that this is not a simple narrative apocryphon.</lem>
+          </app>
+          <app xml:id="uen_2_ver_English">
+            <lem wit="#LEDSS">:::</lem>
+          </app>
+          <app xml:id="uen_3_ver_English">
+            <lem wit="#LEDSS">::: {custom-style="ScrollSource"}</lem>
+          </app>
+          <app xml:id="uen_4_ver_English">
+            <lem wit="#LEDSS">DJD XIX, 216</lem>
+          </app>
+          <app xml:id="uen_5_ver_English">
+            <lem wit="#LEDSS">:::</lem>
+          </app>
+          <app xml:id="uen_6_ver_English">
+            <lem wit="#LEDSS">[f1]{custom-style="Column"} [1]{custom-style="LineNumber"} … in Abraham son of Terah … Haran … [f10]{custom-style="Column"} [1]{custom-style="LineNumber"} … an ox … they sold him … [f11]{custom-style="Column"} [1]{custom-style="LineNumber"} She … they … sheep … he who from … [f2]{custom-style="Column"} [1]{custom-style="LineNumber"} … for if … tongue he … people with … [f3i]{custom-style="Column"} [1]{custom-style="LineNumber"} … servant … in one … carcass … to Abraham … forever because he … called the tongue of holiness … turned to the nations a clear language … [f3ii]{custom-style="Column"} [1]{custom-style="LineNumber"} The … judgment … and in … as he said to Abraham, 'You shall surely know that your seed will be a stranger in a land not theirs, and they will serve them and afflict them four hundred years … and he lay with his fathers … its interpretation concerning … not … [f4]{custom-style="Column"} [1]{custom-style="LineNumber"} … rising … to eighty years … [f5i]{custom-style="Column"} [1]{custom-style="LineNumber"} … what … with … [f5ii]{custom-style="Column"} [1]{custom-style="LineNumber"} And outside … and he placed waters … there will be a place where the waters … to destroy the earth, for their way … opened and not … [f6]{custom-style="Column"} [1]{custom-style="LineNumber"} … the … his hand and not … your hand to the youth, and do nothing to him … made him a burnt offering … its interpretation … [f7]{custom-style="Column"} [1]{custom-style="LineNumber"} … the sons were fifteen years old … from Beersheba to go to Haran and … he said to give him the land … [5]{custom-style="LineNumber"} … Jacob to Esau … lion, one hundred sheep … years Jacob … the daughters of Shechem … [f8]{custom-style="Column"} [1]{custom-style="LineNumber"} … Jacob … years … [f9]{custom-style="Column"} [1]{custom-style="LineNumber"} … Bethel …</lem>
           </app>
         </div>
       </div>

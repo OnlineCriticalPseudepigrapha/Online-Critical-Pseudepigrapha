@@ -19,11 +19,17 @@
             <name>4Q550</name>
             <bibl>Qumran manuscript 4Q550 (Abegg/ETCBC DSS, used by permission).</bibl>
           </witness>
+          <witness xml:id="LEDSS">
+            <abbr type="siglum">LEDSS</abbr>
+            <name>Lexham English Dead Sea Scrolls</name>
+            <bibl>Lexham English Dead Sea Scrolls (used by permission).</bibl>
+          </witness>
         </listWit>
       </sourceDesc>
     </fileDesc>
     <profileDesc><langUsage>
       <language ident="und">und</language>
+      <language ident="en">en</language>
     </langUsage></profileDesc>
   </teiHeader>
   <text xml:lang="und">
@@ -227,6 +233,23 @@
           </app>
           <app xml:id="u58_ver_Aramaic">
             <lem wit="#4Q550">[...] [...].</lem>
+          </app>
+        </div>
+      </div>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <div type="section" n="4Q550" xml:id="Q_CAVT191.ver_English.4Q550">
+          <app xml:id="uen_0_ver_English">
+            <lem wit="#LEDSS">::: {custom-style="ScrollIntro"}</lem>
+          </app>
+          <app xml:id="uen_1_ver_English">
+            <lem wit="#LEDSS">4Q550, known as "Jews at the Persian Court," presents narratives set in a Persian context, reminiscent of biblical figures like Joseph and Daniel. This scroll represents a fusion of Jewish storytelling and Persian court life, highlighting themes such as loyalty, intrigue, and reward, which parallel the Book of Esther. While debates exist on its direct connections to Esther, 4Q550 reflects the broader tradition of court tales in ancient Jewish literature. The fragments suggest a complex relationship with the Esther narrative, indicating the scroll's potential role in understanding Jewish identity and storytelling during the Second Temple period.</lem>
+          </app>
+          <app xml:id="uen_2_ver_English">
+            <lem wit="#LEDSS">:::</lem>
+          </app>
+          <app xml:id="uen_3_ver_English">
+            <lem wit="#LEDSS">[f1]{custom-style="Column"} [1]{custom-style="LineNumber"} And they listened to the interpretation of your father … and in royal garments … to do the work of the king, as much as you received … [3]{custom-style="LineNumber"} At that time, the patience of the king … the books of his father were brought before him, and among the books a single scroll was found, sealed with seven seals, with the seal of Darius his father. [5]{custom-style="LineNumber"} The matter of Darius the king, to his servants who rule in the land: Peace. [6]{custom-style="LineNumber"} The opening of the city that was found written in it: Darius the king to the kings who will reign after him and to his servants who rule: Peace. [7]{custom-style="LineNumber"} Let it be known to you that all oppression and deceit …</lem>
           </app>
         </div>
       </div>

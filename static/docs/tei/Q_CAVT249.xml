@@ -19,11 +19,17 @@
             <name>4Q246</name>
             <bibl>Qumran manuscript 4Q246 (Abegg/ETCBC DSS, used by permission).</bibl>
           </witness>
+          <witness xml:id="LEDSS">
+            <abbr type="siglum">LEDSS</abbr>
+            <name>Lexham English Dead Sea Scrolls</name>
+            <bibl>Lexham English Dead Sea Scrolls (used by permission).</bibl>
+          </witness>
         </listWit>
       </sourceDesc>
     </fileDesc>
     <profileDesc><langUsage>
       <language ident="und">und</language>
+      <language ident="en">en</language>
     </langUsage></profileDesc>
   </teiHeader>
   <text xml:lang="und">
@@ -86,6 +92,23 @@
           </app>
           <app xml:id="u17_ver_Aramaic">
             <lem wit="#4Q246">ירמה קדמוהי. שלטנה שלטן עלם וכל תהומי.</lem>
+          </app>
+        </div>
+      </div>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <div type="section" n="4Q246" xml:id="Q_CAVT249.ver_English.4Q246">
+          <app xml:id="uen_0_ver_English">
+            <lem wit="#LEDSS">::: {custom-style="ScrollIntro"}</lem>
+          </app>
+          <app xml:id="uen_1_ver_English">
+            <lem wit="#LEDSS">This text, often called the “Son of God Text,” has generated significant scholarly discussion due to its parallels with later Messianic expectations, including the language in Luke 1:32–35.</lem>
+          </app>
+          <app xml:id="uen_2_ver_English">
+            <lem wit="#LEDSS">:::</lem>
+          </app>
+          <app xml:id="uen_3_ver_English">
+            <lem wit="#LEDSS">[f1i]{custom-style="Column"} [1]{custom-style="LineNumber"} … upon him a spirit fell before the throne … [2]{custom-style="LineNumber"} … king of Assyria, you are enraged and your teeth … you have seen and all these things are forever … [4]{custom-style="LineNumber"} … great oppression will come upon the earth … [5]{custom-style="LineNumber"} … and great destruction in the province of … the king of Assyria and Egypt … great will be upon the land … they will serve, and all will labor … [9]{custom-style="LineNumber"} Great will he be called, and by his name will he be designated. [f1ii]{custom-style="Column"} [1]{custom-style="LineNumber"} He will be called Son of God, and they will designate him Son of the Most High. [1]{custom-style="LineNumber"} As the storms of … that you saw, so will their kingdom be. [2]{custom-style="LineNumber"} For years they will rule over the land, and all will crush: people against people, province against province. [4]{custom-style="LineNumber"} Until the people of God arise, and all rest from the sword. [5]{custom-style="LineNumber"} His kingdom is an everlasting kingdom, and all his ways are truth. [5]{custom-style="LineNumber"} He will judge the land in truth, and all will make peace. [6]{custom-style="LineNumber"} The sword will cease from the land, and all provinces will bow down to him. [7]{custom-style="LineNumber"} The great God is his strength; he will wage war for him. Nations will be given into his hand, and all of them he will cast down before him. [9]{custom-style="LineNumber"} His dominion is an eternal dominion, and all the deeps.</lem>
           </app>
         </div>
       </div>

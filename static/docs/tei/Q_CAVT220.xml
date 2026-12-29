@@ -19,11 +19,17 @@
             <name>4Q383</name>
             <bibl>Qumran manuscript 4Q383 (Abegg/ETCBC DSS, used by permission).</bibl>
           </witness>
+          <witness xml:id="LEDSS">
+            <abbr type="siglum">LEDSS</abbr>
+            <name>Lexham English Dead Sea Scrolls</name>
+            <bibl>Lexham English Dead Sea Scrolls (used by permission).</bibl>
+          </witness>
         </listWit>
       </sourceDesc>
     </fileDesc>
     <profileDesc><langUsage>
       <language ident="he">he</language>
+      <language ident="en">en</language>
     </langUsage></profileDesc>
   </teiHeader>
   <text xml:lang="he">
@@ -136,6 +142,14 @@
           </app>
           <app xml:id="u29_ver_Hebrew">
             <lem wit="#4Q383">[...][ירו]שלים [...].</lem>
+          </app>
+        </div>
+      </div>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <div type="section" n="4Q383" xml:id="Q_CAVT220.ver_English.4Q383">
+          <app xml:id="uen_0_ver_English">
+            <lem wit="#LEDSS">[f1]{custom-style="Column"} [1]{custom-style="LineNumber"} Lest … and I, Jeremiah, weep bitterly … it answers in a land not inhabited … because I poured out … to them and because … [f2]{custom-style="Column"} [1]{custom-style="LineNumber"} … returned from behind … and they did not listen to the words of Jeremiah …. [f3]{custom-style="Column"} [1]{custom-style="LineNumber"} … the … and peace for … and he came to …. [f4]{custom-style="Column"} [1]{custom-style="LineNumber"} … and Baruch said with … and not …. [f5]{custom-style="Column"} [1]{custom-style="LineNumber"} … border of greatness … the staff to lead … from …. [f6]{custom-style="Column"} [1]{custom-style="LineNumber"} the prophet … to Egypt … in …. [fA]{custom-style="Column"} [1]{custom-style="LineNumber"} … among … those who profane the covenant, defilers of … their fathers, plunderers of their mothers, the reckless …. [fB]{custom-style="Column"} [1]{custom-style="LineNumber"} … with full hands, with leaven, and … give the blow to him …. [fC]{custom-style="Column"} [1]{custom-style="LineNumber"} … in his strength … thus the hand and … Jerusalem ….</lem>
           </app>
         </div>
       </div>

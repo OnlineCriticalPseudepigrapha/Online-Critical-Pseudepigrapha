@@ -19,11 +19,17 @@
             <name>2Q22</name>
             <bibl>Qumran manuscript 2Q22 (Abegg/ETCBC DSS, used by permission).</bibl>
           </witness>
+          <witness xml:id="LEDSS">
+            <abbr type="siglum">LEDSS</abbr>
+            <name>Lexham English Dead Sea Scrolls</name>
+            <bibl>Lexham English Dead Sea Scrolls (used by permission).</bibl>
+          </witness>
         </listWit>
       </sourceDesc>
     </fileDesc>
     <profileDesc><langUsage>
       <language ident="he">he</language>
+      <language ident="en">en</language>
     </langUsage></profileDesc>
   </teiHeader>
   <text xml:lang="he">
@@ -56,6 +62,14 @@
           </app>
           <app xml:id="u7_ver_Hebrew">
             <lem wit="#2Q22">יתנם למשפט וכל[...].</lem>
+          </app>
+        </div>
+      </div>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <div type="section" n="2Q22" xml:id="Q_CAVT151.ver_English.2Q22">
+          <app xml:id="uen_0_ver_English">
+            <lem wit="#LEDSS">[1]{custom-style="Column"} [1]{custom-style="LineNumber"} … and I did not change, for YHWH our God has shattered them by the sword … and I made siege engines with bows, but … for … war to seize fortified cities and to terrify … and now. [2]{custom-style="Column"} [1]{custom-style="LineNumber"} princes, for I know … that his mercies are upon Israel … he in all his ways, his words, and he … will give them for judgment, and all ….</lem>
           </app>
         </div>
       </div>
