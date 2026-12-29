@@ -3,13 +3,17 @@
 <book filename="LibMon" title="Liber Monas (Eighth Book of Moses)">
   <version author="Dieterich 1891" language="Greek" title="Greek">
     <divisions>
-      <division delimiter="." label="Page"/>
-      <division label="Line"/>
+      <division delimiter="." label="Page" />
+      <division label="Line" />
     </divisions>
     <manuscripts>
       <ms abbrev="Dieterich" language="Greek" show="yes">
         <name>Dieterich 1891 (Abraxas, pp. 167-205)</name>
         <bibliography>Albrecht Dieterich, Abraxas: Studien zur Religionsgeschichte des späteren Altertums (Leipzig: B. G. Teubner, 1891), pp. 167-205. Edition of Papyrus Leidensis J 395 (PGM XIII), Recensions A and B.</bibliography>
+      </ms>
+      <ms abbrev="Apparatus" language="Greek" show="yes">
+        <name>Dieterich 1891 critical apparatus (P, L, A, B)</name>
+        <bibliography>Variant readings and notes from the apparatus criticus of Albrecht Dieterich, Abraxas (1891), pp. 169-205.</bibliography>
       </ms>
     </manuscripts>
     <text>
@@ -17,6 +21,7 @@
         <div number="1">
           <unit id="0">
             <reading option="0" mss="Dieterich ">Θεός.</reading>
+            <reading option="1" mss="Apparatus ">θεός. θεοί will L hier tilgen. Man wird sich aber der Überschrift so vieler griechischer Inschriften erinnern und dieselbe gerade hier sehr bedeutsam finden.</reading>
           </unit>
         </div>
         <div number="2">
@@ -32,21 +37,25 @@
         <div number="4">
           <unit id="3">
             <reading option="0" mss="Dieterich ">Μονὰς ἢ ὀγδόη Μωϋσέως περὶ τοῦ ὀνόματος</reading>
+            <reading option="1" mss="Apparatus ">μουσεως P | Ο̄ P = ὀνόματος</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="4">
             <reading option="0" mss="Dieterich ">τοῦ ἁγίου. περιέχει δὲ οὕτως· ἁγνὸς μεῖνον</reading>
+            <reading option="1" mss="Apparatus ">αγειου P</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="5">
             <reading option="0" mss="Dieterich ">ἡμέρας μα΄ προψηφίσας, ἵνα εἰς τὴν σύνοδον τὴν</reading>
+            <reading option="1" mss="Apparatus ">προψυφικας P</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="6">
             <reading option="0" mss="Dieterich ">ἐν κριῷ καταντήσῃ, ἔχε δὲ οἶκον ἐπίπεδον, ὅπου</reading>
+            <reading option="1" mss="Apparatus ">κρι|κριω an Ende und Anfang zweier Zeilen P</reading>
           </unit>
         </div>
         <div number="8">
@@ -57,31 +66,37 @@
         <div number="9">
           <unit id="8">
             <reading option="0" mss="Dieterich ">πρὸς δυσμὰς βλέπουσα — καὶ ἀναπήξας μέσον τοῦ</reading>
+            <reading option="1" mss="Apparatus ">ich wagte nicht für ἀναπήξας das bei der großen Ähnlichkeit von Π und Ν in den Hs. nahe liegende ἀνανήσας (ἀνανάξας?) zu schreiben (vgl. Eur. Heracl. 243 βωμὸν πέριξ νήσαντες ἀμφήρη ξύλα), da es nicht nötig ist | *(app. prints 9–16 for ll. 11–18?)* μοϋσεως P | βιλος αποκρυφος P</reading>
           </unit>
         </div>
         <div number="10">
           <unit id="9">
             <reading option="0" mss="Dieterich ">οἴκου βωμὸν γήϊνον καὶ ξύλα κυπαρίσσινα,</reading>
+            <reading option="1" mss="Apparatus ">βο^(ω)μον P | γεϊνον P. | αγεια P</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="10">
             <reading option="0" mss="Dieterich ">Μωϋσέως ἱερὰ βίβλος ἀπόκρυφος ἐπικαλου-</reading>
+            <reading option="1" mss="Apparatus ">ονομα | ονοματος an Ende und Anfang der Zeilen P</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="11">
             <reading option="0" mss="Dieterich ">μένη ὀγδόη ἢ ἁγία. ἔστιν δὲ ἡ πρᾶξις τοῦ τὰ</reading>
+            <reading option="1" mss="Apparatus ">ενηαυτου P | παραφιων επιτευξη P | παραφείς L | Es giebt später ἀφέω (Exod. XXXII 32, Ap. II 20: ἀφεῖς) und ἀφίω (Ecclesiast. II 18, ἀφίομεν Matth. VI 12), s. Winer Grammatik des neutest. Sprachidioms S. 77, Veitch Greek Verbs p. 103.</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="12">
             <reading option="0" mss="Dieterich ">πάντα περιέχοντος ὀνόματος· ἔχει δὲ σύστασιν</reading>
+            <reading option="1" mss="Apparatus ">συνψυφικας P</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="13">
             <reading option="0" mss="Dieterich ">ἐν ᾗ αὐτοῦ μηδὲν παραφίων ἐπιτεύξῃ· ἅγνευσον</reading>
+            <reading option="1" mss="Apparatus ">μελλι P</reading>
           </unit>
         </div>
         <div number="15">
@@ -92,6 +107,7 @@
         <div number="16">
           <unit id="15">
             <reading option="0" mss="Dieterich ">ἐν ᾗ μέλλει ἡ σελήνη ἐκλείπειν ἐν κριῷ.</reading>
+            <reading option="1" mss="Apparatus ">αποβαλσαμινα P | ind. gr. p. 821 | ὀποβαλσάμινα L</reading>
           </unit>
         </div>
         <div number="17">
@@ -109,36 +125,43 @@
         <div number="1">
           <unit id="18">
             <reading option="0" mss="Dieterich ">στροβίλους δεξιοὺς δέκα, ἀλέκτορας δύο λευκοὺς ἀσι-</reading>
+            <reading option="1" mss="Apparatus ">στροβ^(ε)ιλους P | ασεινεις P</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="19">
             <reading option="0" mss="Dieterich ">νεῖς τελείους καὶ λύχνους δύο τεταρτημορίους πληρώ-</reading>
+            <reading option="1" mss="Apparatus ">τελεους P | ΠΑΗΡΩCΑC P</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="20">
             <reading option="0" mss="Dieterich ">σας ἐλαίου χρηστοῦ. καὶ μηκέτι ἐπιχέῃς· εἰσελθόν-</reading>
+            <reading option="1" mss="Apparatus ">zu εισελθοντος vgl. ind. gr. p. 825</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="21">
             <reading option="0" mss="Dieterich ">τος γὰρ τοῦ θεοῦ περισσότερον ἐξα[π]ωθήσονται·</reading>
+            <reading option="1" mss="Apparatus ">περισσῶς ‘sehr’, περισσότερον ‘mehr’, ‘zu sehr’, namentlich LXX u. NT. | ἔξω ὠσθήσονται oder ἐξωσθήσονται L | ἐξα[π]ωθήσονται D</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="22">
             <reading option="0" mss="Dieterich ">ἀπηρτίσθω δὲ ἡ τράπεζα τοῖς ἐπιθύμασι τούτοις</reading>
+            <reading option="1" mss="Apparatus ">απυρτισθω P | υ auf Rasur.</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="23">
             <reading option="0" mss="Dieterich ">συγγενικοῖς οὖσι τοῦ θεοῦ· — ἐκ δὲ ταύτης τῆ[ς]</reading>
+            <reading option="1" mss="Apparatus ">ἐκ δὲ ταύτης κτλ. ist eine hinter τοῦ θεοῦ in den Text gekommene Randbemerkung.</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="24">
             <reading option="0" mss="Dieterich ">βίβλου Ἑρμῆς κλέψας τὰ ἐπιθύματα ζ΄ προσεφώ-</reading>
+            <reading option="1" mss="Apparatus ">επιθυματας P | ἐπιθύματα ζ΄ D</reading>
           </unit>
         </div>
         <div number="8">
@@ -149,6 +172,7 @@
         <div number="9">
           <unit id="26">
             <reading option="0" mss="Dieterich ">τοῦ μὲν Κρόνου στύραξ, ἔστιν γὰρ βαρὺς καὶ</reading>
+            <reading option="1" mss="Apparatus ">χρονου lL | βαρις P | βαρύς L | βαρύς wird auch vom Geruch gebraucht, z. B. ὀδμή Herodot. VI 119 (lat. gravis odor).</reading>
           </unit>
         </div>
         <div number="10">
@@ -159,26 +183,31 @@
         <div number="11">
           <unit id="28">
             <reading option="0" mss="Dieterich ">στροβίλους πέντε δεξιοὺς καὶ λύχνους δύο ἅπτε</reading>
+            <reading option="1" mss="Apparatus ">στροβ^(ε)ιλου P | στροβίλους L</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="29">
             <reading option="0" mss="Dieterich ">κοτυλιαίους ἔνθα καὶ ἔνθα τοῦ βωμοῦ· ὁ δὲ βωμὸς</reading>
+            <reading option="1" mss="Apparatus ">ενακενα P | ἔνθα καὶ ἔνθα D</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="30">
             <reading option="0" mss="Dieterich ">ἔστω γήϊνος. σκευάσας δὲ καὶ γεμίσας τοὺς λύχ-</reading>
+            <reading option="1" mss="Apparatus ">ες | εστω am Ende und Anfang der Zeilen P | γεϊνος P | κεμεισας P | γεμίσας L</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="31">
             <reading option="0" mss="Dieterich ">νους μηκέτι ἐπίχυνε. θύε δὲ λευκὸν ἀλέκτορα</reading>
+            <reading option="1" mss="Apparatus ">επιχεςχυννε P | χες soll durch den Strich als getilgt bezeichnet werden | ἐπίχυε L | ἐπίχυνε Alexand. Trall. I 3, 8, ἐκχύνειν Luc. Pseudol. 29, συνέχυνε NT Act. IX 22, διασυγχύνω Apollon. de pron. p. 616, συγχύνεσθαι p. 132.</reading>
           </unit>
         </div>
         <div number="15">
           <unit id="32">
             <reading option="0" mss="Dieterich ">ἄσπιλον καὶ ἄλλον ἄφες καὶ περιστερὰν ὁμοίαν,</reading>
+            <reading option="1" mss="Apparatus ">ασπελλον P | ἄσπιλον L | αφες ινα αν εισελθη ο θεος κ περιστεραν οο^(μ)ϊναουενβουληταιεισελθωνπνευμαλαβη P | Nach Tilgung der Dittographieen ergiebt sich meine Herstellung. ὁμοίαν οὗ ἄν oder ὁμοῦ ἵνα οὗ ἄν L. | zu ἐὰν = ἄν (besonders nach Relativen) vgl. Winer S. 291.</reading>
           </unit>
         </div>
         <div number="16">
@@ -189,6 +218,7 @@
         <div number="17">
           <unit id="34">
             <reading option="0" mss="Dieterich ">κείσθω δὲ καὶ μαχαῖριν, παρακείσθω δὲ καὶ τὰ</reading>
+            <reading option="1" mss="Apparatus ">μαχαῖριν = μαχαίριον (μαχαιρίς L). Vielleicht ist zu schreiben: παρακείσθω δὲ καὶ μαχαῖριν καὶ τὰ θυμιάματα κτλ.</reading>
           </unit>
         </div>
         <div number="18">
@@ -216,16 +246,19 @@
         <div number="4">
           <unit id="39">
             <reading option="0" mss="Dieterich ">Σελήνης ζμύρνα. ταῦτά ἐστιν τὰ ἀπόκρυφα</reading>
+            <reading option="1" mss="Apparatus ">☽ P = Σελήνης. | ζμύρνα wird fast regelmäßig in den Papyri statt σμύρνα geschrieben, ind. gr. p. 822</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="40">
             <reading option="0" mss="Dieterich ">ἐπιθύματα. ὁ δὲ Μωϋσῆς λέγει ἐν τῇ Κλειδί·</reading>
+            <reading option="1" mss="Apparatus ">επιθυμ̄ P | ἐπιθυμιάματα L | οδελεγει εν τη κλειδι μοϋσης P, ich habe umgestellt</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="41">
             <reading option="0" mss="Dieterich ">‘σκευάσεις ἐπὶ παντὸς ὄροβον ἡλιακόν’, κύαμον</reading>
+            <reading option="1" mss="Apparatus ">οροβου ηλιακον κυαμω αιγυπτιω P | ὄροβον ἡλιακόν, κύαμον Αἰγύπτιον D | Moses bezeichnete in der Κλείς die κύαμος Αἰγύπτιος als ὄροβος ἡλιακός | Vgl. das auf S. 100 Ausgeführte.</reading>
           </unit>
         </div>
         <div number="7">
@@ -236,16 +269,19 @@
         <div number="8">
           <unit id="43">
             <reading option="0" mss="Dieterich ">ἔλεγε ἐν ἰδίᾳ βίβλῳ. ἐντεῦθεν βαστάσας τὰ ζ΄</reading>
+            <reading option="1" mss="Apparatus ">ελεγ^(ε)ν P | ἔλεγεν ἰδίᾳ L</reading>
           </unit>
         </div>
         <div number="9">
           <unit id="44">
             <reading option="0" mss="Dieterich ">ἄνθη τῶν ζ΄ ἀστέρων, ἅ ἐστι· σαμψούχινον,</reading>
+            <reading option="1" mss="Apparatus ">των αστερων lL | των ζ̄ αστερων deutlich in P | Ἅ P | σαμψουχοι | κοινον P mit der häufigen Dittographie am Ende und Anfang zweier Zeilen. | σαμψουχοι | κοινον lL | σάμψυχον κοινὸν L | σαμψούχινον D, s. Z. 21</reading>
           </unit>
         </div>
         <div number="10">
           <unit id="45">
             <reading option="0" mss="Dieterich ">[ἃ παρά]κειται, ἵνα ἐὰν εἰσελθὼν βουληθῇ ἐπιθύειν,</reading>
+            <reading option="1" mss="Apparatus ">[ὡς πρό]κειται L | ἐπιθύειν hier: heftig verlangen, darauf losfahren</reading>
           </unit>
         </div>
         <div number="11">
@@ -256,21 +292,25 @@
         <div number="12">
           <unit id="47">
             <reading option="0" mss="Dieterich ">κείσθω. ἡ δὲ ἀπόγευσίς ἐστιν αὕτη· ὅταν μέλλῃς ἀπο-</reading>
+            <reading option="1" mss="Apparatus ">κειθω P</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="48">
             <reading option="0" mss="Dieterich ">γεύεσθαι, ἀλέκτορα θῦσον, ἵνα ὁ Φθόνος λάβῃ πνεῦμα.</reading>
+            <reading option="1" mss="Apparatus ">ὁ Φθόνος ist der Tod, wie ὁ βάσκανος δαίμων und ὁ φθονερὸς δαίμων Kaibel epigr. gr. 348. 359 (φθονερὸς δαίμων) 379 (Βάσκανος ἢ Φθόνος)</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="49">
             <reading option="0" mss="Dieterich ">ὁπόταν δὲ γένηται ἐν κριῷ, χαμαικοίτει πρὸ μιᾶς</reading>
+            <reading option="1" mss="Apparatus ">χαμαικοιτι P | προμιας κ̣</reading>
           </unit>
         </div>
         <div number="15">
           <unit id="50">
             <reading option="0" mss="Dieterich ">εἴκοσι θυσιάσας, ἐπίθυε τὰ ζ΄ ἐπιθύματα τὰ αὐθεν-</reading>
+            <reading option="1" mss="Apparatus ">θυσιασας P | πρὸ μιᾶς εἴκοσι θυσιάσας D. Der letzte Schreiber hat das Zeichen κ für εἴκοσι nicht verstanden und κ = καί geschrieben; vgl. S. 172 Z. 3 πρὸ εἴκοσι μιᾶς ἡμέρας .. λεοτρίβησον mit Anm.</reading>
           </unit>
         </div>
         <div number="16">
@@ -291,6 +331,7 @@
         <div number="19">
           <unit id="54">
             <reading option="0" mss="Dieterich ">ἄνθη τῶν ζ΄ ἀστέρων, ἅ ἐστιν· ῥόδινον, λώτινον,</reading>
+            <reading option="1" mss="Apparatus ">ροδον P | ῥόδινον D</reading>
           </unit>
         </div>
         <div number="20">
@@ -301,6 +342,7 @@
         <div number="21">
           <unit id="56">
             <reading option="0" mss="Dieterich ">σαμψούχινον. λειοτριβήσας μετ’ οἴνου ἀθαλάσσου</reading>
+            <reading option="1" mss="Apparatus ">λιοτριβησας P | αθαλλασσου P</reading>
           </unit>
         </div>
       </div>
@@ -308,16 +350,19 @@
         <div number="1">
           <unit id="57">
             <reading option="0" mss="Dieterich ">κρίνινον, λώτινον, ἐρεφύλλινον, ναρκίσσινον,</reading>
+            <reading option="1" mss="Apparatus ">ΚΗΤΤΙΝΟΝ P | ΚΡΙΝΙΝΟΝ D, s. S. 171 Z. 20</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="58">
             <reading option="0" mss="Dieterich ">λευκόϊνον, ῥόδινον. ταῦτα τὰ ἄνθη πρὸ εἴκοσι</reading>
+            <reading option="1" mss="Apparatus ">ροδον P | ῥόδινον D</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="59">
             <reading option="0" mss="Dieterich ">μιᾶς ἡμέρας τῆς τελετῆς λειοτρίβησον εἰς λευκὴν</reading>
+            <reading option="1" mss="Apparatus ">τελητης P | Zu πρὸ εἴκοσι μιᾶς ἡμέρας τῆς τελετῆς vgl. z. B. Amos I 1 (LXX) πρὸ δύο ἐτῶν τοῦ σεισμοῦ, ev. Jo. XII 1: πρὸ ἓξ ἡμερῶν τοῦ πάσχα, Aelian. h. an XI 19, πρὸ πέντε ἡμερῶν τοῦ ἀφανισθῆναι τὴν Ἑλίκην, Winer S. 518 u. Usener der heilige Theodosios S. 178. Vgl. auch IX 17: μετὰ εἴκοσι μίαν ἡμέραν λεοτριβησον ις P</reading>
           </unit>
         </div>
         <div number="4">
@@ -328,21 +373,25 @@
         <div number="5">
           <unit id="61">
             <reading option="0" mss="Dieterich ">εἰς τὴν ἡμέραν ἐκείνην. πρότερον δὲ συνιστάνου</reading>
+            <reading option="1" mss="Apparatus ">συνιστανου^(ρ)ια P | συνιστάνουσι ἅ L. Man kann erkennen, daß ς der Rest eines ο ist. | συνιστάνου οἵα D</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="62">
             <reading option="0" mss="Dieterich ">οἵᾳ δήποτ’ οὖν νεομηνίᾳ κατὰ θεόν, τοῖς ὡρογε-</reading>
+            <reading option="1" mss="Apparatus ">vgl. PP 786: ἄρχου δὲ αὐτὸν τελεῖν τῇ ἐν λέοντι κατὰ θεὸν νουμηνίᾳ, 2389: κατὰ θεὸν νουμηνίαν. Über die θεοὶ ὡρογενεῖς s. weiteres bei Drexler s. v. Horogeneis in Roschers Lex. I Sp. 2742 f.</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="63">
             <reading option="0" mss="Dieterich ">νέσιν θεοῖς, οἷς ἔχεις ἐν τῇ Κλειδί. τελεωθήσῃ δὲ</reading>
+            <reading option="1" mss="Apparatus ">τελεοθηση P | τελεσθήσῃ L | τελεωθήσῃ D | τελεοῦσθαι bes. bei Kirchenschriftstellern ‘die Weihe empfangen’, früher nur τελεῖσθαι ‘eingeweiht werden’ (θεῷ einem Gotte geweiht werden)</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="64">
             <reading option="0" mss="Dieterich ">αὐτοῖς οὕτως· ποίησον ἐκ σεμιδάλεως ζῴδια γ΄</reading>
+            <reading option="1" mss="Apparatus ">αυτοις P | αὐτὸς L, s. S. 173 Z. 6 | ουτος lL, ο nicht deutlich, kann ω sein | εκ P | ἐξ lL</reading>
           </unit>
         </div>
         <div number="9">
@@ -353,11 +402,13 @@
         <div number="10">
           <unit id="66">
             <reading option="0" mss="Dieterich ">ὁ θεὸς τὴν δύναμιν περιέθηκε. τὰ δὲ θυμιάματα</reading>
+            <reading option="1" mss="Apparatus ">Ο̄ P = θεός, sonst = ὄνομα | περιεθηκ, τα επιθημιαματα ταδε θυμιαματα P, επιθημιαματα ist getilgt. | περιέθηκε, τὰ δὲ θυμιάματα D | με | μετα P | μετα lL</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="67">
             <reading option="0" mss="Dieterich ">ἐπίθυε μετὰ εἴκοσι μίαν ἡμέραν, ἵνα συγκλείσῃς.</reading>
+            <reading option="1" mss="Apparatus ">ϊν P</reading>
           </unit>
         </div>
         <div number="12">
@@ -368,6 +419,7 @@
         <div number="13">
           <unit id="69">
             <reading option="0" mss="Dieterich ">οἶνον ἀθάλασσον καὶ νίτρον Ἑλληνικόν, μηνύει</reading>
+            <reading option="1" mss="Apparatus ">μυνυει P</reading>
           </unit>
         </div>
         <div number="14">
@@ -378,6 +430,7 @@
         <div number="15">
           <unit id="71">
             <reading option="0" mss="Dieterich ">καὶ μέλλων ἀπογεύεσθαι ἐπικαλοῦ τὸν</reading>
+            <reading option="1" mss="Apparatus ">τον της ωρας ινα εξ αυτων P | και τον της ημερας θεον ist am Rande geschrieben in P | Am Ende der Seite (IX 49, 50) ist noch nachgetragen: κ τον της ημερας κ τον επαναγκον αυτων ϊ εξ αυτον.</reading>
           </unit>
         </div>
         <div number="16">
@@ -400,31 +453,37 @@
         <div number="1">
           <unit id="75">
             <reading option="0" mss="Dieterich ">ταυροπρόσωπον τραγοπρόσωπον κριοπρόσωπον, ἓν</reading>
+            <reading option="1" mss="Apparatus ">ταυροπροσωπ τραγοπροσωπ κρειοπροσωπον P</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="76">
             <reading option="0" mss="Dieterich ">ἕκαστον αὐτῶν ἐπὶ πόλου ἑστῶτα, μάστιγας ἔχοντα</reading>
+            <reading option="1" mss="Apparatus ">αυτ̄ P | zu den μάστιγες s. S. 138.</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="77">
             <reading option="0" mss="Dieterich ">Αἰγυπτίας, καὶ περικαπνίσας κατάφαγε λέγων τὸν</reading>
+            <reading option="1" mss="Apparatus ">λεγ^(ον)ετον P, ε getilgt</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="78">
             <reading option="0" mss="Dieterich ">λόγον τῶν ὡρογενῶν ἐν τῇ Κλειδὶ καὶ τὸν ἐπά-</reading>
+            <reading option="1" mss="Apparatus ">τον ωρογεν^(?)τον P | τὸν ὡρογέν[η]τον L | τῶν ὡρογενῶν D | Zu ἐπάναγκος vgl. Buresch Klaros S. 20</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="79">
             <reading option="0" mss="Dieterich ">ναγκον αὐτῶν καὶ τοὺς ἐφεβδοματικοὺς τεταγμένους</reading>
+            <reading option="1" mss="Apparatus ">αυτον P | entweder wäre zu ἐφεβδοματικοὺς τεταγμένους nicht θεούς, was mir geboten scheint, sondern λόγους zu denken, oder hinter τεταγμένους ist etwa καλέσας ἔσῃ zu vermuten; vgl. aber S. 174 Z. 14 ff. | τελεσμένος vgl. ind. gr. p. 825</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="80">
             <reading option="0" mss="Dieterich ">καὶ ἔσῃ τελεσμένος αὐτοῖς. εἶτα τῇ καθολικῇ συστά-</reading>
+            <reading option="1" mss="Apparatus ">αυτοις P | αυτος lL | ϊτα P | ετα lL</reading>
           </unit>
         </div>
         <div number="7">
@@ -435,11 +494,13 @@
         <div number="8">
           <unit id="82">
             <reading option="0" mss="Dieterich ">ὄνομα ταῖς ἑπτὰ φωναῖς. ἀντὶ δὲ τοῦ ποππυσμοῦ</reading>
+            <reading option="1" mss="Apparatus ">Ο̄ P = ὄνομα | φων(ε)αις P | φωνεαις lL</reading>
           </unit>
         </div>
         <div number="9">
           <unit id="83">
             <reading option="0" mss="Dieterich ">καὶ τοῦ συρισμοῦ γράψον εἰς τὸ ἓν μέρος τοῦ νίτρου</reading>
+            <reading option="1" mss="Apparatus ">συρισμου P | συριγμου lL</reading>
           </unit>
         </div>
         <div number="10">
@@ -450,6 +511,7 @@
         <div number="11">
           <unit id="85">
             <reading option="0" mss="Dieterich ">εἰ μὴ γὰρ αὐτοὺς καλέσῃς, οὐκ ἐπακούουσι ὡς</reading>
+            <reading option="1" mss="Apparatus ">καλεσης und am Rande noch einmal σης 7 (s. oben S. 5 Anm.). | zu εἰ—καλέσῃς s. Winer S. 276 f.</reading>
           </unit>
         </div>
         <div number="12">
@@ -465,26 +527,31 @@
         <div number="14">
           <unit id="88">
             <reading option="0" mss="Dieterich ">αὐτῶν ἐν τῇ Κλειδὶ τῇ Μωϋσέως· αὐτὸς γὰρ</reading>
+            <reading option="1" mss="Apparatus ">μωσεους P</reading>
           </unit>
         </div>
         <div number="15">
           <unit id="89">
             <reading option="0" mss="Dieterich ">αὐτοὺς ἀπέσπασεν. τὸ οὖν ὄνομα γράψον εἰς τὸ</reading>
+            <reading option="1" mss="Apparatus ">Ο̄ P = ὄνομα | ϊς P | ϊς P</reading>
           </unit>
         </div>
         <div number="16">
           <unit id="90">
             <reading option="0" mss="Dieterich ">Ἑλληνικὸν νίτρον ὅλον· ἀντὶ δὲ τοῦ ποππυσμοῦ</reading>
+            <reading option="1" mss="Apparatus ">ηληνικον P</reading>
           </unit>
         </div>
         <div number="17">
           <unit id="91">
             <reading option="0" mss="Dieterich ">γράψον εἰς τὸ Ἑλληνικὸν νίτρον κορκόδειλον</reading>
+            <reading option="1" mss="Apparatus ">κορκορδειλον P, s. ind. gr. p. 824</reading>
           </unit>
         </div>
         <div number="18">
           <unit id="92">
             <reading option="0" mss="Dieterich ">ἱερακόμορφον· αὐτὸς γὰρ ἀσπάζεται τὸν θεὸν</reading>
+            <reading option="1" mss="Apparatus ">ιερακαμορφον P, s. ind. gramm. p. 821.</reading>
           </unit>
         </div>
         <div number="19">
@@ -495,6 +562,7 @@
         <div number="20">
           <unit id="94">
             <reading option="0" mss="Dieterich ">νεομηνίαις κατὰ τὴν τροπὴν τοῦ κόσμου, πρῶτον</reading>
+            <reading option="1" mss="Apparatus ">κατα τροπην προσθεσιν ιτα τω ϊδιω υψωματι ο καλουσι ωρου γενναν ϊτα την της σωθεως επιτολην P | IX 1 ist nachgetragen ϊτα κυνος αστρου αντολην ϊτα τηντη σωθος,</reading>
           </unit>
         </div>
         <div number="21">
@@ -512,41 +580,49 @@
         <div number="1">
           <unit id="97">
             <reading option="0" mss="Dieterich ">ἀνατολήν, εἶτα τὴν τοῦ Σώθεως ἐπιτολήν, κατὰ</reading>
+            <reading option="1" mss="Apparatus ">τοῦ Σώθεως D</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="98">
             <reading option="0" mss="Dieterich ">πρόσθεσιν τοῦ ἡλίου καὶ ἀφαίρεσιν τὸν ποππυσμὸν</reading>
+            <reading option="1" mss="Apparatus ">☉ P = ἡλίου | αφαρεσι P</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="99">
             <reading option="0" mss="Dieterich ">ἀποδίδωσιν. ὁ δὲ ἐννεάμορφος δίδωσι αὐτὸν τὸν</reading>
+            <reading option="1" mss="Apparatus ">αυτο τον P | αὐτὸς τὸν L | αὐτὸν τὸν D</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="100">
             <reading option="0" mss="Dieterich ">φθόγγον κατ’ ἐκείνην τὴν ὥραν, ἵνα ἐκ τοῦ ἤχους</reading>
+            <reading option="1" mss="Apparatus ">φθεγγον P | φθόγγον L | εγεινην P</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="101">
             <reading option="0" mss="Dieterich ">ὕδατος ὁ ἥλιος ἀναβῇ. αὐτὸς γὰρ αὐτῷ συνεφάνη,</reading>
+            <reading option="1" mss="Apparatus ">ΟΗΧΟC P | ΟΗΛΙΟC D | L tilgt ηχους.</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="102">
             <reading option="0" mss="Dieterich ">διὸ τῶν ἐννέα θεῶν τῶν ἀνατελλόντων σὺν τῷ</reading>
+            <reading option="1" mss="Apparatus ">διό P</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="103">
             <reading option="0" mss="Dieterich ">ἡλίῳ ἔλαβε τὰς μορφὰς καὶ τὴν δύναμιν. τὸ μὲν</reading>
+            <reading option="1" mss="Apparatus ">☉ P = ἡλίῳ. Zum Ἐννεάμορφος vgl. S. 33</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="104">
             <reading option="0" mss="Dieterich ">οὖν τῆς κάτω τροπῆς ἀσθενέστερον καὶ ἀδυναμώ-</reading>
+            <reading option="1" mss="Apparatus ">τρωπης P</reading>
           </unit>
         </div>
         <div number="9">
@@ -557,46 +633,55 @@
         <div number="10">
           <unit id="106">
             <reading option="0" mss="Dieterich ">ἡλίου· εἶτεν κατὰ πρόσθεσιν τῶν φώτων ὑψωθέντων</reading>
+            <reading option="1" mss="Apparatus ">☉ P = ἡλίου | εἶτεν ionische Form. Ionische Eigentümlichkeiten finden sich oft im Vulgärgriechischen, s. Usener der h. Theodosios S. 192.</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="107">
             <reading option="0" mss="Dieterich ">καὶ τὸν ἦχον δυναμικώτερον ἐκπέμπει· ἐν δὲ τῇ</reading>
+            <reading option="1" mss="Apparatus ">των ηχον P</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="108">
             <reading option="0" mss="Dieterich ">Κυνὸς ἀστέρου ἀνατολῇ κατὰ δύσιν τραπεὶς τὸν</reading>
+            <reading option="1" mss="Apparatus ">ἀστέρου könnte Metaplaston sein oder aber als ἀστεροῦ (ἀστερjοῦ) zu τὸ ἀστέρι gehören (so neugriechisch), wie Buresch Wochenschr. f. kl. Phil. 1890, no. 32/33 Sp. 880 zu meinem ind. gr. p. 825 bemerkt; wird aber = ἄστρου sein, wie τεροπή = τροπή Z. 16, εὐκερασία = εὐκρασία XVIII 35 etc., ind. gr. p. 822 | καταδυειν τροπους P | κατα δύω τροπάς oder δυεῖν τροπαῖς L | κατὰ δύσιν τραπείς D</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="109">
             <reading option="0" mss="Dieterich ">ἦχον δυναμικώτερον ἐκπέμπει, καθότι οὐκ ἔχει τὸ</reading>
+            <reading option="1" mss="Apparatus ">των P | εχει P | συγγενες lL</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="110">
             <reading option="0" mss="Dieterich ">συγγενὲς πλησιάζον ὕδωρ καὶ ὅτι ἡ τροπή ἐστιν</reading>
+            <reading option="1" mss="Apparatus ">τροπι P</reading>
           </unit>
         </div>
         <div number="15">
           <unit id="111">
             <reading option="0" mss="Dieterich ">προσθετικωτέρα καὶ τὰ τῆς ἐσχάτης ἀφαιρεῖ, ὃ</reading>
+            <reading option="1" mss="Apparatus ">προσθετικοτερα P</reading>
           </unit>
         </div>
         <div number="16">
           <unit id="112">
             <reading option="0" mss="Dieterich ">προσέθηκεν τῇ ἄνω τεροπῇ· ἔστιν γὰρ ὑγροῦ ἀπό-</reading>
+            <reading option="1" mss="Apparatus ">προσεθεκεν P | τερουπη P</reading>
           </unit>
         </div>
         <div number="17">
           <unit id="113">
             <reading option="0" mss="Dieterich ">βασις καὶ ἡλίου ταπείνωσις. γράφε οὖν ἀμφοτέρους</reading>
+            <reading option="1" mss="Apparatus ">☉ P = ἡλίου</reading>
           </unit>
         </div>
         <div number="18">
           <unit id="114">
             <reading option="0" mss="Dieterich ">τοὺς β΄ ζμυρνομέλανι, τουτέστιν</reading>
+            <reading option="1" mss="Apparatus ">ζμυρνομελανει P | σμυρνίνῳ μέλανι L | τουτεστιν P</reading>
           </unit>
         </div>
       </div>
@@ -604,26 +689,31 @@
         <div number="1">
           <unit id="115">
             <reading option="0" mss="Dieterich ">κορκόδειλον ἱερακοπρόσωπον καὶ αὐτῷ ἐφεστῶτα         I 39</reading>
+            <reading option="1" mss="Apparatus ">κορκοδιλον A | ιερακοπροσ^(ε)πον B</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="116">
             <reading option="0" mss="Dieterich ">τὸν ἐννεάμορφον· αὐτὸς γὰρ ὁ ἱερακοπρόσωπος</reading>
+            <reading option="1" mss="Apparatus ">ενεαμορφον B</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="117">
             <reading option="0" mss="Dieterich ">κορκόδειλος εἰς τὰς δ΄ τροπὰς τὸν θεὸν ἀσπάζεται</reading>
+            <reading option="1" mss="Apparatus ">ϊς τας δ΄ τροπας A | ϊτας δ΄ τροπας B</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="118">
             <reading option="0" mss="Dieterich ">τῷ ποππυσμῷ· ἀναπνεύσας γὰρ ποππύζει ἐκ              II 1</reading>
+            <reading option="1" mss="Apparatus ">αναπνευσας bis βυθου wiederholt am Anfang der folgenden Seite in A | ποππυζει zweimal deutlich A, ποππυσει B | βηθου B | θ A | ἐννέα B *(app. notes A uses numeral `θ` where B writes `ἐννέα`, likely referring to l. 5)*</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="119">
             <reading option="0" mss="Dieterich ">τοῦ βυθοῦ καὶ ἀντιφωνεῖ αὐτῷ ὁ τὰς ἐννέα</reading>
+            <reading option="1" mss="Apparatus ">⟨ἔχων⟩ L | διον A</reading>
           </unit>
         </div>
         <div number="6">
@@ -639,6 +729,7 @@
         <div number="8">
           <unit id="122">
             <reading option="0" mss="Dieterich ">πρώτη κεραία τοῦ ὀνόματος ὁ ποππυσμός, δεύ-</reading>
+            <reading option="1" mss="Apparatus ">κερεα P | Ο̄ P = ὀνόματος | συρικμου B</reading>
           </unit>
         </div>
         <div number="9">
@@ -649,26 +740,31 @@
         <div number="10">
           <unit id="124">
             <reading option="0" mss="Dieterich ">δάκνοντα τὴν οὐράν, ὥστε εἶναι τὰ δύο ποπ-</reading>
+            <reading option="1" mss="Apparatus ">δακοντα|κονοντα B | τῆ̅ A | τη B</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="125">
             <reading option="0" mss="Dieterich ">πυσμὸν καὶ συριγμὸν ἱερακοπρόσωπον κορκόδειλον</reading>
+            <reading option="1" mss="Apparatus ">συρικμων B (κ über γ korrigirt) | ϊερακοπροσω B</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="126">
             <reading option="0" mss="Dieterich ">καὶ ἐννεάμορφον ἐπάνω ἑστῶτα καὶ κύκλῳ τούτων</reading>
+            <reading option="1" mss="Apparatus ">κυκλων B</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="127">
             <reading option="0" mss="Dieterich ">δράκοντα καὶ τὰς ἑπτὰ φωνάς· ἔστιν δὲ ὀνόματα</reading>
+            <reading option="1" mss="Apparatus ">δορακοντα B | επτα A | ζ B | Ο̄Ο̄ θ A | Ο̄Ο̄ Η̄ B</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="128">
             <reading option="0" mss="Dieterich ">θ΄ ὧν πρόλεγε τοὺς ὡρογενεῖς σὺν τῇ στήλῃ καὶ</reading>
+            <reading option="1" mss="Apparatus ">την B | ⟨καὶ⟩ D</reading>
           </unit>
         </div>
         <div number="15">
@@ -679,11 +775,13 @@
         <div number="16">
           <unit id="130">
             <reading option="0" mss="Dieterich ">τεταγμένους καὶ τούτων τὸν ἐπάναγκον. ἄτερ</reading>
+            <reading option="1" mss="Apparatus ">τεταγενους A | επαναγγον B | ἄτερ früher nur poetisches Wort, erst in später Zeit in Prosa (Dion. Hal. Plutarch etc.)</reading>
           </unit>
         </div>
         <div number="17">
           <unit id="131">
             <reading option="0" mss="Dieterich ">γὰρ τούτων ὁ θεὸς οὐκ ἐπακούσεται, ἄλλως·</reading>
+            <reading option="1" mss="Apparatus ">τουτ^(ων) A | οεος A | οθεος B | ἄλλως giebt die Variante eines andern Textes an, s. S. 16. | αμυστηριαστον deutlich auch in A, wo L μυστηριαστον | παραδεξιται A, dahinter in A ᾰ, das nicht = καί (L), sondern = ἄλλως ist. Der Satz εἰ μὴ κτλ. gehört auch zu der Variante. In der andern Fassung der Vorschrift, die vorausging, war ja dasselbe schon gesagt.</reading>
           </unit>
         </div>
         <div number="18">
@@ -694,21 +792,25 @@
         <div number="19">
           <unit id="133">
             <reading option="0" mss="Dieterich ">τῆς ἡμέρας προσείπῃς καὶ τῆς ὥρας πυκνότερον,        II 15 X 38</reading>
+            <reading option="1" mss="Apparatus ">προειπης A</reading>
           </unit>
         </div>
         <div number="20">
           <unit id="134">
             <reading option="0" mss="Dieterich ">ἣν εὑρήσεις ἐπὶ τέλους διδαχήν· ἄτερ γὰρ αὐτῶν</reading>
+            <reading option="1" mss="Apparatus ">ὴν A | διαταχην A | διταχην B | ατερ A | ανευ B | αυτ^(ων) A</reading>
           </unit>
         </div>
         <div number="21">
           <unit id="135">
             <reading option="0" mss="Dieterich ">οὐδὲν ἀπεργάσει, ἐν οἷς ἔχεις ἐν τῇ Κλειδί            II 16 X 41</reading>
+            <reading option="1" mss="Apparatus ">ουδεεν A | απεργ^(?)ασει A | κλειδι μου A | εν την κλειδι B | μου fehlt in B | Μωϋσέως L</reading>
           </unit>
         </div>
         <div number="22">
           <unit id="136">
             <reading option="0" mss="Dieterich ">μου. ἔστιν δὲ ἡ ἱερὰ στήλη ἡ ἐν τῷ                    II 17 XIII 21</reading>
+            <reading option="1" mss="Apparatus ">γραφωμενη B | εστιν δε η επικλησις bis ἀκριβῶς fehlt in A</reading>
           </unit>
         </div>
         <div number="23">
@@ -721,56 +823,67 @@
         <div number="1">
           <unit id="138">
             <reading option="0" mss="Dieterich ">οὕτως, ὡς κεῖται πάντα ἀκριβῶς· ‘ἐπικαλοῦμαί</reading>
+            <reading option="1" mss="Apparatus ">ακριβως B</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="139">
             <reading option="0" mss="Dieterich ">σε ⟨τὸν⟩ τῶν πάντων μείζονα, τὸν τὰ πάντα</reading>
+            <reading option="1" mss="Apparatus ">των παντων μειζονα τον παντα κτισαντα A | τον τα παντα κτισαντα τον παντα μειζονα B (with `ε` written above `ει`? printed as `μ(ε)ιζονα`, correction `ε` over `ι` in `μιζονα` B)</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="140">
             <reading option="0" mss="Dieterich ">κτίσαντα, σὲ τὸν αὐτογέννητον θεὸν τὸν πάντα</reading>
+            <reading option="1" mss="Apparatus ">αγεννητον A (with `το` written above `α`)</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="141">
             <reading option="0" mss="Dieterich ">ὁρῶντα καὶ πάντα ἀκούοντα καὶ μὴ ὁρώμενον.</reading>
+            <reading option="1" mss="Apparatus ">ωρωντα B | ορωντα vor μὴ ἀ⟨λλὰ?⟩ A | κB καὶ παντα ακουοντα fehlt in A</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="142">
             <reading option="0" mss="Dieterich ">σὺ γὰρ ἔδωκας ἡλίῳ τὴν δόξαν καὶ τὴν δύναμιν        II 20</reading>
+            <reading option="1" mss="Apparatus ">☉ = ἡλίῳ</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="143">
             <reading option="0" mss="Dieterich ">ἅπασαν, σελήνῃ αὔξειν καὶ ἀπολήγειν καὶ δρό-</reading>
+            <reading option="1" mss="Apparatus ">σεληνην A (with `ην` written above `νην` / correction)</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="144">
             <reading option="0" mss="Dieterich ">μους ἔχειν τακτοὺς μηδὲν ἀφαιρήσας τοῦ προ-</reading>
+            <reading option="1" mss="Apparatus ">τακτους, das erste τ über δ korrigirt, B</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="145">
             <reading option="0" mss="Dieterich ">γενεστέρου σκότους, ἀλλ’ ἰσότητα αὐτῶν ἐμέρισας·</reading>
+            <reading option="1" mss="Apparatus ">αὐτοῖς B (with `ν`? or `αυτοῖ(ς)` — small `ν` above `ι`)</reading>
           </unit>
         </div>
         <div number="9">
           <unit id="146">
             <reading option="0" mss="Dieterich ">σοῦ γὰρ φανέντος καὶ κόσμος ἐγένετο καὶ φῶς</reading>
+            <reading option="1" mss="Apparatus ">εφανεντος A | εφανε A, welche Form, allein überliefert, nicht zu beanstanden wäre.</reading>
           </unit>
         </div>
         <div number="10">
           <unit id="147">
             <reading option="0" mss="Dieterich ">ἐφάνη καὶ διοικονομήθη τὰ πάντα διά σε. διὸ καὶ</reading>
+            <reading option="1" mss="Apparatus ">και διοικονομηθη bis δια σε fehlt in A | σοι παντα υποτετακται ου A</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="148">
             <reading option="0" mss="Dieterich ">πάντα ὑποτέτακταί σοι, οὗ οὐδεὶς θεῶν δύναται        II 25</reading>
+            <reading option="1" mss="Apparatus ">σου B | οῦ (with circumflex arc) A | οὐ B</reading>
           </unit>
         </div>
         <div number="12">
@@ -781,11 +894,13 @@
         <div number="13">
           <unit id="150">
             <reading option="0" mss="Dieterich ">εἰς πάντας, ἐν ταῖς ὁράσεσιν, ἀόρατος, Αἰὼν Αἰῶνος.</reading>
+            <reading option="1" mss="Apparatus ">εν ταις ορασεσιν nicht in A | εις παντας und αορατος nicht in B | Vor αιων zwei oder drei verwischte Buchstaben in A; der erste ist ε (εἰς?) | εφ L</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="151">
             <reading option="0" mss="Dieterich ">ἐπικαλοῦμαί σε, κύριε, ἵνα μοι φανῇ ἡ ἀληθινή</reading>
+            <reading option="1" mss="Apparatus ">ινα μοι φανης αγαθη μορφη A</reading>
           </unit>
         </div>
         <div number="15">
@@ -796,21 +911,25 @@
         <div number="16">
           <unit id="153">
             <reading option="0" mss="Dieterich ">σῷ ἀγγέλῳ ἀναγ βιαθιαρβαρ βερ βιρ σχιλα              II 30</reading>
+            <reading option="1" mss="Apparatus ">αναγ fehlt in A | βιρεχιλατουρ A | βιρσχιλατουρ B | βιρσχιμτουρ lL B</reading>
           </unit>
         </div>
         <div number="17">
           <unit id="154">
             <reading option="0" mss="Dieterich ">τουρ βου φρουμτρωμ καὶ τῷ σῷ Φόβῳ δανουφ-</reading>
+            <reading option="1" mss="Apparatus ">φρουμτρωμ A | φρουντωρμ B | δανουπχραντορ B (with `ν` underlined)</reading>
           </unit>
         </div>
         <div number="18">
           <unit id="155">
             <reading option="0" mss="Dieterich ">ρατορ βελβαλι βαλβιθ Ἰάω. διὰ σὲ συνέστηκεν</reading>
+            <reading option="1" mss="Apparatus ">βελιβαλι B | θεαω lL B</reading>
           </unit>
         </div>
         <div number="19">
           <unit id="156">
             <reading option="0" mss="Dieterich ">ὁ πόλος καὶ ἡ γῆ. ἐπικαλοῦμαί σε, κύριε, ὡς οἱ</reading>
+            <reading option="1" mss="Apparatus ">επικαλουμαι κυ σε ως οι υπο σου θεοι φανεντες A | επικαλουμα σε κυριε ως οι υπο σου φανενταις θεοι B | εχεβυκρωμ A | αχεβυκρωμ^(ν) B, s. S. 4 u. S. 39</reading>
           </unit>
         </div>
         <div number="20">
@@ -821,16 +940,19 @@
         <div number="21">
           <unit id="158">
             <reading option="0" mss="Dieterich ">βυκρὼμ ἥλιε, οὗ ἡ δόξα ααα ηηη ωωω ιιι ααα</reading>
+            <reading option="1" mss="Apparatus ">☉ = ἥλιε A, fehlt in B (printed with `θ` above `☉`?)</reading>
           </unit>
         </div>
         <div number="22">
           <unit id="159">
             <reading option="0" mss="Dieterich ">ωωω Σαβαώθ ἀρβάθ Ἰάω Ζαγουρη, ὁ θεὸς ἀραθυ           II 35</reading>
+            <reading option="1" mss="Apparatus ">αραθυ A | αρατ B</reading>
           </unit>
         </div>
         <div number="23">
           <unit id="160">
             <reading option="0" mss="Dieterich ">ἀδωναῖε βασυμμ Ἰάω. ἐπικαλοῦμαί σε, κύριε,</reading>
+            <reading option="1" mss="Apparatus ">βασυμμιαω fehlt in A</reading>
           </unit>
         </div>
       </div>
@@ -838,21 +960,25 @@
         <div number="1">
           <unit id="161">
             <reading option="0" mss="Dieterich ">ὀρνεογλυφιστί· ἀραί, ἱερογλυφιστί· λαϊλαμ,</reading>
+            <reading option="1" mss="Apparatus ">ορνεογλυφιτι B | zu ὀρνεογλυφιστί, ἱερογλυφιστί vgl. S. 34, Anm. 1, zu ἀραί S. 34, Anm. 2. | ιερογλυφιστι doppelt in A</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="162">
             <reading option="0" mss="Dieterich ">ἁβραϊστί· ἀνοχ βιαθιαρ βαρ βερβιρ σχιλατουρ</reading>
+            <reading option="1" mss="Apparatus ">ἁβραιστι lL B, das Zeichen `&lt;` ist kein Spiritus. | αναγ B s. S. 39 | βαθβερβιρεχι A | βαρβερβισχι B</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="163">
             <reading option="0" mss="Dieterich ">βουφρουμτρομ, αἰγυπτιστί· Ἰαλδαβαειμ, κυνοκε-</reading>
+            <reading option="1" mss="Apparatus ">φρουμτρομ A | φρουντωρμ B | αλδαβαειμ P | αλααβαημ lL A, s. S. 46</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="164">
             <reading option="0" mss="Dieterich ">φαλιστί· Ἀβρασάξ, ἱερακιστί· χι χι χι χι χι χι       II 42</reading>
+            <reading option="1" mss="Apparatus ">αβρασαξου A | αβρασξ B | ιερακτιστι B | siebenmal χι, dreimal τιφ A | Ob in B dreimal τιπ (= τιτι) gestanden hatte?</reading>
           </unit>
         </div>
         <div number="5">
@@ -863,26 +989,31 @@
         <div number="6">
           <unit id="166">
             <reading option="0" mss="Dieterich ">χα χα χα χα χα χα χα.’ εἶτα κρότησον γ΄</reading>
+            <reading option="1" mss="Apparatus ">ιτα P</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="167">
             <reading option="0" mss="Dieterich ">τακ τακ τακ, πόππυσον μακρὸν [⍞], σύρισον μέγα,</reading>
+            <reading option="1" mss="Apparatus ">τακ τακ τακ nicht in A | ποππυσον μακρον συρισον επι μηκος A | μεγαν B, s. ind. gr. p. 825</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="168">
             <reading option="0" mss="Dieterich ">τουτέστιν ἐπὶ μῆκος Σ. ‘ἧκέ μοι, κύριε, ἀμώ-</reading>
+            <reading option="1" mss="Apparatus ">μοι nicht in A | αμμωμητος B | καπημαντος aus Z. 9 in A hinter αμωμητος gesetzt.</reading>
           </unit>
         </div>
         <div number="9">
           <unit id="169">
             <reading option="0" mss="Dieterich ">μητος, ὁ μηδένα τόπον μιαίνων, ἱλαρὸς ἀπή-            III 4</reading>
+            <reading option="1" mss="Apparatus ">μηδεενα A</reading>
           </unit>
         </div>
         <div number="10">
           <unit id="170">
             <reading option="0" mss="Dieterich ">μαντος, ὅτι τετέλεσμαί σου τὸ ὄνομα, | ὅτι ἐπι-</reading>
+            <reading option="1" mss="Apparatus ">οτι τετελεσμαι σου το Ο̄ A, nicht in B | ιλαρος απημαντος B, nicht in A</reading>
           </unit>
         </div>
         <div number="11">
@@ -893,6 +1024,7 @@
         <div number="12">
           <unit id="172">
             <reading option="0" mss="Dieterich ">νων, ἔνδοξος ἐνδοξοτάτων, δαίμων δαιμόνων,</reading>
+            <reading option="1" mss="Apparatus ">ενδοξο P | δαιμωνων P</reading>
           </unit>
         </div>
         <div number="13">
@@ -908,6 +1040,7 @@
         <div number="15">
           <unit id="175">
             <reading option="0" mss="Dieterich ">καὶ λέγε τῷ ἀγγέλῳ· ‘χαῖρε, κύριε, καὶ τέλεσόν</reading>
+            <reading option="1" mss="Apparatus ">αγελω P</reading>
           </unit>
         </div>
         <div number="16">
@@ -918,16 +1051,19 @@
         <div number="17">
           <unit id="177">
             <reading option="0" mss="Dieterich ">καὶ μηνυέσθω μοι τὰ τῆς γενέσεώς μου’. καὶ ἐὰν</reading>
+            <reading option="1" mss="Apparatus ">μηνυσθω P | μηνυέσθω L</reading>
           </unit>
         </div>
         <div number="18">
           <unit id="178">
             <reading option="0" mss="Dieterich ">εἴπῃ τι φαῦλον, λέγε· ‘ἀπάλειψόν μου τὰ τῆς</reading>
+            <reading option="1" mss="Apparatus ">απαλιψον P</reading>
           </unit>
         </div>
         <div number="19">
           <unit id="179">
             <reading option="0" mss="Dieterich ">εἱμαρμένης κακά, μὴ ὑπόστελλε σεαυτὸν καὶ δήλου</reading>
+            <reading option="1" mss="Apparatus ">ιμαρμενης P</reading>
           </unit>
         </div>
         <div number="20">
@@ -938,16 +1074,19 @@
         <div number="21">
           <unit id="181">
             <reading option="0" mss="Dieterich ">μηνός, ἐμοὶ τῷ ◬ τῆς ◬, φανήτω μοι ἡ ἀγαθή</reading>
+            <reading option="1" mss="Apparatus ">◬ = δεῖνα | φανητο P</reading>
           </unit>
         </div>
         <div number="22">
           <unit id="182">
             <reading option="0" mss="Dieterich ">σου μορφή, ὅτι δούλευον ὑπὸ τὸν σὸν ἄγγελον</reading>
+            <reading option="1" mss="Apparatus ">δούλευον s. ind. gr. p. 825</reading>
           </unit>
         </div>
         <div number="23">
           <unit id="183">
             <reading option="0" mss="Dieterich ">ἀναγβιαθιλ. ἐπικαλοῦμαί σε, κύριε ἅγιε, πολυύμνητε,</reading>
+            <reading option="1" mss="Apparatus ">επικαλουμεσε P | πολλοιυμνητε P</reading>
           </unit>
         </div>
         <div number="24">
@@ -958,11 +1097,13 @@
         <div number="25">
           <unit id="185">
             <reading option="0" mss="Dieterich ">μου τῇ γενέσει καὶ μὴ ἀποστραφῇς με, ἐμὲ τὸν</reading>
+            <reading option="1" mss="Apparatus ">τη(ν) γεννεσει P</reading>
           </unit>
         </div>
         <div number="26">
           <unit id="186">
             <reading option="0" mss="Dieterich ">◬ ὃν ἡ ◬, τὸν εἰδότα σου τὸ ἀληθινὸν ὄνομα</reading>
+            <reading option="1" mss="Apparatus ">◬ ον η ◬ P | δεῖνον ἤ δεῖνα L | δεῖνα ὃν ἡ δεῖνα D | αλη|αλητινον Ο̄ P</reading>
           </unit>
         </div>
       </div>
@@ -970,6 +1111,7 @@
         <div number="1">
           <unit id="187">
             <reading option="0" mss="Dieterich ">καὶ αὐθεντικὸν ὄνομα· ωαωηωωεοη ιαω ιιι ααω</reading>
+            <reading option="1" mss="Apparatus ">αυθετικον P, s. ind. gr. p. 824</reading>
           </unit>
         </div>
         <div number="2">
@@ -995,6 +1137,7 @@
         <div number="6">
           <unit id="192">
             <reading option="0" mss="Dieterich ">ᾠδικῷ ὕμνῳ, ὑμνῶ σου τὸ ἅγιον κράγος αεη ιου ωωω.’</reading>
+            <reading option="1" mss="Apparatus ">κρτος P | κριτος lL | κράτος L | κράγος D. Ein Substantivum κράγος (nicht κραγός) wird von Hesych. und Arcadius 47, 4 angeführt. Der sakrale Brauch des Wortes κράζω ist deutlich aus Hippol. V 8: — αὐτὸς ὁ ἱεροφάντης — νυκτὸς ἐν Ἐλευσῖνι ὑπὸ πολλῷ πυρὶ τελῶν μεγάλα καὶ ἄρρητα μυστήρια βοᾷ καὶ κέκραγε λέγων κτλ.</reading>
           </unit>
         </div>
         <div number="7">
@@ -1010,51 +1153,61 @@
         <div number="9">
           <unit id="195">
             <reading option="0" mss="Dieterich ">ιυυυοαηαυο. διαφύλαξόν με ἀπὸ πάσης τῆς ἰδίας</reading>
+            <reading option="1" mss="Apparatus ">ἰδίας, wol μοίρας zu ergänzen. (ἀτυχίας oder βλάβης L)</reading>
           </unit>
         </div>
         <div number="10">
           <unit id="196">
             <reading option="0" mss="Dieterich ">μου ἀστρικῆς, ἀνάδυσόν μου τὴν σκληρὰν εἱμαρ-</reading>
+            <reading option="1" mss="Apparatus ">ἀνάδυσον, ἀναδύομαι heißt auch: ein gegebenes Wort zurücknehmen (Plat. Theaet. p. 145 C μὴ ἀναδύου τὰ ὡμολογημένα; vgl. Euthyd. p. 302 E: οὐκ ἔστι γάρ μοι ἀνάδυσις. Suidas: ἀναδύομαι· φεύγω, ἀναβάλλομαι, μεταβουλεύω); hier hat das Aktiv, das sonst noch nirgends vorzukommen scheint, ähnliche Bedeutung. | σαπραν P | σαπράν ist unmöglich, auch wenn das Wort später oft die Bedeutung nur des Häßlichen hat (Gegens. εὔμορφος); sonst würde, wenn das hier paßte, ἡ σαπρὰ εἱμαρμένη ‘die Vettel Heimarmene’ heißen. | σκληράν D (von ἀνάγκη, συμφοραί u. ä. gebraucht)</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="197">
             <reading option="0" mss="Dieterich ">μένην, μέρισόν μοι ἀγαθὰ ἐν τῇ γενέσει μου,</reading>
+            <reading option="1" mss="Apparatus ">γενεσι P</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="198">
             <reading option="0" mss="Dieterich ">αὔξησόν μου τὸν βίον, κύριε, ἐν πολλοῖς ἀγαθοῖς,</reading>
+            <reading option="1" mss="Apparatus ">κ P | καὶ L | κύριε D</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="199">
             <reading option="0" mss="Dieterich ">ὅτι δοῦλός εἰμι σὸς καὶ ἱκέτης καὶ ὕμνησά σου</reading>
+            <reading option="1" mss="Apparatus ">ημνησα P</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="200">
             <reading option="0" mss="Dieterich ">τὸ αὐθεντικὸν ὄνομα καὶ ἅγιον, κύριε ἔνδοξε, κο-</reading>
+            <reading option="1" mss="Apparatus ">Ο̄ P = ὄνομα</reading>
           </unit>
         </div>
         <div number="15">
           <unit id="201">
             <reading option="0" mss="Dieterich ">σμοκράτωρ, μοιρικώτατε, μέγιστε, τροφεῦ, μεριστά,</reading>
+            <reading option="1" mss="Apparatus ">μυρικωτατες P | μυρι(α)ωτατες lL | μυριώτατε L | μοιρικώτατε (oder μοιρικώτατος) D | μοιρικός muß gerade so gut wie μοιρίδιος oder μοίριος ‘glücklich’ oder ‘das Schicksal bestimmend’ heißen können (vgl. orph. Hymn. VII 6 [ἀστέρες] μοιρίδιοι, πάσης μοίρης σημάντορες ὄντες). | μεγειστε P | Zu μεριστά vgl. ev. Luc. XII 14 τίς με κατέστησε δικαστὴν καὶ μεριστὴν ἐφ’ ὑμᾶς;</reading>
           </unit>
         </div>
         <div number="16">
           <unit id="202">
             <reading option="0" mss="Dieterich ">Σάραπι.’ ἐφελκυσάμενος πνεῦμα πάσαις ταῖς αἰτή-</reading>
+            <reading option="1" mss="Apparatus ">αιθησεσι P | αἰσθήσεσι L | αἰτήσεσι D</reading>
           </unit>
         </div>
         <div number="17">
           <unit id="203">
             <reading option="0" mss="Dieterich ">σεσι φράσον τὸ ὄνομα τὸ πρῶτον ἑνὶ πνεύματι</reading>
+            <reading option="1" mss="Apparatus ">προτον P | π^(ν)ευμτι P</reading>
           </unit>
         </div>
         <div number="18">
           <unit id="204">
             <reading option="0" mss="Dieterich ">ἀπηλιώτῃ, τὸ β΄ νότῳ, τὸ γ΄ βορρᾷ, τὸ δ΄ λιβὶ</reading>
+            <reading option="1" mss="Apparatus ">ν^(τ)ο P | νότῳ L | λειβι P</reading>
           </unit>
         </div>
       </div>
@@ -1062,11 +1215,13 @@
         <div number="1">
           <unit id="205">
             <reading option="0" mss="Dieterich ">κἀπὶ ἀριστερὰν α΄ καὶ θεὶς τὸ δεξιὸν γόνυ α΄, γῇ α΄</reading>
+            <reading option="1" mss="Apparatus ">καρι|αριστεραν P | κἀπὶ ἀριστεράν (sc. χεῖρα) D</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="206">
             <reading option="0" mss="Dieterich ">καὶ σελήνῃ α΄, ὕδατι α΄, οὐρανῷ α΄· ωαωη ωω</reading>
+            <reading option="1" mss="Apparatus ">☾ P = σελήνῃ</reading>
           </unit>
         </div>
         <div number="3">
@@ -1077,86 +1232,103 @@
         <div number="4">
           <unit id="208">
             <reading option="0" mss="Dieterich ">λς΄. ἔχε δὲ πινακίδα, εἰς ἣν μέλλεις γράφειν ὅσα     III 5</reading>
+            <reading option="1" mss="Apparatus ">πινακειτα A | μελεις τρφιν A | γραφην ος|γραφηνοςα am Ende und Anfang zweier Seiten B</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="209">
             <reading option="0" mss="Dieterich ">σοι λέγει, καὶ μαχαῖριν ὁλοσίδηρον δίστομον,</reading>
+            <reading option="1" mss="Apparatus ">μαχαιριν A | μαχαιρι B. μαχαῖρι ist auch neugriechisch ‘Messer’. | ολοσιδηρον διστομον nicht in B</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="210">
             <reading option="0" mss="Dieterich ">ἵνα ἂν τὰ θύματα θύῃς καθαρὸς ἀπὸ πάντων,           III 7</reading>
+            <reading option="1" mss="Apparatus ">ινεαν A | ινααν B | ἵνα, ἐάν L | καθαρον P | παντον B</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="211">
             <reading option="0" mss="Dieterich ">καὶ σπονδήν, οἴνου κεράμιον καὶ ἀγγεῖον μέλιτος</reading>
+            <reading option="1" mss="Apparatus ">κ σπονδηοινου κεραμειον καγγειον μελιτος μεστον ιναασπεισης A | καισπονδυν ινα σπεισης B | καὶ σπονδήν, οἴνου κεράμιον καὶ ἀγγεῖον μέλιτος μεστόν, ἵνα ἂν σπείσῃς oder καὶ σπονδὴν οἴνου καὶ ἀγγεῖον κεράμειον μέλιτος μεστόν, ἵνα ἂν σπείσῃς D</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="212">
             <reading option="0" mss="Dieterich ">μεστόν, ἵνα ἂν σπείσῃς. πάντα δέ σοι παρακείσθω</reading>
+            <reading option="1" mss="Apparatus ">ινα δε πεισης lL A</reading>
           </unit>
         </div>
         <div number="9">
           <unit id="213">
             <reading option="0" mss="Dieterich ">ἕτοιμα· σὺ δὲ ἐν λίνοις ἴσθι καθαροῖς ἐστεμμένος     III 10 XV 5</reading>
+            <reading option="1" mss="Apparatus ">ετοιμας B | CΥΔΕΝΝΝΟΙC A | CΥΔΕΝΛΙΝΟΙC B | σὺ δὲ ἐν λίνοις L, vgl. 191, 19 | ἴσθει A | ἴσθ(ε)ι B | εστεμενος A | εστημμενος B | ἐσθημένος! L | ἐστεμμένος D</reading>
           </unit>
         </div>
         <div number="10">
           <unit id="214">
             <reading option="0" mss="Dieterich ">ἐλαΐνῳ στεφάνῳ ποιήσας τὸν πέτασον οὕτως·</reading>
+            <reading option="1" mss="Apparatus ">ελαινō A | στεφανω|ανω B</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="215">
             <reading option="0" mss="Dieterich ">λαβὼν σινδόνα καθαρὰν ἔνγραψον κροσῷ τοὺς</reading>
+            <reading option="1" mss="Apparatus ">ενγραψων B | ενγραφον, ενγραφων lL | κροσσῷ L | κροσόω auch geschrieben Etym. magn. p. 541, 8</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="216">
             <reading option="0" mss="Dieterich ">τξε΄ θεούς, ποίησον ὡς καλύβην, ὑφ’ ἣν ἴσθι τελού-</reading>
+            <reading option="1" mss="Apparatus ">ἴσθι B</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="217">
             <reading option="0" mss="Dieterich ">μενος. ἔχε δὲ καὶ κατὰ τοῦ τραχήλου κιννάμωμον·      III 15 XV 10</reading>
+            <reading option="1" mss="Apparatus ">κινναμωμων(ο^(?)ς) B</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="218">
             <reading option="0" mss="Dieterich ">αὐτῷ γὰρ ἥδεται τὸ θεῖον καὶ τὴν δύναμιν</reading>
+            <reading option="1" mss="Apparatus ">αυτο B</reading>
           </unit>
         </div>
         <div number="15">
           <unit id="219">
             <reading option="0" mss="Dieterich ">παρέσχετο. ἔχε δὲ καὶ ἐκ ῥίζης δάφνης τὸν συν-</reading>
+            <reading option="1" mss="Apparatus ">παρεσχετοι A | ρισις B, s. ind. gr. p. 822</reading>
           </unit>
         </div>
         <div number="16">
           <unit id="220">
             <reading option="0" mss="Dieterich ">εργοῦντα Ἀπόλλωνα γεγλυμμένον, ᾧ παρέστηκεν</reading>
+            <reading option="1" mss="Apparatus ">..γλυμμένον A | γλυμμένον lL, der Raum von γε ist verwischt | γεγλυμενον B | παρετηκεν B</reading>
           </unit>
         </div>
         <div number="17">
           <unit id="221">
             <reading option="0" mss="Dieterich ">τρίπους καὶ Πύθιος δράκων· γλύψον δὲ περὶ τὸν</reading>
+            <reading option="1" mss="Apparatus ">δρακον^(ω) A | δρακον B | περτον απολλωνα A | απολλωνος lL</reading>
           </unit>
         </div>
         <div number="18">
           <unit id="222">
             <reading option="0" mss="Dieterich ">Ἀπόλλωνα τὸ μέγα ὄνομα Αἰγυπτιακῷ σχήματι,         III 20 XV 16</reading>
+            <reading option="1" mss="Apparatus ">◻̄ = ὄνομα | αιγυπτικω B</reading>
           </unit>
         </div>
         <div number="19">
           <unit id="223">
             <reading option="0" mss="Dieterich ">ἐπὶ τοῦ στήθους τοῦτο τὸ ἀναγραμματιζόμενον· βαιν-</reading>
+            <reading option="1" mss="Apparatus ">αναγραμματιζομενον το A | αναγραματιζομενον ταυτο το B</reading>
           </unit>
         </div>
         <div number="20">
           <unit id="224">
             <reading option="0" mss="Dieterich ">χωωωχωωωχνιαβ, καὶ κατὰ τοῦ νώτου τοῦ ζῳδίου</reading>
+            <reading option="1" mss="Apparatus ">κατα δε B | νοτου P | νώτου L | νοτουζωδιου B</reading>
           </unit>
         </div>
       </div>
@@ -1164,96 +1336,115 @@
         <div number="1">
           <unit id="225">
             <reading option="0" mss="Dieterich ">τὸ ὄνομα τοῦτο· Ἰλιλλου Ἰλιλλου Ἰλιλλου, περὶ δὲ</reading>
+            <reading option="1" mss="Apparatus ">⊔ P = ὄνομα | τουτο &gt; A | τουτου lL | περιτε B</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="226">
             <reading option="0" mss="Dieterich ">τὸν Πύθιον δράκοντα καὶ τὸν τρίποδα· ιθωρ            III 25 XV 22</reading>
+            <reading option="1" mss="Apparatus ">πυθινον^(κ?) B | κ/των B</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="227">
             <reading option="0" mss="Dieterich ">μαρμαραυγη φωχω φωβωχ. ἔχε δὲ τοῦτον κατὰ</reading>
+            <reading option="1" mss="Apparatus ">εχετε B | τουτο A</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="228">
             <reading option="0" mss="Dieterich ">τοῦ τραχήλου τελέσας σύνεργον ὄντα πάντων, μετὰ</reading>
+            <reading option="1" mss="Apparatus ">συνεργοντα^(ον) παντατων A | συνεργοῦντα παντα μητα^(ν) B</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="229">
             <reading option="0" mss="Dieterich ">τοῦ κινναμώμου. προαγνεύσας οὖν, ὡς προεῖπον,</reading>
+            <reading option="1" mss="Apparatus ">προαγγευσας A | δεουν lL A</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="230">
             <reading option="0" mss="Dieterich ">πρὸ ἑπτὰ ἡμερῶν σελήνης λειπούσης κατὰ τὴν</reading>
+            <reading option="1" mss="Apparatus ">ζ B | ☽ A | ☾ B = σελήνης | λιπος^(η)ας B</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="231">
             <reading option="0" mss="Dieterich ">σύνοδον χαμαικοιτῶν ἐπὶ ψιάθου θρυΐνης κατὰ         III 30 XV 26</reading>
+            <reading option="1" mss="Apparatus ">χαμε^(?)κοιτων A | χαμοκοιτον^(ω) B | επιψιαθου θρυνης A, nicht in B | κατα πρωι ϊστανομενος A | κατα προϊ ανϊσταμενος B | κατὰ πρωῒ ἀνιστάμενος L | κατὰ πρωΐαν ἱστάμενος (ἀνιστάμενος?) D. Von κατα an beginnt in A eine viel bessere und feinere Schrift; ob es auch ein anderer Schreiber schrieb oder derselbe mit andern Werkzeugen, ist kaum zu sagen; die Schriftzüge selbst sind dieselben.</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="232">
             <reading option="0" mss="Dieterich ">πρωΐαν ἱστάμενος τὸν ἥλιον χαιρέτισον ἐπὶ ἑπτὰ</reading>
+            <reading option="1" mss="Apparatus ">το ☉ B</reading>
           </unit>
         </div>
         <div number="9">
           <unit id="233">
             <reading option="0" mss="Dieterich ">ἡμέρας λέγων καθ’ ἡμέραν τοὺς ὡρογενεῖς θεοὺς</reading>
+            <reading option="1" mss="Apparatus ">λεγον^(ε) A | λεγε^(ων) B | ωργενεις A</reading>
           </unit>
         </div>
         <div number="10">
           <unit id="234">
             <reading option="0" mss="Dieterich ">πρῶτον, εἶτα τοὺς ἐφεβδοματικοὺς τεταγμένους.</reading>
+            <reading option="1" mss="Apparatus ">προτον B | ιτε, τ über δ korrigirt, A | ϊτα B | τεταγμενος A | τετακμενους, υ über ο korrigirt, B</reading>
           </unit>
         </div>
         <div number="11">
           <unit id="235">
             <reading option="0" mss="Dieterich ">μαθὼν δὲ τὸν κύριον τῆς ἡμέρας ἐκεῖνον ἐνόχλει</reading>
+            <reading option="1" mss="Apparatus ">μαθοντε B | ημερα lL A, aber die Spur eines verwischten c ist zu erkennen.</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="236">
             <reading option="0" mss="Dieterich ">λέγων· ‘κύριε, τῇ πόστῃ καλῶ τὸν θεὸν εἰς τὰς       III 35 XV 32</reading>
+            <reading option="1" mss="Apparatus ">(κυπ) κυριε lL A | (τηπ)κυριε A | τη ποστη P | δεσπότα (sic) L | των θεων B | ϊτα A | ϊστας B</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="237">
             <reading option="0" mss="Dieterich ">ἱερὰς θυσίας’, οὕτω ποιῶν ἄχρι τῆς ὀγδόης ἡμέρας.</reading>
+            <reading option="1" mss="Apparatus ">αυτω A | ποiw A | α(ρ)χριτης^(ρι) A | αρχει B</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="238">
             <reading option="0" mss="Dieterich ">ἐλθὼν οὖν ἐπὶ τὴν ἡμέραν τὸ μεσονύκτιον ὥρᾳ</reading>
+            <reading option="1" mss="Apparatus ">ελθεων A | μεσανύκτιον A, ind. gr. p. 821. | ωρα πεπτη A, nicht in B, zu πεπτη ind. gr. p. 824.</reading>
           </unit>
         </div>
         <div number="15">
           <unit id="239">
             <reading option="0" mss="Dieterich ">πέμπτῃ, ὅταν ἡσυχία γένηται, ἀνάψας τὸν βωμὸν</reading>
+            <reading option="1" mss="Apparatus ">γενητ(ε)αι B | τω βομων B</reading>
           </unit>
         </div>
         <div number="16">
           <unit id="240">
             <reading option="0" mss="Dieterich ">ἔχε παρεστῶτάς σοι τοὺς δύο ἀλεκτρυόνας καὶ</reading>
+            <reading option="1" mss="Apparatus ">σοι B, nicht in A</reading>
           </unit>
         </div>
         <div number="17">
           <unit id="241">
             <reading option="0" mss="Dieterich ">τοὺς δύο λύχνους — ἔστωσαν δὲ οἱ λύχνοι τεταρτη-     III 40 XV 37</reading>
+            <reading option="1" mss="Apparatus ">του A | Die Parenthese ἔστωσαν κτλ. nur in A | ητωσαν A | λ(ο)υχ(ο)νοι A (es hatte λοιχονοι werden sollen)</reading>
           </unit>
         </div>
         <div number="18">
           <unit id="242">
             <reading option="0" mss="Dieterich ">μόριοι — ἡμμένους, οἷς οὐκέτι ἐπιβαλεῖς ἔλαιον.</reading>
+            <reading option="1" mss="Apparatus ">η^(μ)μενος A | η^(μ)μενους B | όις B | επιβαλις ελεων B</reading>
           </unit>
         </div>
         <div number="19">
           <unit id="243">
             <reading option="0" mss="Dieterich ">ἄρξαι δὲ λέγειν τὴν στήλην καὶ τὸ μυστήριον τοῦ</reading>
+            <reading option="1" mss="Apparatus ">δε B, nicht in A | μηστηριων B</reading>
           </unit>
         </div>
       </div>
@@ -1261,41 +1452,49 @@
         <div number="1">
           <unit id="244">
             <reading option="0" mss="Dieterich ">θεοῦ, ὅ ἐστιν Κάνθαρος. ἔχε δὲ κρατῆρα παρακεί-      III 43 XV 39</reading>
+            <reading option="1" mss="Apparatus ">ο εστιν κανθαρος nur in A, zu κάνθαρος s. S. 32 | δε, δ aus τ korrigirt, B | καρτηρα B</reading>
           </unit>
         </div>
         <div number="2">
           <unit id="245">
             <reading option="0" mss="Dieterich ">μενον ἔχοντα γάλα μελαίνης βοὸς καὶ οἶνον ἀθά-       IV 4</reading>
+            <reading option="1" mss="Apparatus ">μελαιν^(?)ς (ein Riß vor ς) A | μελενης B | γαλα μελαινης βοος wiederholt in A am Anfang der folgenden Seite. | αθαλασον A | αθαλασσων B</reading>
           </unit>
         </div>
         <div number="3">
           <unit id="246">
             <reading option="0" mss="Dieterich ">λασσον· ἔστιν γὰρ ἀρχὴ καὶ τέλος· γράψας οὖν εἰς</reading>
+            <reading option="1" mss="Apparatus ">ϊς A | οὔεις B</reading>
           </unit>
         </div>
         <div number="4">
           <unit id="247">
             <reading option="0" mss="Dieterich ">τὸ ἕτερον μέρος τοῦ νίτρου τὴν στήλην, ἧς ἡ</reading>
+            <reading option="1" mss="Apparatus ">τα δυομερη A | το εν μερος B | ἕτερον D</reading>
           </unit>
         </div>
         <div number="5">
           <unit id="248">
             <reading option="0" mss="Dieterich ">ἀρχή· ‘ἐπικαλοῦμαί σε ⟨τὸν⟩ τῶν πάντων μείζονα’       IV 5</reading>
+            <reading option="1" mss="Apparatus ">ης η αρχη bis προκειται nur in B | των παντωνμιζωνα B</reading>
           </unit>
         </div>
         <div number="6">
           <unit id="249">
             <reading option="0" mss="Dieterich ">καὶ τὰ λοιπά, ὡς πρόκειται, ἀπόλειξον καὶ τὸ</reading>
+            <reading option="1" mss="Apparatus ">ληπα B | απολιξον P, vgl. PP 785, 789</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="250">
             <reading option="0" mss="Dieterich ">ἕτερον μέρος, οὗ ἐνεγράφη ἡ ζῳγραφία, βρέξας</reading>
+            <reading option="1" mss="Apparatus ">το εν μερος κ, το εν μερος βρεξας εις τον κρατηρα αποπλυμα A | κ, το ετερον μερος ου bis αποπλυνε B</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="251">
             <reading option="0" mss="Dieterich ">εἰς τὸν καρτῆρα ἀπόπλυνε. γραφέσθω δὲ τὸ</reading>
+            <reading option="1" mss="Apparatus ">γαρφεσθω A | τω νιτρο B</reading>
           </unit>
         </div>
         <div number="9">
@@ -1311,21 +1510,25 @@
         <div number="11">
           <unit id="254">
             <reading option="0" mss="Dieterich ">ὧν ἤρτικες εἰς τὸ μέλαν καὶ οὕτως γράφε εἰς</reading>
+            <reading option="1" mss="Apparatus ">ϊς P | ουτος P | ις P</reading>
           </unit>
         </div>
         <div number="12">
           <unit id="255">
             <reading option="0" mss="Dieterich ">τὸ νίτρον. εἰς τὰ δύο μέρη ταῦτα γράφε καὶ</reading>
+            <reading option="1" mss="Apparatus ">ϊ^(τ)α P, am Rande noch ις wiederholt.</reading>
           </unit>
         </div>
         <div number="13">
           <unit id="256">
             <reading option="0" mss="Dieterich ">ἀπόκλυσον τὸ ἓν μέρος· πρὸ τοῦ ⟨δέ⟩ σε ἀπο-</reading>
+            <reading option="1" mss="Apparatus ">αποκλυσω P | προς P | πρὸ L | ⟨δὲ⟩ D</reading>
           </unit>
         </div>
         <div number="14">
           <unit id="257">
             <reading option="0" mss="Dieterich ">κλύσαι καὶ τότε ἀπόκλυσον εἰς τὸν οἶνον καὶ τὸ</reading>
+            <reading option="1" mss="Apparatus ">ϊς P</reading>
           </unit>
         </div>
         <div number="15">
@@ -1346,36 +1549,43 @@
         <div number="18">
           <unit id="261">
             <reading option="0" mss="Dieterich ">περιστερὰν ἕτοιμα θές, εἶτα ἐπικαλοῦ τοὺς</reading>
+            <reading option="1" mss="Apparatus ">περιστερα P, Rest eines Strichs über dem α zu bemerken.</reading>
           </unit>
         </div>
         <div number="19">
           <unit id="262">
             <reading option="0" mss="Dieterich ">ὡρογενεῖς, ὡς προείρηται, καὶ τότε ἀπόπιε.</reading>
+            <reading option="1" mss="Apparatus ">ωρογεεις P | ωρογενεις lL | πρωειρηται P</reading>
           </unit>
         </div>
         <div number="20">
           <unit id="263">
             <reading option="0" mss="Dieterich ">πρὸ τοῦ δέ σε ἀπορροφᾶν τὸ γάλα καὶ τὸν              IV 9</reading>
+            <reading option="1" mss="Apparatus ">αποριφαν A | απορυφαν lL | αποροφαν B, vgl. ind. gr. p. 823 | το οινον B</reading>
           </unit>
         </div>
         <div number="21">
           <unit id="264">
             <reading option="0" mss="Dieterich ">οἶνον ἐπερεῖς τὴν ἐντυχίαν ταύτην καὶ εἰπὼν</reading>
+            <reading option="1" mss="Apparatus ">επερις B</reading>
           </unit>
         </div>
         <div number="22">
           <unit id="265">
             <reading option="0" mss="Dieterich ">κατάκουε ἐπὶ τῶν στρωμάτων κατέχων τὴν πινα-</reading>
+            <reading option="1" mss="Apparatus ">κατακου B | κκατεχων A | πινακειταν A, ind. gr. p. 825</reading>
           </unit>
         </div>
         <div number="23">
           <unit id="266">
             <reading option="0" mss="Dieterich ">κίδα καὶ τὸ γραφεῖον καὶ λέγε·                       IV 12</reading>
+            <reading option="1" mss="Apparatus ">γραφιο B</reading>
           </unit>
         </div>
         <div number="24">
           <unit id="267">
             <reading option="0" mss="Dieterich ">------------------------------------------------------------------</reading>
+            <reading option="1" mss="Apparatus ">μελανει P</reading>
           </unit>
         </div>
         <div number="25">
@@ -1393,6 +1603,7 @@
         <div number="1">
           <unit id="270">
             <reading option="0" mss="Dieterich ">τὴν κοσμοποιίαν.</reading>
+            <reading option="1" mss="Apparatus ">XVI 1 ff.: κοσμοποιίαν ἧς ἀρχή· ἐπικαλοῦμαι bis διαλέκτῳ καὶ τὰ ἑξῆς.</reading>
           </unit>
         </div>
         <div number="2">
@@ -1969,6 +2180,7 @@
         <div number="3">
           <unit id="384">
             <reading option="0" mss="Dieterich ">τῶν ἐννέα θεῶν τὴν δύναμιν καὶ προάγειν καὶ</reading>
+            <reading option="1" mss="Apparatus ">in B steht noch: ὅταν δὲ ἔλθῃς (ελθε^(?)ις, ει aus η korrigirt P) ἐπὶ τὰ φωνήεντα (φωναεντα B) λέγε· κύριε … μοι, εἶτα τὸ τῶν (τον P) κζ΄ γραμμάτων (γραμματον P) ὄνομα (◻̄ P) ἐπίφερε· ἴσθι δὲ ἀνακείμενος (ανακιμενος P) ἐπὶ ψιάθῳ (ψιεθρω P) θρυΐνῃ ὑπεστρωμένῃ σοι χαμαί.</reading>
           </unit>
         </div>
         <div number="4">
@@ -1984,16 +2196,19 @@
         <div number="6">
           <unit id="387">
             <reading option="0" mss="Dieterich ">τὰς κεραίας τῶν ὀνομάτων ἀποσπάσας βοσβεαδιι</reading>
+            <reading option="1" mss="Apparatus ">της P</reading>
           </unit>
         </div>
         <div number="7">
           <unit id="388">
             <reading option="0" mss="Dieterich ">καὶ τῶν ἑπτὰ ἀστέρων·  αεηιουω</reading>
+            <reading option="1" mss="Apparatus ">ευχαριστον P | ὑπερηφάνισεν L</reading>
           </unit>
         </div>
         <div number="8">
           <unit id="389">
             <reading option="0" mss="Dieterich ">εηιουω</reading>
+            <reading option="1" mss="Apparatus ">διαρθωσιν P, ind. gr. p. 821 | μελλωντων P</reading>
           </unit>
         </div>
         <div number="9">
@@ -2121,6 +2336,7 @@
         <div number="1">
           <unit id="414">
             <reading option="0" mss="Dieterich ">**1** σοι λέγεσθαι. σὺ δὲ πυνθάνου· ‘δέσποτα, τί μοι *(XVI 8)*</reading>
+            <reading option="1" mss="Apparatus ">ουδε P  σὺ δὲ D  πυνθανοῦ^(υ) P  3 vor οσοσ drei undeutliche getilgte Buchstaben in P  4 αποθανεισαι P  ἀποθανῇ L  ἀποθανεῖ σύ D  6 απαλιψῃ P  7 πυθομενο(ν)υ P  Die Konstruktion ist nicht mit L anzutasten, s. ind. gr. p. 826  προτα P  ευχαριστι P  8 τον αυτον P, das erste ν ist über υ korrigirt, vor dem zweiten steht ein durchstrichenes υ, L hält die ν für getilgt und schreibt τοῦ αὐτοῦ. τῶν αὐτῶν D  παρωρακενε P  Al am Rande bezieht sich darauf.</reading>
           </unit>
         </div>
         <div number="2">
@@ -2166,6 +2382,7 @@
         <div number="10">
           <unit id="423">
             <reading option="0" mss="Dieterich ">**10** εὐσεβείας πρόσφερε· ἐπακούει γάρ σοι οὕτως. *(XVI 21)*</reading>
+            <reading option="1" mss="Apparatus ">εὐ^(??)σεβιας P, am Rande wiederholt ευσε  ουτοσ^(ω) P  ουτοσ 1L  11 πυξις A  12 γνωτι | γνωθι A am Schluss und Anfang zweier Seiten, in B θ aus τ korrigirt.  η nicht in A  13 ζ̄ ζωνον B  μετρι B  14 ευρησις B  ἐν^(α) A  ♂ P = τοῦ ἡλίου  15 εληνικον B  ☾ P = ἡ σελήνη  ουτος B</reading>
           </unit>
         </div>
         <div number="11">
@@ -2201,6 +2418,7 @@
         <div number="17">
           <unit id="430">
             <reading option="0" mss="Dieterich ">ἐπὰν εἰσέλθῃ οὖν ὁ θεός, κάτω βλέπε καὶ *(V 44 | XIII 18)*</reading>
+            <reading option="1" mss="Apparatus ">ου A,  οὖν L, nicht in B  18 γρφε B  αυτου L  19 σκηνη A,  20 ακριβως A, nicht in B</reading>
           </unit>
         </div>
         <div number="18">
@@ -2223,6 +2441,7 @@
         <div number="1">
           <unit id="434">
             <reading option="0" mss="Dieterich ">| Ἑλληνικόν· | Ἑπτάζωνος· | |</reading>
+            <reading option="1" mss="Apparatus ">ελληνικων A  4 ἑρμη A  6 u. 7 αφροδειτη A  7 αφροδει B. Zwischen den beiden Reihen (Ἑλληνικόν und ἑπτάζωνος) XVI 28 ff. steht: Μωϋσέως (μοϋσεωσ) Μονὰς η′ καὶ ὑπόμνημα (ηπομνημα P) ἐπικαλουμένη ἑπτάζωνος, und dann nach XVI 38: Μωϋσέως (μοϋσεωσ) ἀπόκρυφος η′.</reading>
           </unit>
         </div>
         <div number="2">
@@ -2263,6 +2482,7 @@
         <div number="9">
           <unit id="442">
             <reading option="0" mss="Dieterich ">| Κρόνος | Σελήνη | *(VI 12 \| XVI 35)* |</reading>
+            <reading option="1" mss="Apparatus ">προσσεφωνησα σοι | σοι P  10 βασειλεις B  βασιλεις 1L  14 χειρας P  χρείας L vgl. S. 204, Z. 21  15 εδελησαν P  ἐθέλησαν L  ἐτέλεσαν D  16 μακαριδος P  μακαρίτιδος D  Merkwürdigerweise heißt auch die Θρᾷσσα τροφός, die Zauberin, bei Theocrit. II 70 Μακαρῖτις  17 ιερωσολυμ | σολυμω P  18 της θεοσωφιας ανευρετον ποησον την βιλων ganz oben auf p. VI nachgetragen, im Texte nur της θεοσοφιας  20 ἀμαυρά ‘Unsichtbarmachung’ wie ἀμαύρωσις B I 122, 247a  22 τουτον P  24 επιδε bis ♂ (= ἥλιον) wiederholt am Ende und Anfang der Zeilen in P, das erste Mal πρ̄ = πρός  25 □̄ P = ὄνομα  ἀγωγή</reading>
           </unit>
         </div>
         <div number="10">
@@ -2477,6 +2697,7 @@
         <div number="1">
           <unit id="484">
             <reading option="0" mss="Dieterich ">**1** ὁ ἐπὶ τῶν δύο χερουβείν, ἀνὰ μέσον τῶν δύο</reading>
+            <reading option="1" mss="Apparatus ">Vgl. 2. Sam. VI 2: ἐπεκλήθη τὸ ὄνομα τοῦ κυρίου Σαβαὼθ καθημένου ἐπὶ τῶν χερουβίν. 1. Sam. IV 4, Psalm LXXX 2, Jesai. XXXVII 26 u. oft im AT  2 ⊙ P = οὐρανοῦ  ☽ P = σελήνης  4 φανη(η)^(τιθι) P  7 □̄ P  10 □̄ P  12 ϊ P  Ἀφύφις ist die Schlange Apophis oder Âpep der Aegypter, die Feindin des Sonnengottes  βάϊς ägypt. Wort: Palmbaum, Palmzweig  13 ισ δυο επιλεγων wiederholt am Schluß und Anfang der Seiten  14 ζ′ = ἑπτάκις  16 διαλαληθησε P  διελάλησε L  διαλαλήθῃ σοι D  19 κ (1L) vor σκότος ist getilgt  20 ⊙ P = οὐρανῷ  21 □̄ P  23 ἑαυτον tilgt L! Der aus dem ‘sich’ ein ‘dich’ gemacht hat; der nicht mehr nur sich schafft, sondern Wesen außer ihm. Diese ganz philosophischen Sätze überraschen hier  26 ου P  αλητινην P</reading>
           </unit>
         </div>
         <div number="2">
@@ -2609,6 +2830,7 @@
         <div number="1">
           <unit id="510">
             <reading option="0" mss="Dieterich ">*[Handwritten pencil note at top margin: “... it must be noticed that at times the words αἰών, αἰώνιος are used with the meaning ‘eternal’.”]*</reading>
+            <reading option="1" mss="Apparatus ">οψιον P  2 ονομασι P  ὁμοιώμασι D  4 □̄ P  8 θεουσσδετο P  περιπατείτω L  9 τοπων P  10 αυθαγειου P  αὐθαγίου L  [Θ]αῦθ ἁγίου D, s. S. 189 Z. 26 (αυθ steht am Anfang der Zeile)  □̄ P  13 ⊙ P = οὐρανῷ  16 ἐτησίαν, der Sing. ὁ ἐτησίας findet sich erst sehr spät. αἰτησίαν = αἴτησιν! L  17 ϊμι P  18 □̄ P vgl. Lucian. Philops. 34: man hat den Zauberer gesehen καὶ ἐπὶ κροκοδείλων ὀχούμενον καὶ συννέοντα τοῖς θηρίοις  19 χρηστός, man ist nicht befugt, Χριστός zu schreiben. χρηστός kommt so öfter vor  βαζανοις P, ind. gr. p. 822  21 βιαιος P  πολοι P  22 αναγκη P  ιβν^(?)μ P, statt ν kann es η oder ει sein; vielleicht steckt ιαλδαβαειμ darin, s. S. 182 Z. 22; jedenfalls wol ein hebräisches Wort. Die σ bedeuten wol σύρισον, s. S. 177 Z. 8.  η′ = ὀκτάκις?  23 ♂ □̄ P  24 χεβυκρομ | χεβυκρωμ P  ἀχεβυκρώμ s. S. 4, 39 u. s.  δεσμως P  25 σιτηρω P  σοινιον P  σχοίνιον L  υπασιμας 1L  Υπας ιμας P.  Υ Interpunktions-</reading>
           </unit>
         </div>
         <div number="2">
@@ -2843,6 +3065,7 @@
         <div number="2">
           <unit id="556">
             <reading option="0" mss="Dieterich ">ζμυρνομέλανι καὶ αἵματι κυνοκεφάλου ἃ βούλει</reading>
+            <reading option="1" mss="Apparatus ">βουλαι P  3 ειλησασσεκ P  εἱλήσας εἰς D  κ ν̄ο P  5 □̄ P  6 πεμπι P  Das Nilpferd wird von den Ägyptern als ‘Fresser in der Unterwelt’ bezeichnet und als das Tier, dem die Bösen zur Strafe überliefert werden, Wiedemann Rel. d. a. Äg. S. 131  7 σφ(υ)ηκαλεοντας P  σήκους τοὺς ἐν τῇ ἀράχνῃ! L  Kompositum wie χηναλώπηξ, στρουθοκάμηλος; α nach ind. gr. p. 821 = ο oder wie κυνάμυια u. a. ‘Löwenwespen’ muß also eine Wespenart genannt sein (für gewisse Arten augenscheinlich sehr treffend). Belegen kann ich es nicht (gewisse Spinnen hiessen λύκοι u. ä.), darum darf man aber nicht ändern  8 λιωσας P  επι ποτο □̄ P  λεγετο □̄ wird ausgefallen sein  πειν P  9 γυνεκας P  10 αναρος P  κορκορδειλον P  11 προσμειξας αυτο P  13 τοις γυνεκος P  14 ητερω P  15 □̄ P  16 ουηρ P  ονηρ P  18 □̄ P  19 οιγουμενης P  21 ὑπερεχον^(ω) P  22 θηρα ακουε μοχλε ⸂ αναβαε P (μοχλει 1L), am Rande ⸂ und am Schlusse der Seite nachgetragen ⸂ ακουε μουχλε εις δυο γενου κλειων^(δ) δια τον αἴααϊνρυχαθ αναβαλη γη  23 γένη L</reading>
           </unit>
         </div>
         <div number="3">
@@ -2960,6 +3183,7 @@
         <div number="2">
           <unit id="579">
             <reading option="0" mss="Dieterich ">αὐτὸς γάρ ἐστιν ὁ λαιλαφέτης καὶ ἀχνοῦχος, πυρὸς</reading>
+            <reading option="1" mss="Apparatus ">δε^(σ)ποτι P  2 λαιλαφέτης ‘Sturmsender’  λαιλαπέτης L  ἀχνοῦχος ‘Wogenhalter’ (ἄχνη vom Wogenschaum des Meeres)  3 κρατην^(υ)τωρ P  ανυξον P  λεγεισοι P  λέγει σοι L  λέγε σύ D  αχεβ(η)υκρωμ P  4 ♂ □̄ P  5 s. oben S. 189 Z. 1 ff.  ϊμι P  6 επιτον δυο βερουβει P  7 ⊙ P = οὐρανοῦ  8 ημερας | ημερας P  θαλασης P  φανητι P.  10 τουτο^(ω)δε P  πρ̄ τον ♂ P  11 χαριτησι(ανονι)αγωγας P  ἀναγωγάς L  ονειροποπα P, ind. gr. p. 824  12 ♂ P  13 ΑΠΛΩΣ P  Oder ΑΓΝΩΣ? vgl. PP 2639 (so wol auch v. 1875 zu schreiben). Aber in der Inschrift bei Foucart des assoc. rel. p. 219 Z. 12 τοῖς θεραπεύουσιν ἁπλῇ τῇ ψυχῇ, Z. 26 τοῖς ἁπλῶς προσπορευομένοις, vgl. ep. Jacob. I 5, Ephes. VI 5 und s.  μακαριδα P  14 μονατα P  15 ο τεκνον P  16 εχε πρ̄ P  17 μοϋσεως P  18 □̄ P  ή P, es könnte auch ι = δεκάτη darin stecken; s. den Schluß der Handschrift □̄ P  19 διοικουντα πανται P  20 προσληψ^(μ)η P, ind. gr. p. 825  21 τους ζ̄ ἑβδοματικούς D, s. S. 180 Z. 21  22 λ κοντραχας P  τῶν τριακοντάδων oder τριακάδων L  τριακοντάρχας D</reading>
           </unit>
         </div>
         <div number="3">
@@ -3067,6 +3291,7 @@
         <div number="1">
           <unit id="600">
             <reading option="0" mss="Dieterich ">**1** κοντάρχας καὶ τὸ ⟨η′⟩ γραμμάτων ὄνομα τὸ ἐν</reading>
+            <reading option="1" mss="Apparatus ">τον γρ̄ □̄ P  ⟨η′⟩ D  2 προτη P  βιβ(ου)ω P  3 μεγαν P, ind. gr. p. 825  4 οὗ D  οὐ L  6 δυναμει P  8 κῦ P  κύριον L (ἰσχυρόν? D)  □̄ P  οκδοος □̄ P  ὀγδοάς L  □̄ falsch aus θ̄ = θεός D  τὸ—ἐπιτάσσον L  9 διῶ P  10 αγγελλοι P  δαιμωναιες P  δαιμωνισσαι P  12 □̄ □̄ P  γρ̄ P  (δ)ιδ P  13 γρ̄ zweimal P  14 του διος P  τοῦδε ὀνόματος D, nämlich des hier zu offenbarenden, außer den ἕτερα  15 καταυκαζομενον P  όπως P  16 πασον τον λογον κ των χρειων P  πάντων τῶν λόγων καὶ πασῶν τῶν χρειῶν D  17 επισκεψεων P  επισκηψεων D  οσυπυρομαντιων P  οσυ vielleicht entstanden aus einem dittographirten πυ  18 το P  19 □̄ P θεος D (s. Z. 8)  19 τα κτα P  20 διχαρ P  δίχα γὰρ L  απλωςςουδεν P  τελεσθησαιται P  21 κρύβε ist nicht vox mystica, sondern Imperativ, ob von κρύβω (= κρύπτω), wie das Verbum auch neugr. lautet, oder von ἔκρυβον, ist schwer zu entscheiden. Beide Formen kommen bei späten Schriftstellern schon vor, s. Veitch Greek Verbs p. 346. (κρύβε ebenso PL I 10, 10 und 22, wo ich es p. 768 falsch erklärt habe, und sehr häufig in den Papyri, s. Wesselys Index.)  το θ′ γρ̄ P.  γρ̄ steht hier jedesmal statt γραμμάτων in P</reading>
           </unit>
         </div>
         <div number="2">
@@ -3179,6 +3404,7 @@
         <div number="1">
           <unit id="622">
             <reading option="0" mss="Dieterich ">**1** σιαυε ιαυυς, τὸ δὲ τῶν κς′ γραμμάτων ἀραββαου *(XVII 10)*</reading>
+            <reading option="1" mss="Apparatus ">τον κς′ P  3 ζ γρ̄ P  ἑπταγράμματος D (oder ἑπτὰ γραμμάτων ⟨ὀνόματος⟩?)  4 υπακοῦ ο □̄ P  ὑπακούει ὁ θεός L  5 αναιμων P  7 □̄ P  ανθρωπους P  τὸ = ὃ relativ, wie sehr oft in den Papyri  8 οἱ δαιμωνες P  9 □̄ P  πτοοῦνται L. Im Folgenden unterbrechen die magischen Worte nur den Satz: οὗ ὁ ἥλιος καὶ ἡ σελήνη ὀφθαλμοί εἰσιν ἀκάματοι κτλ. s. zu der ganzen Partie PL I 7, 27—33  11 ⟨ἡ⟩ D  13 τεςκορ^(αι)(ει)ς P  15 τοδε περι σον υδωρ ο αγαθοδαιμων συιο ωκεανως ο γεννον αγαθα κ τρωφον P, vgl. PL I p. 762.  τὸ δὲ περίζωμα ὠκεανός D, vgl. orph. fragm. 123, 30: μέσση δὲ ζώνη περιηχέος οἶδμα θαλάσσης, wo ebenso die Welt zu Gliedern Gottes ausgedeutet wird; eine Variante wird gewesen sein: τὸ δὲ περίζωμα ὕδωρ  σὺ εἶ ὁ ἀγαθοδαίμων D  17 αενναων P  κωμαστηριων P, es könnte zu κῶμος, κωμάζω gehören; ich möchte es aber gerade wegen dieses Zusammenhangs als κομαστήριον zu κόμη, κομάω stellen: der Sternenhimmel (die 7 Planeten etc., Z. 18 ff.) ist der Haarschopf Gottes, vgl. in eben jenen orphischen Versen (123, 13 ff.):</reading>
           </unit>
         </div>
         <div number="2">
@@ -4871,8 +5097,8 @@
   </version>
   <version author="OCP" language="English" title="English">
     <divisions>
-      <division delimiter="." label="Page"/>
-      <division label="Line"/>
+      <division delimiter="." label="Page" />
+      <division label="Line" />
     </divisions>
     <manuscripts>
       <ms abbrev="OCP-Trans" language="English" show="yes">
