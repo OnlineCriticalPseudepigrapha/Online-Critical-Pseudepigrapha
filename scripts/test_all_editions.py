@@ -165,6 +165,12 @@ def test_reader_js_sync():
     
     doc_entries = re.findall(r"filename:\s*'([^']+)'", m.group(1))
     print(f"Found {len(doc_entries)} registered documents in reader.js.")
+
+    # An entry without `filename` makes the reader crash on load.
+    n_entries = len(re.findall(r"^\s*\{", m.group(1), re.MULTILINE))
+    if n_entries != len(doc_entries):
+        print(f"FAILED: {n_entries - len(doc_entries)} OCP_DOCUMENTS entries have no `filename` key")
+        return False
     
     missing_on_disk = []
     for fn in doc_entries:
@@ -179,12 +185,24 @@ def test_reader_js_sync():
         print("ALL registered reader.js documents exist on disk in static/docs/.")
         return True
 
+def test_no_markdown_leaks():
+    """Pandoc fences and attributes must not reach the published text."""
+    print("\n=== Testing static/docs for leaked Pandoc markup ===")
+    bad = [f for f in sorted(glob.glob('static/docs/*.xml') + glob.glob('static/docs/tei/*.xml'))
+           if re.search(r'custom-style=|>\s*:::', open(f, encoding='utf-8').read())]
+    if bad:
+        print(f"FAILED: Pandoc markup in {bad}")
+        return False
+    print("No leaked Pandoc markup.")
+    return True
+
 if __name__ == '__main__':
     t1 = test_grammateus_xml()
     t2 = test_tei_p5_xml()
     t3 = test_intros_json()
     t4 = test_reader_js_sync()
-    if all([t1, t2, t3, t4]):
+    t5 = test_no_markdown_leaks()
+    if all([t1, t2, t3, t4, t5]):
         print("\n=========================================")
         print("SUCCESS: ALL TEST SUITES PASSED (100% OK)")
         print("=========================================")

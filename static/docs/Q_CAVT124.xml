@@ -61,8 +61,8 @@
   </version>
   <version author="Lexham English DSS (by permission)" language="English" title="English">
     <divisions>
-      <division delimiter="." label="Scroll"/>
-      <division label="Paragraph"/>
+      <division delimiter="." label="Scroll/Col"/>
+      <division label="Line"/>
     </divisions>
     <manuscripts>
       <ms abbrev="LEDSS" language="English" show="yes">
@@ -71,10 +71,22 @@
       </ms>
     </manuscripts>
     <text>
-      <div number="2Q21">
+      <div number="2Q21_f1">
         <div number="1">
           <unit id="en_0">
-            <reading option="0" mss="LEDSS ">[f1]{custom-style="Column"} [1]{custom-style="LineNumber"} … Nadab and Abihu, Eleazar and Ithamar … to execute true judgment for you and to reprove in faithfulness …. [3]{custom-style="LineNumber"} … and Moses went out from the camp and prayed before YHWH and prostrated himself before … And YHWH God said, 'How can I look upon you, and how can I lift my face to you … to act with one in your great deeds … to ….' [f2]{custom-style="Column"} [1]{custom-style="LineNumber"} … your heart …</reading>
+            <reading option="0" mss="LEDSS ">… Nadab and Abihu, Eleazar and Ithamar … to execute true judgment for you and to reprove in faithfulness ….</reading>
+          </unit>
+        </div>
+        <div number="3">
+          <unit id="en_1">
+            <reading option="0" mss="LEDSS ">… and Moses went out from the camp and prayed before YHWH and prostrated himself before … And YHWH God said, 'How can I look upon you, and how can I lift my face to you … to act with one in your great deeds … to ….'</reading>
+          </unit>
+        </div>
+      </div>
+      <div number="2Q21_f2">
+        <div number="1">
+          <unit id="en_2">
+            <reading option="0" mss="LEDSS ">… your heart …</reading>
           </unit>
         </div>
       </div>

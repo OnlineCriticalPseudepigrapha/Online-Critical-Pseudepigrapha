@@ -2,6 +2,8 @@
 
 *Current as of 2026-12-29, `master` @ `c29bdf0`, working tree clean and synced with origin.*
 
+> **Superseded in part, later on 2026-12-29:** 14 of the editions listed below were withdrawn. See `drafts/withdrawn-2026-12-29/README.md` and the last bullet of `NEXT.md`.
+
 ## Session handoff 2026-12-29 (`master`)
 
 ### Completed & Pushed Today
