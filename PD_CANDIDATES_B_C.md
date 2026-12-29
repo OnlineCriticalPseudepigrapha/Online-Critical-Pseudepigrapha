@@ -79,3 +79,16 @@ produced usable results.
 | 017 | Historia expulsionis Adae e paradiso | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `cu31924091353445` | Armenian Adam cycle (English) |
 | 019 | Dicta Adae ad Seth | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `cu31924091353445` | Armenian Adam cycle (English) |
 | 020 | Mors Adae | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `cu31924091353445` | Armenian Adam cycle (English) |
+
+## Verified Stage 1 subagent sweep — batches 4–6 (2026-12-29)
+
+| CAVT | Work | Editor / edition | Year | Archive.org ID / source | Notes |
+|---|---|---|---|---|---|
+| 068 | Historia Henoch et Eliae (Latin) | Godfrey of Viterbo *Pantheon* (*PL* 198 / *MGH SS* 22) | 1872 | search *PL* 198 / *MGH SS* 22 | Embedded in *Pantheon* (PD) |
+| 069 | Apocalypsis Henoch (Syriac) | Chabot, *Chronique de Michel le Syrien* I.4 | 1899–1910 | search Chabot *Michel le Syrien* | Fragment (*1 En.* 6:1–6a, PD) |
+| 076 | Gigantes (Armenian) | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `UncannonicalWritingsOfTheOldTestament` | Armenian (English) |
+| 078 | De sacerdotio Methusalem, Nir et Melchisedech | Sokolov / Speransky, *COIDR* 1910 vol. 4 | 1910 | Russian digital libs | *2 Enoch* 71–73 (PD) |
+| 100 | Testamentum Jacob (Armenian) | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `UncannonicalWritingsOfTheOldTestament` | Armenian (English) |
+| 108 | Historia Joseph (Greek fragments) | Milne, *Catalogue of Literary Papyri in the BM* | 1927 | `catalogueofliter00brit` | *P. Lond.* 113 (13a, 12b) |
+| 155 | Epistulae Salomonis ad reges Aegypti et Tyri | Gifford, *Eusebius Praeparatio Evangelica* 9 | 1903 | `tertullian.org` / archive.org | Eupolemus extract (PD) |
+| 204 | Psalmi apocryphi syriaci | Wright, *PSBA* 9, pp. 257–258, 264–266 | 1887 | `proceedings09soci` | Also `tertullian.org` English |
