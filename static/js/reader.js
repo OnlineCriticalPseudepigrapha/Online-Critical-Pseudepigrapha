@@ -121,6 +121,7 @@ const OCP_DOCUMENTS = [
   { filename: 'ParaphrSeth.xml', title: "Paraphrasis Seth (Hippolytus, Refutatio V.19–22)", lang: 'Greek' },
   { filename: 'BaruchGnost.xml', title: "Baruch Gnosticus (Justin the Gnostic)", lang: 'Greek' },
   { filename: 'SibTib.xml', title: "Sibylla Tiburtina (Tiburtine Sibyl)", lang: 'Latin' },
+  { filename: 'PsMeth.xml', title: "Apocalypse of Pseudo-Methodius (Latin)", lang: 'Latin' },
   { filename: 'HistJosGr.xml', title: "Historia Joseph (Greek fragments)", lang: 'Greek' },
   { filename: 'SermoDan.xml', title: "Sermo Johannis Chrysostomi e visionibus Danielis", lang: 'Greek' },
   { filename: 'Aphikia.xml', title: "The Story of Aphikia", lang: 'English' },

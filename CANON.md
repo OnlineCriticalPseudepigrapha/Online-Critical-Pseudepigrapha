@@ -164,6 +164,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-251** | 251 | [Qumran. Oratio Nabonid (4Q242) (aramaice)](texts/CAVT-251.html) | Aramaic | — | Ch. 12 (Daniel Pseudepigrapha / 4Q242 Prayer of Nabonidus) | — | — | — | **Live Edition** (`Q_CAVT251.xml`) |
 | **CAVT-252** | 252 | [Qumran. Daniel et Susanna ? (4Q551) (aramaice)](texts/CAVT-252.html) | Aramaic | — | Ch. 12 (Daniel Pseudepigrapha / 4Q551 Daniel and Susanna) | — | — | — | **Live Edition** (`Q_CAVT252.xml`) |
 | **CAVT-253** | 253 | [Apocalypsis Danielis graeca](texts/CAVT-253.html) | Greek | Denis 2000 Ch. 38.2 (pp. 1291-1304) | Ch. 12 (Greek Apocalypse of Daniel (Diegesis Danielis)) | OTP 1:755-770 (Apocalypse of Daniel) | — | — | **Live Edition** (`ApDan.xml`) |
+| **CAVT-254** | 254 | [Apocalypsis pseudo-Methodii](texts/CAVT-254.html) | Latin | — | Ch. 12 (Daniel Pseudepigrapha (Pseudo-Methodius)) | — | — | — | **Live Edition** (`PsMeth.xml`) |
 | **CAVT-255** | 255 | [Ultima uisio Danielis (graece)](texts/CAVT-255.html) | Greek | — | Ch. 12 (Daniel Pseudepigrapha (Last Vision of Daniel)) | — | — | — | **Live Edition** (`VisDanUlt.xml`) |
 | **CAVT-257** | 257 | [Visio Danielis de tempore nouissimo et de fine mundi (graece)](texts/CAVT-257.html) | Greek | — | Ch. 12 (Daniel Pseudepigrapha (Vision of Daniel on the Last Times)) | — | — | — | **Live Edition** (`VisDanNov.xml`) |
 | **CAVT-258** | 258 | [Sermo Johannis Chrysostomi e uisionibus Danielis (graece)](texts/CAVT-258.html) | Greek | — | Ch. 12 (Daniel Pseudepigrapha (Discourses of John Chrysostom)) | — | — | — | **Live Edition** (`SermoDan.xml`) |
@@ -181,7 +182,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 113
+- **Active Live Editions in OCP XML**: 114
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
