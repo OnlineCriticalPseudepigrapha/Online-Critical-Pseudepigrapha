@@ -36,7 +36,7 @@
 - `holl1915_epiphanius1_djvu.txt` (2.03 MB) — `CAVT-008`
 
 ### Still Needed / Open Next Steps
-- **ILL / manual sources (tracked in `MISSING_EDITIONS.md`):** `CAVT-109`, `CAVT-234` (Ceriani 1866 *MSP* Tom. I Fasc. II).
+- **ILL / manual sources (tracked in `MISSING_EDITIONS.md`):** `CAVT-234` (Ceriani 1866 *MSP* Tom. I Fasc. II).
 - **Copyrighted editions to acquire manually if desired:** `CAVT-012` (MacRae 1979 / Morard 1985), `CAVT-013` (van Lantschoot 1947), `CAVT-062` (Milik 1976 / Stuckenbruck 1997), `CAVT-070` (Pearson 1976), `CAVT-071` (Hagen 2012), `CAVT-153` (Bar-Ilan 2015).
 - **Proofreading:** 24 Stage 8 texts (including draft-OCR additions `SibTib.xml`, `PsMeth.xml`, `5Macc.xml`, `ConflictAdam.xml`, `Ginza.xml`, and Kraken-HTR `PsalmiSyr.xml` Syriac Psalms III–V).
 - **Future architecture:** switch `static/js/ocp-tei-parser.js` to read `static/docs/tei/*.xml` directly so `grammateus.dtd` and duplicate `static/docs/*.xml` can be retired.

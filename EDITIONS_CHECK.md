@@ -36,7 +36,7 @@ Notes
 | 85 | Tractatus Sem (syr.) | Mingana, *Some Early Judaeo-Christian Documents*, 1917, pp. 52-59 | PD | someearlyjudaeoc00ming |
 | 107 | Oratio Joseph (Gk fragments) | Preuschen, Origenes IV (GCS 10), 1903 | PD | not found on archive.org yet |
 | 105 | Joseph and Aseneth (Syriac, Latin trans.) | Oppenheim, *Fabula Josephi et Asenethae apocrypha e libro syriaco latine versa*, 1886 | PD | fabulajosephiet00oppegoog |
-| 109 | Historia Joseph (syr.) | none found. Oppenheim 1886 (`fabulajosephiet00oppegoog`), listed here until 2026-12, is Joseph and Aseneth (CAVT-105), not this work | — | — |
+| 109 | Historia Joseph (syr.) | Oppenheim, *Fabula Josephi et Asenethae*, 1886, pp. 4-7 (cited by the Clavis; Syriac text pp. 4-5). The rest of the book is Joseph and Aseneth (CAVT-105) | PD | fabulajosephiet00oppegoog |
 | 137 | Narratio de Moyse et Josue (gr.) | Vassiliev, *Anecdota graeco-byzantina*, 1893, pp. 257-264 | PD | anecdotagraecoby00vass |
 | 144 | Liber Monas (gr.) | Leemans, *Papyri graeci* II, 1885, pp. 77-198; Dieterich, *Abraxas*, 1891, pp. 167-205 | PD | ldpd_10972583_002, abraxasstudienz00bonngoog |
 | 161 | Ep. Salomonis ad Roboam (gr.) | Delatte, *Anecdota Atheniensia*, 1927 | PD in US only (Delatte d. 1964; Canada 2035) | MN40020ucmf_0 |
@@ -109,7 +109,7 @@ Zotero: the 2nd and 3rd batches are not yet added. ~/.config/zotero/config.json 
 
 | File | CAVT | Licence / Status | Notes |
 |---|---|---|---|
-| `Bedjan1891_HistoireJoseph_text.pdf` | `CAVT-109` | **PD** (Paris/Leipzig 1891) | 390 pp.; Syriac text begins PDF p. 17. Kraken OCR (`syr_print_seg03_91.mlmodel` + `omnisyr_best.mlmodel`) running on `kpenner-desktop` GPU (`cuda:0`). |
+| `Bedjan1891_HistoireJoseph_text.pdf` | not in CAVT (listed as 109 by mistake) | **PD** (Paris/Leipzig 1891) | 390 pp.; Syriac text begins PDF p. 17. Kraken OCR (`syr_print_seg03_91.mlmodel` + `omnisyr_best.mlmodel`) running on `kpenner-desktop` GPU (`cuda:0`). |
 | `monumentasacrae01monugoog.pdf` | — | PD | Verified to be *Monumenta sacra et profana* **Tom. I, Fasc. I**, not Fasc. II (1866) needed for `CAVT-234`. |
 | `booksofenocharam0000mili.pdf` | `CAVT-062` | Copyright (local ref only) | Milik 1976; do not publish to public CC BY 4.0 repo. |
 | `Stuckenbruck1997_Book_of_Giants_from_Qumran_TSAJ63.pdf` | `CAVT-062` | Copyright (local ref only) | Stuckenbruck 1997 (TSAJ 63); do not publish to public repo. |

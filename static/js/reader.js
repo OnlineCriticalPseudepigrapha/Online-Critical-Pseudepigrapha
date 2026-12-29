@@ -124,6 +124,7 @@ const OCP_DOCUMENTS = [
   { filename: 'PsMeth.xml', title: "Apocalypse of Pseudo-Methodius (Latin)", lang: 'Latin' },
   { filename: 'LibMon.xml', title: "Liber Monas (Eighth Book of Moses)", lang: 'Greek' },
   { filename: 'HistJosGr.xml', title: "Historia Joseph (Greek fragments)", lang: 'Greek' },
+  { filename: 'HistJosSyr.xml', title: "Historia Joseph (Syriac: the origin of Aseneth)", lang: 'Syriac' },
   { filename: 'SermoDan.xml', title: "Sermo Johannis Chrysostomi e visionibus Danielis", lang: 'Greek' },
   { filename: 'Aphikia.xml', title: "The Story of Aphikia", lang: 'English' },
 ];
