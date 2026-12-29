@@ -41,10 +41,10 @@
 | **CAVT-JH-16** | [Pseudo-Orpheus — Diatheke (Testament of Orpheus)](texts/CAVT-JH-16.html) | Greek | Denis 2000 Ch. 35 (pp. 1062–1106) | Ch. 58 (Orphica) | OTP 2:795-801 (Orphica) | — | — | **Live Edition** (`PsOrph.xml`) |
 | **CAVT-JH-17** | [Hellenistic Synagogal Prayers — 16 Synagogal Prayers in Apostolic Constitutions 7-8](texts/CAVT-JH-17.html) | Greek | Denis 2000 Ch. 38 §10 (pp. 1280–1282) | Ch. 20 (Hellenistic Synagogal Prayers) | OTP 2:671-697 (Hellenistic Synagogal Prayers) | — | — | **Gap** (—) |
 | **CAVT-JH-18** | [Sentences of the Syriac Menander — Syriac Sapiential Florilegium](texts/CAVT-JH-18.html) | Syriac | — | Ch. 33 (Syriac Menander) | OTP 2:583-606 (Syriac Menander) | — | — | **Gap** (—) |
-| **CAVT-JH-19** | [Damascus Document (Zadokite Fragments / CD)](texts/CAVT-JH-19.html) | Hebrew | Denis 2000 Tome I Ch. 10 | Ch. 14 (Damascus Document) | — | APOT 2:785-834 (Fragments of a Zadokite Work) | — | **In Progress** (`CD.xml`) |
+| **CAVT-JH-19** | [Damascus Document (Zadokite Fragments / CD)](texts/CAVT-JH-19.html) | Hebrew | — | Ch. 14 (Damascus Document) | — | APOT 2:785-834 (Fragments of a Zadokite Work) | — | **In Progress** (`CD.xml`) |
 | **CAVT-JH-20** | [Pirke Aboth (Sayings of the Jewish Fathers)](texts/CAVT-JH-20.html) | Hebrew | — | — | — | APOT 2:686-714 (Pirke Aboth) | — | **Gap** (—) |
-| **CAVT-JH-21** | [Apocalypse of Sedrach (independent unit)](texts/CAVT-JH-21.html) | Greek | Denis 2000 Ch. 38 §2 | Ch. 40 (Apocalypse of Sedrach) | OTP 1:605-613 (Apocalypse of Sedrach) | — | AOT 953-966 (Apocalypse of Sedrach) | **Live Edition** (`Sedrach.xml`) |
-| **CAVT-JH-22** | [Visio Beati Esdrae (Latin)](texts/CAVT-JH-22.html) | Latin | Denis 2000 Ch. 38 §2 (p. 1300) | Ch. 19 (Vision of Ezra) | OTP 1:581-590 (Vision of Ezra) | — | AOT 943-951 (Vision of Esdras) | **Live Edition** (`Esdl.xml`) |
+| **CAVT-JH-21** | [Apocalypse of Sedrach (independent unit)](texts/CAVT-JH-21.html) | Greek | — | Ch. 40 (Apocalypse of Sedrach) | OTP 1:605-613 (Apocalypse of Sedrach) | — | AOT 953-966 (Apocalypse of Sedrach) | **Live Edition** (`Sedrach.xml`) |
+| **CAVT-JH-22** | [Visio Beati Esdrae (Latin)](texts/CAVT-JH-22.html) | Latin | — | Ch. 19 (Vision of Ezra) | OTP 1:581-590 (Vision of Ezra) | — | AOT 943-951 (Vision of Esdras) | **Live Edition** (`Esdl.xml`) |
 
 ---
 
@@ -122,7 +122,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-177** | 177 | [Testamentum Ezechiae](texts/CAVT-177.html) | Multi/Other | — | Ch. 21 (Ascension of Isaiah / Testament of Hezekiah) | OTP 2:143-176 (Ascension of Isaiah) | — | — | **Live Edition** (`THez.xml`) |
 | **CAVT-178** | 178 | [Oratio Manasse](texts/CAVT-178.html) | Latin | — | Ch. 32 (Prayer of Manasseh) | OTP 2:625-637 (Prayer of Manasseh) | APOT 1:612-624 (Prayer of Manasses) | — | **Live Edition** (`OrMan.xml`) |
 | **CAVT-179** | 179 | [3 Esdrae](texts/CAVT-179.html) | Multi/Other | — | — | — | APOT 1:1-58 (1 Esdras / 3 Ezra) | — | **In Progress / Staged** (`1Esd.xml`) |
-| **CAVT-180** | 180 | [4 Esdrae](texts/CAVT-180.html) | Latin | — | Ch. 19 (4 Ezra (Apocalypse of Ezra)) | OTP 1:517-559 (4 Ezra / 2 Esdras 3-14) | APOT 2:542-624 (4 Ezra) | — | **Live Edition** (`4Ezra.xml`) |
+| **CAVT-180** | 180 | [4 Esdrae](texts/CAVT-180.html) | Latin | — | Ch. 19 (4 Ezra (Apocalypse of Ezra)) | OTP 1:516-559 (4 Ezra / 2 Esdras 3-14) | APOT 2:542-624 (4 Ezra) | — | **Live Edition** (`4Ezra.xml`) |
 | **CAVT-181** | 181 | [Confessio Esrae (latine)](texts/CAVT-181.html) | Latin | — | Ch. 19 (4 Ezra / Confessio Esdrae (8:20-36)) | — | APOT 2:594-596 (4 Ezra 8:20-36) | — | **Live Edition** (`ConfEsdr.xml`) |
 | **CAVT-182** | 182 | [5 Esdrae](texts/CAVT-182.html) | Greek | — | Ch. 19 (5 Ezra (4 Ezra 1-2)) | — | — | — | **Live Edition** (`5Ezra.xml`) |
 | **CAVT-183** | 183 | [6 Esdrae](texts/CAVT-183.html) | Greek | — | Ch. 19 (6 Ezra (4 Ezra 15-16)) | — | — | — | **Live Edition** (`6Ezra.xml`) |
@@ -131,7 +131,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-188** | 188 | [Quaestiones Esdrae de animabus (armeniace)](texts/CAVT-188.html) | Armenian | — | Ch. 19 (Armenian Questions of Ezra) | OTP 1:591-599 (Questions of Ezra) | — | — | **In Progress / Staged** (`QuaestEzra.xml`) |
 | **CAVT-191** | 191 | [Qumran. Proto-Esther (4Q550) (aramaice)](texts/CAVT-191.html) | Aramaic | — | — | — | — | — | **Live Edition** (`Q_CAVT191.xml`) |
 | **CAVT-194** | 194 | [Qumran. Fragmenta Tobit (4Q196, 4Q197, 4Q198, 4Q199, 4Q200?, 4Q478?) (hebraice et aramaice)](texts/CAVT-194.html) | Aramaic | — | — | — | — | — | **Live Edition** (`Q_CAVT194.xml`) |
-| **CAVT-195** | 195 | [Historia et Sapientia Ahiqar](texts/CAVT-195.html) | Greek | Denis 2000 Ch. 33 (pp. 994-1036) | Ch. 7 (Story and Wisdom of Ahiqar) | OTP 2:479-507 (Ahiqar) | APOT 2:715-784 (Story of Ahikar) | — | **In Progress / Staged** (`Ahiqar.xml`) |
+| **CAVT-195** | 195 | [Historia et Sapientia Ahiqar](texts/CAVT-195.html) | Greek | Denis 2000 Ch. 33 (pp. 993-1036) | Ch. 7 (Story and Wisdom of Ahiqar) | OTP 2:479-507 (Ahiqar) | APOT 2:715-784 (Story of Ahikar) | — | **In Progress / Staged** (`Ahiqar.xml`) |
 | **CAVT-196** | 196 | [1 Maccabaeorum](texts/CAVT-196.html) | Multi/Other | — | — | — | APOT 1:59-124 (1 Maccabees) | — | **In Progress / Staged** (`1Macc.xml`) |
 | **CAVT-197** | 197 | [2 Maccabaeorum](texts/CAVT-197.html) | Multi/Other | — | — | — | APOT 1:125-154 (2 Maccabees) | — | **In Progress / Staged** (`2Macc.xml`) |
 | **CAVT-198** | 198 | [3 Maccabaeorum](texts/CAVT-198.html) | Multi/Other | — | Ch. 30 (3 Maccabees) | OTP 2:509-529 (3 Maccabees) | APOT 1:155-173 (3 Maccabees) | — | **Live Edition** (`3Macc.xml`) |
@@ -165,7 +165,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-257** | 257 | [Visio Danielis de tempore nouissimo et de fine mundi (graece)](texts/CAVT-257.html) | Greek | — | — | — | — | — | **Live Edition** (`VisDanNov.xml`) |
 | **CAVT-258** | 258 | [Sermo Johannis Chrysostomi e uisionibus Danielis (graece)](texts/CAVT-258.html) | Greek | — | — | — | — | — | **Live Edition** (`SermoDan.xml`) |
 | **CAVT-273** | 273 | [Epistula pseudo-Aristeae (graece)](texts/CAVT-273.html) | Greek | Denis 2000 Ch. 31 (pp. 910-946) | Ch. 8 (Letter of Aristeas) | OTP 2:7-34 (Letter of Aristeas) | APOT 2:83-122 (Letter of Aristeas) | — | **Live Edition** (`LetAris.xml`) |
-| **CAVT-274** | 274 | [Oracula Sibyllina](texts/CAVT-274.html) | Multi/Other | Denis 2000 Ch. 32 (pp. 947-993) | Ch. 39 (Sibylline Oracles) | OTP 1:317-472 (Sibylline Oracles) | APOT 2:368-406 (Sibylline Oracles) | — | **Live Edition** (`SibOr.xml`) |
+| **CAVT-274** | 274 | [Oracula Sibyllina](texts/CAVT-274.html) | Multi/Other | Denis 2000 Ch. 32 (pp. 947-992) | Ch. 39 (Sibylline Oracles) | OTP 1:317-472 (Sibylline Oracles) | APOT 2:368-406 (Sibylline Oracles) | — | **Live Edition** (`SibOr.xml`) |
 
 ---
 
@@ -182,4 +182,4 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
 - **Works Covered in Sparks AOT**: 25
-- **Works Covered in Denis (2000 Tome II Sections Allocated)**: 25
+- **Works Covered in Denis (2000 Tome II Sections Allocated)**: 22
