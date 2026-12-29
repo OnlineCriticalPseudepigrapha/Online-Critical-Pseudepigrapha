@@ -43,7 +43,7 @@
 | **CAVT-JH-18** | [Sentences of the Syriac Menander — Syriac Sapiential Florilegium](texts/CAVT-JH-18.html) | Syriac | — | Ch. 33 (Syriac Menander) | OTP 2:583-606 (Syriac Menander) | — | — | **Gap** (—) |
 | **CAVT-JH-19** | [Damascus Document (Zadokite Fragments / CD)](texts/CAVT-JH-19.html) | Hebrew | — | — | — | APOT 2:785-834 (Fragments of a Zadokite Work) | — | **In Progress** (`CD.xml`) |
 | **CAVT-JH-20** | [Pirke Aboth (Sayings of the Jewish Fathers)](texts/CAVT-JH-20.html) | Hebrew | — | — | — | APOT 2:686-714 (Pirke Aboth) | — | **Gap** (—) |
-| **CAVT-JH-21** | [Apocalypse of Sedrach (independent unit)](texts/CAVT-JH-21.html) | Greek | — | — | OTP 1:605-613 (Apocalypse of Sedrach) | — | AOT 953-966 (Apocalypse of Sedrach) | **Live Edition** (`Sedrach.xml`) |
+| **CAVT-JH-21** | [Apocalypse of Sedrach (independent unit)](texts/CAVT-JH-21.html) | Greek | — | Ch. 19 (Apocalypse of Sedrach) | OTP 1:605-613 (Apocalypse of Sedrach) | — | AOT 953-966 (Apocalypse of Sedrach) | **Live Edition** (`Sedrach.xml`) |
 | **CAVT-JH-22** | [Visio Beati Esdrae (Latin)](texts/CAVT-JH-22.html) | Latin | — | Ch. 19 (Vision of Ezra) | OTP 1:581-590 (Vision of Ezra) | — | AOT 943-951 (Vision of Esdras) | **Live Edition** (`Esdl.xml`) |
 
 ---
@@ -59,7 +59,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-007** | 7 | [Apocalypses gnosticae Adae](texts/CAVT-007.html) | Multi/Other | — | Ch. 5 (Apocalypse of Adam (Gnostic NHC V,5)) | OTP 1:707-719 (Apocalypse of Adam) | — | — | **In Progress / Staged** (`ApocAdam.xml`) |
 | **CAVT-008** | 8 | [Euangelium Euae](texts/CAVT-008.html) | Multi/Other | — | Ch. 4 (Primary Adam Literature (Gospel of Eve)) | — | — | — | **Live Edition** (`EvEve.xml`) |
 | **CAVT-010** | 10 | [De Adami compositione et nomine](texts/CAVT-010.html) | Latin | — | Ch. 4 (Primary Adam Literature (Composition and Name of Adam)) | — | — | — | **Live Edition** (`DeAdam.xml`) |
-| **CAVT-011** | 11 | [Cauerna Thesaurorum](texts/CAVT-011.html) | Multi/Other | — | Ch. 4 (Primary Adam Literature (Cave of Treasures)) | OTP 2:256 (Cave of Treasures) | — | — | **In Progress / Staged** (`CavThes.xml`) |
+| **CAVT-011** | 11 | [Cauerna Thesaurorum](texts/CAVT-011.html) | Multi/Other | — | Ch. 6 (Testament of Adam (Cave of Treasures)) | OTP 2:256 (Cave of Treasures) | — | — | **In Progress / Staged** (`CavThes.xml`) |
 | **CAVT-016** | 16 | [Historia creationis et transgressionis Adae](texts/CAVT-016.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Creation and Transgression)) | — | — | — | **Live Edition** (`HistCreatAdam.xml`) |
 | **CAVT-017** | 17 | [Historia expulsionis Adae e paradiso](texts/CAVT-017.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Expulsion from Paradise)) | — | — | — | **Live Edition** (`HistExpulAdam.xml`) |
 | **CAVT-018** | 18 | [Historia paenitentiae Adae et Euae (armeniace)](texts/CAVT-018.html) | Armenian | — | Ch. 4 (Primary Adam Literature (Armenian Penitence)) | — | — | — | **Live Edition** (`PenAdam.xml`) |
