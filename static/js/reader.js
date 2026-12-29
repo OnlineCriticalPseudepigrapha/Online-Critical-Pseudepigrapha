@@ -37,6 +37,7 @@ const OCP_DOCUMENTS = [
   { filename: 'Esdr.xml', title: '4 Ezra (Latin)', lang: 'Latin' },
   { filename: 'Eup.xml', title: 'Eupolemus', lang: 'Greek' },
   { filename: 'EzekTrag.xml', title: 'Ezekiel the Tragedian', lang: 'Greek' },
+  { filename: 'Ginza.xml', title: 'Ginza Rba (Liber Adami)', lang: 'German' },
   { filename: 'HistRech.xml', title: 'History of the Rechabites', lang: 'Greek' },
   { filename: 'JosAsen.xml', title: 'Joseph and Aseneth', lang: 'Greek' },
   { filename: 'Jub.xml', title: 'Jubilees (Hebrew, Greek & Latin)', lang: 'Hebrew' },
