@@ -115,6 +115,10 @@ const OCP_DOCUMENTS = [
   { filename: 'DeathAdamArm.xml', title: "Death of Adam (Armenian)", lang: 'English' },
   { filename: 'EvEve.xml', title: "Gospel of Eve (Euangelium Euae)", lang: 'Greek' },
   { filename: 'HistMelch.xml', title: 'Historia de Melchisedech (Palaea historica)', lang: 'Greek' },
+  { filename: 'VisDanUlt.xml', title: "Ultima visio Danielis (Last Vision of Daniel)", lang: 'Greek' },
+  { filename: 'VisDanNov.xml', title: "Visio Danielis de tempore novissimo", lang: 'Greek' },
+  { filename: 'SermoDan.xml', title: "Sermo Johannis Chrysostomi e visionibus Danielis", lang: 'Greek' },
+  { filename: 'Aphikia.xml', title: "The Story of Aphikia", lang: 'English' },
 ];
 
 // Display labels for the database body fields exported to

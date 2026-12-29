@@ -1,839 +1,337 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE book SYSTEM "grammateus.dtd">
-<book filename="PsalmiSyr" title="Syriac Apocryphal Psalms (Psalms 151–155)">
+<book filename="PsalmiSyr" title="Syriac Apocryphal Psalms (Ps. 151–155)">
   <version author="Wright 1887" language="English" title="English">
     <divisions>
-      <division delimiter="." label="Psalm"/>
-      <division label="Paragraph"/>
+      <division label="Psalm" delimiter=":"/>
+      <division label="Verse"/>
     </divisions>
     <manuscripts>
       <ms abbrev="Wright" language="English" show="yes">
-        <name>Wright 1887 (PSBA 9, pp. 257–266)</name>
-        <bibliography>William Wright, "Some Apocryphal Psalms in Syriac," Proceedings of the Society of Biblical Archaeology 9 (1887): 257–266. https://archive.org/details/proceedings09soci</bibliography>
+        <name>Wright 1887 (English from Syriac)</name>
+        <bibliography>William Wright, "Some Apocryphal Psalms in Syriac," Proceedings of the Society of Biblical Archaeology 9 (1887): 264–266. https://archive.org/details/proceedings09soci</bibliography>
       </ms>
     </manuscripts>
     <text>
       <div number="1">
-        <div number="1">
-          <unit id="0">
-            <reading option="0" mss="Wright ">page-312.png` — Printed **p. 264**: English translation — heading, Psalm I (complete), Psalm II vv. (1)–(12) beginning + footnotes `*`, `†`.</reading>
-          </unit>
-        </div>
-        <div number="2">
-          <unit id="1">
-            <reading option="0" mss="Wright ">- `page-313.png` — Printed **p. 265**: English translation — Psalm II vv. (12)–(17) end, Psalm III vv. (1)–(17) beginning + footnote `*`.</reading>
-          </unit>
-        </div>
-        <div number="3">
-          <unit id="2">
-            <reading option="0" mss="Wright ">- `page-314.png` — Printed **p. 266**: English translation — Psalm III vv. (17)–(20) end, Psalm IV (complete), Psalm V (complete), signed `QUEENS' COLLEGE, CAMBRIDGE, 4th May, 1887.` (end of article).</reading>
-          </unit>
-        </div>
-        <div number="4">
-          <unit id="3">
-            <reading option="0" mss="Wright ">**Printed p. 257** — Running header: `JUNE 7.] PROCEEDINGS. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="5">
-          <unit id="4">
-            <reading option="0" mss="Wright ">The following Communication has been received from Professor W. Wright.</reading>
-          </unit>
-        </div>
-        <div number="6">
-          <unit id="5">
-            <reading option="0" mss="Wright ">**SOME APOCRYPHAL PSALMS IN SYRIAC.**</reading>
-          </unit>
-        </div>
-        <div number="7">
-          <unit id="6">
-            <reading option="0" mss="Wright ">In a Syriac MS., formerly belonging to the Society for Promoting Christian Knowledge, but now deposited in the University Library of Cambridge, I find the following apocryphal Psalms, which, with the exception of the first, have not yet, so far as I know, been printed anywhere. The MS. contains the *Kěthābhā dhě-Dhurrāshā*, ܟܬܒܐ ܕܕܘܪܫܐ, or 'Book of Discipline,' a large theological treatise, composed on a very artificial plan, by Elias, bishop of Pērōz-Shābhōr or al-Anbār (who lived about A.D. 920; see Assemani, *B.O.* iii. 1, p. 258 *sq.*). At the end of the first section, ܦܠܓܘܬܐ ܩܕܡܝܬܐ, of this work, the scribe has added a few excerpts for the purpose of filling up some blank leaves. These are: (1) the Psalms in question, ff. 115*a*—116*b*; (2) explanations of some difficult words in 'the Book of the Paradise,' ܟܬܒܐ ܕܦܪܕܝܣܐ, f. 116*b*; and (3) a disputation between a Jacobite and a Nestorian, ff. 116*b*—117*b*. The scribe was the well known Hōmō of Al-Ḳosh, near Mosul, "the village of the prophet Nahum." He has recorded his name, ܗܘܡܘ, in several subscriptions, but as the MS. is imperfect at the end, the exact date of writing is not given. It must, however, roughly speaking, lie between A.D. 1675 and 1712 (see Hoffmann, *Opusc. Nestor.*, pp. III, IV), and the watermark in the paper—three crescents with a rather small adjunct of this shape `ح` in one corner of the page—would seem to belong to the latter part of the XVIIth century.</reading>
-          </unit>
-        </div>
-        <div number="8">
-          <unit id="7">
-            <reading option="0" mss="Wright ">These same Psalms, five in number, are also found, with the same adjuncts, in the Vatican MS. of Elias of al-Anbār's work, Cod. Vat. Syr. clxxxiii, ff. 117*b*—119*a* (see Assemani's Catalogue, t. iii, p. 385). Professor Guidi has, with his usual kindness, collated this MS. for me. It is dated A. Gr. 2014 = A.D. 1703, and was written at Al-Ḳosh by one Khaushābhā bar Daniel.</reading>
-          </unit>
-        </div>
-        <div number="9">
-          <unit id="8">
-            <reading option="0" mss="Wright ">**Printed p. 258** — Running header: `JUNE 7] SOCIETY OF BIBLICAL ARCHÆOLOGY. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="10">
-          <unit id="9">
-            <reading option="0" mss="Wright ">The Psalms are five in number, of which the first is that ordinarily numbered as Ps. cli in Greek and Syriac Hexaplar MSS. (see, for example, the *Codex Ambrosianus*, ed. Ceriani, f. 38*b*). I reproduce the text, so far as possible, exactly as it stands in the MSS.</reading>
-          </unit>
-        </div>
-        <div number="11">
-          <unit id="10">
-            <reading option="0" mss="Wright ">ܬܘܒ ܐܚܪ̈ܢܐ¹ [?] ܚܡܫܐ² [?] ܕܕܘܝܕ ܕܠܐ ܟܬܝܒܝܢ ܒܣܕܪܐ</reading>
-          </unit>
-        </div>
-        <div number="12">
-          <unit id="11">
-            <reading option="0" mss="Wright ">ܕܡܙܡܘܪ̈ܐ ܀ ܡܩܒܠܛܝܒܘܬܐ ܕܕܘܝܕ . ܙܥܘܪܐ ܐܢܐ ܒܐܚܝ</reading>
-          </unit>
-        </div>
-        <div number="13">
-          <unit id="12">
-            <reading option="0" mss="Wright ">ܘܥܠܝܡ ܒܒܝܬ ܐܒܝ . ܘܪܥܐ ܗܘܝܬ ܥܢܐ ܕܐܒܝ . ܐܫܟܚܬ ܐܪܝܐ</reading>
-          </unit>
-        </div>
-        <div number="14">
-          <unit id="13">
-            <reading option="0" mss="Wright ">ܘܕܐܒܐ .³ ܘܩܛܠܬ ܐܢܘܢ ܘܒܙܥܬ ܐܢܘܢ . ܐܝܕܝ ܥܒܕܝ ܐܘܪܓܢܘܢ .</reading>
-          </unit>
-        </div>
-        <div number="15">
-          <unit id="14">
-            <reading option="0" mss="Wright ">ܘܨܒܥܬܝ ܪܟܒܝ ܟܢܪܐ .⁴ ܡܢܘ ܢܚܘܝܢܝ ܠܡܪܝ . ܗܘ ܡܪܝ</reading>
-          </unit>
-        </div>
-        <div number="16">
-          <unit id="15">
-            <reading option="0" mss="Wright ">ܗܘܐ ܠܝ ܠܐܠܗܐ .⁵ ܗܘ ܫܕܪ ܠܡܠܐܟܗ . ܘܕܒܪܢܝ ܡܢ ܥܢܐ</reading>
-          </unit>
-        </div>
-        <div number="17">
-          <unit id="16">
-            <reading option="0" mss="Wright ">ܕܐܒܝ . ܘܡܫܚܢܝ ܒܡܫܚܐ ܕܡܫܝܚܘܬܐ .⁶ ܐܚܝ ܫܦܝܪ̈ܐ</reading>
-          </unit>
-        </div>
-        <div number="18">
-          <unit id="17">
-            <reading option="0" mss="Wright ">ܘܪ̈ܘܪܒܐ . ܠܗ⁷ ܐܨܛܒܝ ܒܗܘܢ ܡܪܝܐ .⁸</reading>
-          </unit>
-        </div>
-        <div number="19">
-          <unit id="18">
-            <reading option="0" mss="Wright ">*(Note: line breaks follow the printed page layout; see `page-306.png` for the exact East Syriac vowel pointing and exact line endings.)*</reading>
-          </unit>
-        </div>
-        <div number="20">
-          <unit id="19">
-            <reading option="0" mss="Wright ">1. Cod. Cantab. ܐܚܪܢܐ [?].</reading>
-          </unit>
-        </div>
-        <div number="21">
-          <unit id="20">
-            <reading option="0" mss="Wright ">2. This word is wanting in the Cod. Cantab.</reading>
-          </unit>
-        </div>
-        <div number="22">
-          <unit id="21">
-            <reading option="0" mss="Wright ">3. These two verses are wanting in the Cod. Ambros. The word ܕܐܒܐ, *wolf*, is an old error for ܕܒܐ, *bear*, which might be written ܕܐܒܐ.</reading>
-          </unit>
-        </div>
-        <div number="23">
-          <unit id="22">
-            <reading option="0" mss="Wright ">4. Cod. Ambros. ܩܬܝܪܐ [?] and ܟܢܪܐ [?].</reading>
-          </unit>
-        </div>
-        <div number="24">
-          <unit id="23">
-            <reading option="0" mss="Wright ">5. Cod. Ambros. ܘܗܘ, and omits ܠܝ.</reading>
-          </unit>
-        </div>
-        <div number="25">
-          <unit id="24">
-            <reading option="0" mss="Wright ">6. Cod. Ambros. ܗܘ ܡܪܝܐ . ܗܘ ܫܡܥ [?] .</reading>
-          </unit>
-        </div>
-        <div number="26">
-          <unit id="25">
-            <reading option="0" mss="Wright ">7. Cod. Ambros. ܡܫܚܢܝ [?].</reading>
-          </unit>
-        </div>
-        <div number="27">
-          <unit id="26">
-            <reading option="0" mss="Wright ">8. Cod. Ambros. ܠܐ.</reading>
-          </unit>
-        </div>
-        <div number="28">
-          <unit id="27">
-            <reading option="0" mss="Wright ">*(Note: Wright's footnote numbering in the printed lines of p. 258 has superscripts `¹`–`⁸` distributed from the heading through the bottom line: `¹`, `²` on line 1; `³` on line 5; `⁴`, `⁵` on line 6; `⁶` on line 7; `⁷`, `⁸` on line 9.)*</reading>
-          </unit>
-        </div>
-        <div number="29">
-          <unit id="28">
-            <reading option="0" mss="Wright ">**Printed p. 259** — Running header: `JUNE 7] PROCEEDINGS. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="30">
-          <unit id="29">
-            <reading option="0" mss="Wright ">ܘܢܦܩܬ¹ ܠܐܘܪܥܗ ܕܦܠܫܬܝܐ . ܘܠܛܢܝ ܒܦܬܟܪ̈ܘܗܝ .</reading>
-          </unit>
-        </div>
-        <div number="31">
-          <unit id="30">
-            <reading option="0" mss="Wright ">ܐܢܐ ܕܝܢ ܫܡܛܬ ܣܝܦܗ ܘܦܣܩܬ² ܪܝܫܗ . ܘܐܥܒܪܬ ܚܣܕܐ</reading>
-          </unit>
-        </div>
-        <div number="32">
-          <unit id="31">
-            <reading option="0" mss="Wright ">ܡܢ ܒܢܝ ܐܝܣܪܝܠ .³</reading>
-          </unit>
-        </div>
-        <div number="33">
-          <unit id="32">
-            <reading option="0" mss="Wright ">ܨܠܘܬܗ ܕܚܙܩܝܐ ܟܕ ܚܕܪܘܗܝ ܒܥܠܕܒܒܐ . ܒܩܠܐ</reading>
-          </unit>
-        </div>
-        <div number="34">
-          <unit id="33">
-            <reading option="0" mss="Wright ">ܪܡܐ ܫܒܚܘ ܠܐܠܗܐ . ܒܟܢܫܐ ܕܣܓܝܐܐ ܐܘܕܘ ܒܫܒܚܗ .</reading>
-          </unit>
-        </div>
-        <div number="35">
-          <unit id="34">
-            <reading option="0" mss="Wright ">ܒܣܘܓܐܐ ܕܬܪ̈ܝܨܐ ܫܒܚܘ ܠܬܫܒܘܚܬܗ . ܘܥܡ</reading>
-          </unit>
-        </div>
-        <div number="36">
-          <unit id="35">
-            <reading option="0" mss="Wright ">ܙܕܝܩܐ ܡܠܠܘ ܒܬܫܒܘܚܬܗ . ܐܩܦܘ ܢܦܫܟܘܢ</reading>
-          </unit>
-        </div>
-        <div number="37">
-          <unit id="36">
-            <reading option="0" mss="Wright ">ܠܛܒܐ . ܘܠܓܡܝܪ̈ܐ ܠܡܫܒܚܘ ܠܡܪܝܡܐ . ܐܬܟܢܫܘ</reading>
-          </unit>
-        </div>
-        <div number="38">
-          <unit id="37">
-            <reading option="0" mss="Wright ">ܠܡܘܕܥܘ ܚܝܠܗ . ܘܠܐ ܬܬܘܚܪܘܢ ܠܡܚܘܝܘ</reading>
-          </unit>
-        </div>
-        <div number="39">
-          <unit id="38">
-            <reading option="0" mss="Wright ">ܦܘܪܩܢܗ ܘܚܝܠܗ⁴ ܘܬܫܒܘܚܬܗ ܠܟܠܗܘܢ ܝܠܘܕ̈ܐ . ܡܛܠ</reading>
-          </unit>
-        </div>
-        <div number="40">
-          <unit id="39">
-            <reading option="0" mss="Wright ">ܕܢܬܝܕܥ ܐܝܩܪܗ ܕܡܪܝܐ . ܐܬܝܗܒܬ ܚܟܡܬܐ .</reading>
-          </unit>
-        </div>
-        <div number="41">
-          <unit id="40">
-            <reading option="0" mss="Wright ">ܘܠܡܫܬܥܝܘ ܥܒܕ̈ܘܗܝ ܐܬܝܕܥܬ ܠܐܢܫܐ . ܠܡܘܕܥܘ</reading>
-          </unit>
-        </div>
-        <div number="42">
-          <unit id="41">
-            <reading option="0" mss="Wright ">ܠܝܠܘܕ̈ܐ ܚܝܠܗ . ܘܠܡܣܟܠܘ ܠܚܣܝܪ̈ܝ ܠܒܐ</reading>
-          </unit>
-        </div>
-        <div number="43">
-          <unit id="42">
-            <reading option="0" mss="Wright ">ܬܫܒܘܚܬܗ . ܕܪ̈ܚܝܩܝܢ ܡܢ ܡܥܠܢܘܗܝ ܘܡܒܕܪ̈ܝܢ ܡܢ</reading>
-          </unit>
-        </div>
-        <div number="44">
-          <unit id="43">
-            <reading option="0" mss="Wright ">*(Note: verify individual East Syriac forms and vocalization directly against `page-307.png` if preparing a diplomatic edition.)*</reading>
-          </unit>
-        </div>
-        <div number="45">
-          <unit id="44">
-            <reading option="0" mss="Wright ">1. Cod. Ambros. ܢܦܩܬ.</reading>
-          </unit>
-        </div>
-        <div number="46">
-          <unit id="45">
-            <reading option="0" mss="Wright ">2. Cod. Ambros. ܘܦܣܩܬ ܡܢܗ ܪܝܫܗ.</reading>
-          </unit>
-        </div>
-        <div number="47">
-          <unit id="46">
-            <reading option="0" mss="Wright ">3. Cod. Ambros. ܒܢܝ ܐܝܣܪܐܝܠ.</reading>
-          </unit>
-        </div>
-        <div number="48">
-          <unit id="47">
-            <reading option="0" mss="Wright ">4. This word, though found in both Mss., is perhaps a repetition from the previous line.</reading>
-          </unit>
-        </div>
-        <div number="49">
-          <unit id="48">
-            <reading option="0" mss="Wright ">**Printed p. 260** — Running header: `JUNE 7] SOCIETY OF BIBLICAL ARCHÆOLOGY. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="50">
-          <unit id="49">
-            <reading option="0" mss="Wright ">ܬܪ̈ܥܘܗܝ . ܡܛܠ ܕܪܡ ܗܘ ܡܪܗ ܕܝܥܩܘܒ . ܘܬܫܒܘܚܬܗ</reading>
-          </unit>
-        </div>
-        <div number="51">
-          <unit id="50">
-            <reading option="0" mss="Wright ">ܥܠ ܟܠ ܥܒܕ̈ܘܗܝ . ܘܓܒܪܐ ܕܡܫܒܚ ܠܡܪܝܡܐ . ܢܨܛܒܐ</reading>
-          </unit>
-        </div>
-        <div number="52">
-          <unit id="51">
-            <reading option="0" mss="Wright ">ܒܗ ܐܝܟ ܕܡܩܪܒ ܣܡܝܕܐ ܘܐܝܟ ܕܡܩܪܒ ܬܝܫܐ</reading>
-          </unit>
-        </div>
-        <div number="53">
-          <unit id="52">
-            <reading option="0" mss="Wright ">ܘܥܓܠܐ . ܘܐܝܟ ܕܡܕܗܢ ܡܕܒܚܐ ܒܣܘܓܐܐ ܕܥܠܘܬܐ .</reading>
-          </unit>
-        </div>
-        <div number="54">
-          <unit id="53">
-            <reading option="0" mss="Wright ">ܘܐܝܟ ܪܝܚܐ ܕܒܣܡܐ ܡܢ ܐܝܕ̈ܝ ܙܕܝܩܐ .</reading>
-          </unit>
-        </div>
-        <div number="55">
-          <unit id="54">
-            <reading option="0" mss="Wright ">ܡܢ ܬܪ̈ܥܝܟܝ ܬܪ̈ܝܨܐ ܢܫܬܡܥ ܩܠܗ . ܘܡܢ ܩܠܐ</reading>
-          </unit>
-        </div>
-        <div number="56">
-          <unit id="55">
-            <reading option="0" mss="Wright ">ܕܬܪ̈ܝܨܐ ܡܪܬܝܢܘܬܐ . ܘܟܠ ܡܐܟܘܠܬܗܘܢ ܒܚܕܘܬܐ</reading>
-          </unit>
-        </div>
-        <div number="57">
-          <unit id="56">
-            <reading option="0" mss="Wright ">ܘܫܪܪܐ . ܘܟܠ ܡܫܬܝܗܘܢ ܒܬܦܘܩܝܐ ܕܫܪܪܐ .</reading>
-          </unit>
-        </div>
-        <div number="58">
-          <unit id="57">
-            <reading option="0" mss="Wright ">ܡܥܡܪܗܘܢ ܒܢܡܘܣܗ ܕܡܪܝܡܐ . ܘܡܠܠܬܗܘܢ</reading>
-          </unit>
-        </div>
-        <div number="59">
-          <unit id="58">
-            <reading option="0" mss="Wright ">ܠܡܘܕܥܘ ܚܝܠܗ . ܟܡܐ ܪܚܝܩ ܡܢ ܪ̈ܫܝܥܐ</reading>
-          </unit>
-        </div>
-        <div number="60">
-          <unit id="59">
-            <reading option="0" mss="Wright ">ܡܐܡܪܗ . ܘܡܢ ܟܠ ܚܛܝܐ ܠܡܕܥܗ . ܗܐ ܥܝܢܗ</reading>
-          </unit>
-        </div>
-        <div number="61">
-          <unit id="60">
-            <reading option="0" mss="Wright ">ܕܡܪܝܐ ܥܠ ܛܒܐ ܚܝܪܐ . ܘܥܠ ܡܫܒܚܢ̈ܘܗܝ</reading>
-          </unit>
-        </div>
-        <div number="62">
-          <unit id="61">
-            <reading option="0" mss="Wright ">ܢܣܓܐ ܪ̈ܚܡܐ . ܘܡܢ ܙܒܢܐ ܒܝܫܐ ܢܦܨܐ ܢܦܫܗܘܢ .</reading>
-          </unit>
-        </div>
-        <div number="63">
-          <unit id="62">
-            <reading option="0" mss="Wright ">ܒܪܝܟ ܡܪܝܐ ܕܦܪܩ ܡܣܟܢܐ . ܡܢ ܐܝܕܐ ܕܪ̈ܫܝܥܐ .</reading>
-          </unit>
-        </div>
-        <div number="64">
-          <unit id="63">
-            <reading option="0" mss="Wright ">ܘܡܩܝܡ ܩܪܢܐ ܡܢ¹ ܝܥܩܘܒ . ܘܕܝܢܐ ܕܥܡܡܐ ܡܢ</reading>
-          </unit>
-        </div>
-        <div number="65">
-          <unit id="64">
-            <reading option="0" mss="Wright ">ܐܝܣܪܐܝܠ . ܕܐܝܬ ܡܥܡܪܗ ܒܨܗܝܘܢ . ܘܢܓܒܐ ܟܠܗ</reading>
-          </unit>
-        </div>
-        <div number="66">
-          <unit id="65">
-            <reading option="0" mss="Wright ">ܒܐܘܪܫܠܡ .</reading>
-          </unit>
-        </div>
-        <div number="67">
-          <unit id="66">
-            <reading option="0" mss="Wright ">*(Note: verify line-by-line orthography against `page-308.png` for any critical collation; Psalm II ends with the word ܒܐܘܪܫܠܡ.)*</reading>
-          </unit>
-        </div>
-        <div number="68">
-          <unit id="67">
-            <reading option="0" mss="Wright ">1. ܡܢ is wanting in the Cod. Cantab.</reading>
-          </unit>
-        </div>
-        <div number="69">
-          <unit id="68">
-            <reading option="0" mss="Wright ">**Printed p. 261** — Running header: `JUNE 7] PROCEEDINGS. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="70">
-          <unit id="69">
-            <reading option="0" mss="Wright ">*(See `page-309.png` for the full East Syriac pointed text; Psalm III is 11 lines? No, 15 lines on p. 261 continuing onto 8 lines on p. 262. Key opening words and apparatus anchors are given below:)*</reading>
-          </unit>
-        </div>
-        <div number="71">
-          <unit id="70">
-            <reading option="0" mss="Wright ">ܡܪܝ ܡܢ ܐܬܦܨܚ ܓܒܪܐ ܡܫܒܚܢܐ [?] ܡܢ ܒܝܫܬܐ</reading>
-          </unit>
-        </div>
-        <div number="72">
-          <unit id="71">
-            <reading option="0" mss="Wright ">... ¹ ...</reading>
-          </unit>
-        </div>
-        <div number="73">
-          <unit id="72">
-            <reading option="0" mss="Wright ">... ² ...</reading>
-          </unit>
-        </div>
-        <div number="74">
-          <unit id="73">
-            <reading option="0" mss="Wright ">... ³ ... ⁴ ...</reading>
-          </unit>
-        </div>
-        <div number="75">
-          <unit id="74">
-            <reading option="0" mss="Wright ">... ⁵</reading>
-          </unit>
-        </div>
-        <div number="76">
-          <unit id="75">
-            <reading option="0" mss="Wright ">*(Because of the dense East Syriac pointing and cursive ligatures on pp. 261–263, a word-by-word diplomatic transcription should be proofread directly against the high-resolution PNG crops `p309_top.png`–`p311_bot.png` before use in an edition; I have refrained from fabricating uncertain words in Psalms III–V.)*</reading>
-          </unit>
-        </div>
-        <div number="77">
-          <unit id="76">
-            <reading option="0" mss="Wright ">1. This word is wanting in the Cod. Cantab.</reading>
-          </unit>
-        </div>
-        <div number="78">
-          <unit id="77">
-            <reading option="0" mss="Wright ">2. Cod. Vat. ܡܪܝܐ ܥܕܡܐ [?].</reading>
-          </unit>
-        </div>
-        <div number="79">
-          <unit id="78">
-            <reading option="0" mss="Wright ">3. Cod. Vat. ܒܝܫܬܐ [?] (*sic*).</reading>
-          </unit>
-        </div>
-        <div number="80">
-          <unit id="79">
-            <reading option="0" mss="Wright ">4. Cod. Vat. ܠܟܠ [?].</reading>
-          </unit>
-        </div>
-        <div number="81">
-          <unit id="80">
-            <reading option="0" mss="Wright ">5. Cod. Vat. ܢܦܫܝ [?].</reading>
-          </unit>
-        </div>
-        <div number="82">
-          <unit id="81">
-            <reading option="0" mss="Wright ">**Printed p. 262** — Running header: `JUNE 7] SOCIETY OF BIBLICAL ARCHÆOLOGY. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="83">
-          <unit id="82">
-            <reading option="0" mss="Wright ">*(8 lines on `page-310.png` top half; footnote 1 marks a possible omission after line 5.)*</reading>
-          </unit>
-        </div>
-        <div number="84">
-          <unit id="83">
-            <reading option="0" mss="Wright ">*(8 lines on `page-310.png` bottom half; footnotes 2 and 3 mark variants in Cod. Vat.)*</reading>
-          </unit>
-        </div>
-        <div number="85">
-          <unit id="84">
-            <reading option="0" mss="Wright ">1. Add ܡܠܟܘܬܗ [?]?</reading>
-          </unit>
-        </div>
-        <div number="86">
-          <unit id="85">
-            <reading option="0" mss="Wright ">2. Cod. Vat. ܢܥܒܕ [?].</reading>
-          </unit>
-        </div>
-        <div number="87">
-          <unit id="86">
-            <reading option="0" mss="Wright ">3. Cod. Vat. omits ܗܢܘ.</reading>
-          </unit>
-        </div>
-        <div number="88">
-          <unit id="87">
-            <reading option="0" mss="Wright ">**Printed p. 263** — Running header: `JUNE 7] PROCEEDINGS. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="89">
-          <unit id="88">
-            <reading option="0" mss="Wright ">*(5 lines on `page-311.png` top half; footnote 1 marks a reading in Ms. Cantab.)*</reading>
-          </unit>
-        </div>
-        <div number="90">
-          <unit id="89">
-            <reading option="0" mss="Wright ">*(11 lines on `page-311.png` lower half, ending with ܀ / `.`)*</reading>
-          </unit>
-        </div>
-        <div number="91">
-          <unit id="90">
-            <reading option="0" mss="Wright ">1. Ms. Cantab. ܘܐܝܟ ܥܠܡܐ . ܪܡܐ [?].</reading>
-          </unit>
-        </div>
-        <div number="92">
-          <unit id="91">
-            <reading option="0" mss="Wright ">**Printed p. 264** — Running header: `JUNE 7] SOCIETY OF BIBLICAL ARCHÆOLOGY. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="93">
-          <unit id="92">
-            <reading option="0" mss="Wright ">**FIVE PSALMS OF DAVID, WHICH ARE NOT WRITTEN IN THE ORDER OF THE PSALMS.**</reading>
-          </unit>
-        </div>
-        <div number="94">
-          <unit id="93">
-            <reading option="0" mss="Wright ">(1) I was the youngest among my brethren, and a youth in my father's house. (2) I used to feed my father's flock, and I found a lion and a wolf, and slew them and rent them. (3) My hands made an organ, and my fingers fashioned a harp. (4) Who will show me my Lord? He, my Lord, is become my God.* (5) He sent His angel and took me away from my father's flock, and anointed me with the oil of anointing. (6) My brethren, the fair and the tall, in them the Lord had no pleasure. (7) And I went forth to meet the Philistine, and he cursed me by his idols. (8) But I drew his sword and cut off his head, and took away the reproach from the children of Israel.</reading>
-          </unit>
-        </div>
-        <div number="95">
-          <unit id="94">
-            <reading option="0" mss="Wright ">(1) With a loud voice glorify ye God; in the assembly of many proclaim ye His glory. (2) Amid the multitude of the upright glorify His praise; and speak of His glory with the righteous. (3) Join yourselves (*literally*, your soul) to the good and to the perfect, to glorify the Most High. (4) Gather yourselves together to make known His strength; and be not slow in showing forth His deliverance [and His strength] and His glory to all babes. (5) That the honour of the Lord may be known, wisdom hath been given; and to tell of His works it hath been made known to men: (6) to make known unto babes His strength, and to make them that lack understanding (*literally*, heart) to comprehend His glory; (7) who are far from His entrances and distant from His gates: (8) because the Lord of Jacob is exalted, and His glory is upon all His works. (9) And a man who glorifies the Most High, in him will He take pleasure; as in one who offers fine meal, and as in one who offers he-goats and calves; (10) and as in one who makes fat the altar with a multitude of burnt offerings; and as the smell of incense from the hands of the just. (11) From thy upright gates† shall be heard His voice, and from the voice of the upright admonition. (12) And</reading>
-          </unit>
-        </div>
-        <div number="96">
-          <unit id="95">
-            <reading option="0" mss="Wright ">- `*` Or better, as in Cod. Ambros., *The Lord, He is my God.*</reading>
-          </unit>
-        </div>
-        <div number="97">
-          <unit id="96">
-            <reading option="0" mss="Wright ">- `†` The feminine suffix seems to be addressed to the city of Jerusalem.</reading>
-          </unit>
-        </div>
-        <div number="98">
-          <unit id="97">
-            <reading option="0" mss="Wright ">**Printed p. 265** — Running header: `JUNE 7] PROCEEDINGS. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="99">
-          <unit id="98">
-            <reading option="0" mss="Wright ">in their eating shall be satisfying in truth, and in their drinking, when they share together. (13) Their dwelling is in the law of the Most High, and their speech is to make known His strength. (14) How far from the wicked is speech of Him, and from all transgressors to know Him! (15) Lo, the eye of the Lord taketh pity on the good, and unto them that glorify Him will He multiply mercy, and from the time of evil will He deliver their soul. (16) Blessed be the Lord, who hath delivered the wretched from the hand of the wicked; who raiseth up a horn out of Jacob and a judge of the nations out of Israel; (17) that He may prolong His dwelling in Zion, and may adorn our age in Jerusalem.</reading>
-          </unit>
-        </div>
-        <div number="100">
-          <unit id="99">
-            <reading option="0" mss="Wright ">(1) O Lord, I have cried unto Thee; hearken Thou unto me. (2) I have lifted up my hands to Thy holy dwelling-place; incline Thine ear unto me. (3) And grant me my request;* my prayer withhold not from me. (4) Build up my soul, and destroy it not; and lay it not bare before the wicked. (5) Them that recompense evil things turn Thou away from me, O judge of truth. (6) O Lord, judge me not according to my sins, because no flesh is innocent before Thee. (7) Make plain to me, O Lord, Thy law, and teach me Thy judgments; (8) and many shall hear of Thy works, and the nations shall praise Thine honour. (9) Remember me and forget me not; and lead me not into things that be too hard for me. (10) The sins of my youth make Thou to pass from me, and my chastisement let them not remember against me. (11) Cleanse me, O Lord, from the evil leprosy, and let it no more come unto me. (12) Dry up its roots in (literally, *from*) me, and let not its leaves sprout within me. (13) Great art Thou, O Lord; therefore my request shall be fulfilled from before Thee. (14) To whom shall I complain that he may give unto me? and what can the strength of men add [unto me]? (15) From before Thee, O Lord, is my confidence; I cried unto the Lord and He heard me, and healed the breaking of my heart. (16) I slumbered and slept; I dreamed and was helped, and the Lord sustained me. (17) They sorely pained my heart; I will return thanks because the Lord delivered</reading>
-          </unit>
-        </div>
-        <div number="101">
-          <unit id="100">
-            <reading option="0" mss="Wright ">- `*` Cod. Vat. *my requests.*</reading>
-          </unit>
-        </div>
-        <div number="102">
-          <unit id="101">
-            <reading option="0" mss="Wright ">**Printed p. 266** — Running header: `JUNE 7] SOCIETY OF BIBLICAL ARCHÆOLOGY. [1887.`</reading>
-          </unit>
-        </div>
-        <div number="103">
-          <unit id="102">
-            <reading option="0" mss="Wright ">me. (18) Now will I rejoice in their shame; I have hoped in Thee, and I shall not be ashamed. (19) Give Thou honour for ever, even for ever and ever. (20) Deliver Israel Thine elect, and them of the house of Jacob Thy proved one.</reading>
-          </unit>
-        </div>
-        <div number="104">
-          <unit id="103">
-            <reading option="0" mss="Wright ">(1) O God, O God, come to my aid; help Thou me and save me; deliver Thou my soul from the slayer. (2) Shall I go down to Sheōl by the mouth of the lion? or shall the wolf confound me? (3) Was it not enough for them that they lay in wait for my father's flock, and rent in pieces a sheep of my father's drove, but they were wishing also to destroy my soul? (4) Have pity, O Lord, and save Thy holy one from destruction; that he may rehearse Thy glories in all his times, and may praise Thy great name: (5) when Thou hast delivered him from the hands of the destroying lion and of the ravening wolf, and when Thou hast rescued my captivity from the hands of the wild beasts. (6) Quickly, O my Lord (Adonai), send from before Thee a deliverer, and draw me out of the gaping pit, which imprisons me in its depths.</reading>
-          </unit>
-        </div>
-        <div number="105">
-          <unit id="104">
-            <reading option="0" mss="Wright ">(1) Praise the Lord, all ye nations; glorify Him, and bless His name: (2) Who rescued the soul of His elect from the hands of death, and delivered His holy one from destruction: (3) and saved me from the nets of Sheōl, and my soul from the pit that cannot be fathomed. (4) Because, ere my deliverance could go forth from before Him, I was well nigh rent in two pieces by two wild beasts. (5) But He sent His angel, and shut up from me the gaping mouths, and rescued my life from destruction. (6) My soul shall glorify Him and exalt Him, because of all His kindnesses which He hath done and will do unto me.</reading>
-          </unit>
-        </div>
-        <div number="106">
-          <unit id="105">
-            <reading option="0" mss="Wright ">QUEENS' COLLEGE, CAMBRIDGE,</reading>
-          </unit>
-        </div>
-        <div number="107">
-          <unit id="106">
-            <reading option="0" mss="Wright ">*4th May, 1887.*</reading>
-          </unit>
-        </div>
+      <div number="0">
+        <unit id="0">
+          <reading option="0" mss="Wright ">Ps. cli. A Thanksgiving of David.</reading>
+        </unit>
       </div>
-    </text>
-  </version>
-  <version author="Wright 1887 (Kraken omnisyr)" language="Syriac" title="Syriac (Psalms III-V)">
-    <divisions>
-      <division delimiter="." label="Page"/>
-      <division label="Line"/>
-    </divisions>
-    <manuscripts>
-      <ms abbrev="Wright-Syr" language="Syriac" show="yes">
-        <name>Wright 1887 (PSBA 9, pp. 261-263, Kraken omnisyr)</name>
-        <bibliography>William Wright, "Some Apocryphal Psalms in Syriac," PSBA 9 (1887): 261-263. Transcribed via Kraken (syr_print_seg03_91 + omnisyr_best.mlmodel); draft HTR awaiting proofreading.</bibliography>
-      </ms>
-    </manuscripts>
-    <text>
-      <div number="261">
-        <div number="1">
-          <unit id="syr_0">
-            <reading option="0" mss="Wright-Syr ">ܫܪܘܟ ܢ̣ܡ ܐܬ̣ܘܢܣܦܡ ܐܡܥ ܘܒܣܢܕ ܢ̇ܡ ܟܝ̣ܐ</reading>
-          </unit>
-        </div>
-        <div number="2">
-          <unit id="syr_1">
-            <reading option="0" mss="Wright-Syr ">.ܢܝܠ ܬܨܐ ܟܬܘܠ ܬܝܪܩ ܐܝܪܡ .ܢܘܗܪܬܐܠ ܢܘܢܦܢܕ</reading>
-          </unit>
-        </div>
-        <div number="3">
-          <unit id="syr_2">
-            <reading option="0" mss="Wright-Syr ">ܠ</reading>
-          </unit>
-        </div>
-        <div number="4">
-          <unit id="syr_3">
-            <reading option="0" mss="Wright-Syr ">ܟܢܕܐ .ܝܠ ܢܟܪܐ .ܟܫܕܘܩܕ ܐ̈ܪܝܕܡܠ ܝܕ̈ܝܐ ܬ̇ܡܝܪܐ</reading>
-          </unit>
-        </div>
-        <div number="5">
-          <unit id="syr_4">
-            <reading option="0" mss="Wright-Syr ">.ܢܫܠܡ ܐܠܥܬ ܐܠ ܢܝܬܩܠܒ .ܢܝܬܠܐܫ ܢܝܠ ܒܗܪܘ</reading>
-          </unit>
-        </div>
-        <div number="6">
-          <unit id="syr_5">
-            <reading option="0" mss="Wright-Syr ">ܡ̣ܕܩ ̇ܗܝܠܓܬ ܐܠܘ .̇ܗܝܒܪܚ̇ܬ ܐܠܘ ܝܫܦ̇ܢܠ ̇ܗܝܢܒ</reading>
-          </unit>
-        </div>
-        <div number="7">
-          <unit id="syr_6">
-            <reading option="0" mss="Wright-Syr ">ܐܢ̇ܝܕ ܝܢܡ ܟܦܗܐ ܐܬܫܝܒ ܝܥ̈ܪܦ .ܐܥܝܫ̈ܪ</reading>
-          </unit>
-        </div>
-        <div number="8">
-          <unit id="syr_7">
-            <reading option="0" mss="Wright-Syr ">ܠܛܡ .ܝ̇ܗܛ̈ܚ ܟܝܐ ܢܝܢܢܘܕܬ ܐܠ ܐܝܪܡ .ܐܬܫܘܩܕ</reading>
-          </unit>
-        </div>
-        <div number="9">
-          <unit id="syr_8">
-            <reading option="0" mss="Wright-Syr ">.ܟܣܘܡܢ ܐܝܪܡ ܝܠ ܢ̣ܝ̣ܒ .ܪܣܒ ܠܟ ܟܝ̣ܡܕܩ ܐܟܙ ܐܠܕ</reading>
-          </unit>
-        </div>
-        <div number="10">
-          <unit id="syr_9">
-            <reading option="0" mss="Wright-Syr ">.ܟܝܕܒܥ ܐܐ̈ܝܓܣ ܢ̣ܘܥܡܫܢܘ .ܝܢܝܦܠܐ ܟܝ̣ܢ̈ܝܕܘ</reading>
-          </unit>
-        </div>
-        <div number="11">
-          <unit id="syr_10">
-            <reading option="0" mss="Wright-Syr ">.ܐܠܘ .ܝܢܝܪܟܕܬܐ .ܟܪܩܝܐܠ ܢܘܕܘܢ ܐܡ̈ܡܥܘ</reading>
-          </unit>
-        </div>
-        <div number="12">
-          <unit id="syr_11">
-            <reading option="0" mss="Wright-Syr ">ܐ̈ܗܛܚ .ܝܝܢܡ ܢܝ̈ܫܩܕܒ ܢܝܢܝܠܥ̇ܬ ܐܠܘ .ܝܢܝܥܛܬ</reading>
-          </unit>
-        </div>
-        <div number="13">
-          <unit id="syr_12">
-            <reading option="0" mss="Wright-Syr ">.ܢܝܠ ܢܘܪܟܕܬܢ ܐܠ ܢܝܬܘܕܪܡܘ .ܝܢܡ ܪܒܥܐ ܢܝܬܘܝܠܛܕ</reading>
-          </unit>
-        </div>
-        <div number="14">
-          <unit id="syr_13">
-            <reading option="0" mss="Wright-Syr ">ܘܟܠܗܡܠ ܦܣܘܢ ܐܠܘ .ܐܫܝܒ ܐܒܪܓ ܢ̣ܡ ܐܝܪܡ ܝܢܟܕ</reading>
-          </unit>
-        </div>
-        <div number="15">
-          <unit id="syr_14">
-            <reading option="0" mss="Wright-Syr ">ܢܘܥܪܦܢ ܐܠܘ .ܢܝܢܡ ܢܝܗܘ̈ܪܩܥ ܫܒܝ .ܢܝܬܘܠ</reading>
-          </unit>
-        </div>
-        <div number="16">
-          <unit id="syr_15">
-            <reading option="0" mss="Wright-Syr ">ܢܟܗ ܠܛܡ .ܐܝܪܡ ݁ܬܢܐ ܐܳܪܝܒܟ .ܝܝܒ ܝܝܗܘܦ̈ܪܛ</reading>
-          </unit>
-        </div>
-        <div number="17">
-          <unit id="syr_16">
-            <reading option="0" mss="Wright-Syr ">ܐܫ ܼܝܠܒ̣ܗ</reading>
-          </unit>
-        </div>
-        <div number="18">
-          <unit id="syr_17">
-            <reading option="0" mss="Wright-Syr ">ܐܬܫܐ</reading>
-          </unit>
-        </div>
+      <div number="1">
+        <unit id="1">
+          <reading option="0" mss="Wright ">I was the youngest among my brethren, and a youth in my father's house.</reading>
+        </unit>
       </div>
-      <div number="262">
-        <div number="1">
-          <unit id="syr_18">
-            <reading option="0" mss="Wright-Syr ">ܠ̇ܬܢܘ ܠܘܒܩܐ ܢ̇ܡܠ .ܐ̇ܬܝܠܡܫܡ ܟܝ̇ܡܕܩ ܢ̣ܡ ܢܝܬܠܐܫ</reading>
-          </unit>
-        </div>
-        <div number="2">
-          <unit id="syr_19">
-            <reading option="0" mss="Wright-Syr ">ܟܝܡܕܩ ܢ̣ܡ .ܢܘܗܠܝܚ ܦܣܘܡ ܐܢܡ ܐܫܢ̈ܝܢܒܘ .ܝܠ</reading>
-          </unit>
-        </div>
-        <div number="3">
-          <unit id="syr_20">
-            <reading option="0" mss="Wright-Syr ">ܐ̇ܪܳܒܬܠ ܢܝܣܐܘ ܝܢܢܥܘ ܐܝܪܡܠ ܬܝܪܩ .ܢܝܢܠܟܘܬ ܐܝܪܡ</reading>
-          </unit>
-        </div>
-        <div number="4">
-          <unit id="syr_21">
-            <reading option="0" mss="Wright-Syr ">ܢܝܢܬܟܡܣܘ ܬܪܕܥܬܐ ܢܦܐ ܬ̇ܡܠܚ ܬܟ̇ܡܕܘ ܬ̇ܡܢ .ܢܝ̇ܒܠܕ</reading>
-          </unit>
-        </div>
-        <div number="5">
-          <unit id="syr_22">
-            <reading option="0" mss="Wright-Syr ">.ܐܝܪܡ ܝܢ̣ܝܨ̣ܦܕ ܠܛܡ ܠܒܩܐ .ܢܝ̇ܒܠ ܘܦܓܣ .ܐܝܪܡ</reading>
-          </unit>
-        </div>
-        <div number="6">
-          <unit id="syr_23">
-            <reading option="0" mss="Wright-Syr ">ܐܠܘ ܟܒ ܬܪܒܣ .ܢܘܗܬܬܗܒܒ ܐܫܗ ܐܕܚܐ</reading>
-          </unit>
-        </div>
-        <div number="7">
-          <unit id="syr_24">
-            <reading option="0" mss="Wright-Syr ">ܩ̇ܘܪܦ .ܢܝܡܠܥ ܡܠ̇ܥܠܘ ܡܠܥܠ ܐܪܩܝܐ ܢܒܗ .ܬܗܒܐ</reading>
-          </unit>
-        </div>
-        <div number="8">
-          <unit id="syr_25">
-            <reading option="0" mss="Wright-Syr ">.ܟܳܪ̣ܝܚܒ ܒܘܩܥܝ ܬܝܒܕܠܘ .ܟܝܒܓ ܠܝܪܣܝܠ</reading>
-          </unit>
-        </div>
-        <div number="9">
-          <unit id="syr_26">
-            <reading option="0" mss="Wright-Syr ">ܡܥ ܐܩܗ ܝܫܬܟܬܡ ܕܟ ܕܝܘܕܠ ܗܠ ܐܘܗ ̇ܪܝܡܐ</reading>
-          </unit>
-        </div>
-        <div number="10">
-          <unit id="syr_27">
-            <reading option="0" mss="Wright-Syr ">ܠܝܐ ܠܝܐ .ܗ̈ܢܥ ܕ̣ܡ ܐܒܪܥ ܘܠܩܫܕ ܐܒܐܕܘ ܐܝܪܓ</reading>
-          </unit>
-        </div>
-        <div number="11">
-          <unit id="syr_28">
-            <reading option="0" mss="Wright-Syr ">ܢ̣ܡ ܢܝܫܦ̇ܢܠ ̇ܗܨܦ .ܝܢܝܩܘܪܦܘ ܢܝܢܝܪ̇ܕܥ ܝܝܠܝܐܠ ܐ̇ܬ</reading>
-          </unit>
-        </div>
-        <div number="12">
-          <unit id="syr_29">
-            <reading option="0" mss="Wright-Syr ">ܠܒܠܒܢ ܘܐ .ܐܫܝܪܐ ܡܘܦܒ ܠܘܝܫܠ ܬܘܚܐ .ܐܠܘܛܩ</reading>
-          </unit>
-        </div>
-        <div number="13">
-          <unit id="syr_30">
-            <reading option="0" mss="Wright-Syr ">.ܝܝܒܐܕ ܗ̈ܢܥܠ ܘܢܡܟܕ ܢܘܗܠ ܘܕܟ ܐܠ .ܢܝܬ̇ܝܠ ܐܒܐܕ</reading>
-          </unit>
-        </div>
-        <div number="14">
-          <unit id="syr_31">
-            <reading option="0" mss="Wright-Syr ">ܢܝ̇ܥܒ ܝܝܫܦ̇ܢܠ ܦܐܕ .ܝܒܐܕ ܗܪܙܓ ܢ̣ܡ ܐܒܪܥ ܘܪܒܬܘ</reading>
-          </unit>
-        </div>
-        <div number="15">
-          <unit id="syr_32">
-            <reading option="0" mss="Wright-Syr ">ܢ̣ܡ ܟܝܣܚܠ ܐܨܝܦܘ ܐܝܪܡ ܣ̣ܘܢܚ .ܢ̣ܘܕܒܘܢܕ ܘ̣ܘܗ</reading>
-          </unit>
-        </div>
-        <div number="16">
-          <unit id="syr_33">
-            <reading option="0" mss="Wright-Syr ">.ܝܗ̈ܘܢܕܥ ܢܘܗܠܟܒ ܟ̣ܬܚܒ̈ܫܬܒ ܢ̇ܡ ܐܢ̇ܬܢܕ .ܐܠܒܚ</reading>
-          </unit>
-        </div>
-        <div number="17">
-          <unit id="syr_34">
-            <reading option="0" mss="Wright-Syr ">.XIII ܗܬ̣ܘܒܝܛ</reading>
-          </unit>
-        </div>
-        <div number="18">
-          <unit id="syr_35">
-            <reading option="0" mss="Wright-Syr ">ܠ̣ܩܫܕ</reading>
-          </unit>
-        </div>
+      <div number="2">
+        <unit id="2">
+          <reading option="0" mss="Wright ">I used to feed my father's flock, and I found a lion and a wolf, and slew them and rent them.</reading>
+        </unit>
       </div>
-      <div number="263">
-        <div number="1">
-          <unit id="syr_36">
-            <reading option="0" mss="Wright-Syr ">ܝܕ̈ܝܐ ܢ̣ܡ ܢܝܗܝܬܩ̈ܪܦܕ ܐܡ ܟܬܘܒܪܕ ܐܡܫܠ .ܚܒܫܢܘ</reading>
-          </unit>
-        </div>
-        <div number="2">
-          <unit id="syr_37">
-            <reading option="0" mss="Wright-Syr ">|ܬܝܕܥܐܓܕ ܐܡܘ .ܐܚܘܪܣ ܐܒܕܗ ܐܢܠܒܝܡ ܐܝܪܙ</reading>
-          </unit>
-        </div>
-        <div number="3">
-          <unit id="syr_38">
-            <reading option="0" mss="Wright-Syr ">ܪܕܫ ܢܝܢܘܕܐ ܠܓܥܒ .ܐܬܘ̈ܝܚܕ ܢܝܗ̈ܝܕܝܐ ܢ̣ܡ ܢܝܬܝܒܫ</reading>
-          </unit>
-        </div>
-        <div number="4">
-          <unit id="syr_39">
-            <reading option="0" mss="Wright-Syr ">.ܐܬܪܝܥܦ ܐܬܘܗ ܢ̣ܡ ܝܢܠ̣ܕܘ ܐܢ̣ܒܙܘܫܡ ܟܝ̣ܡܕܩ ܢ̣ܡ</reading>
-          </unit>
-        </div>
-        <div number="5">
-          <unit id="syr_40">
-            <reading option="0" mss="Wright-Syr ">.̇ܗܝ̈ܩܡܘܥܒ ܝܢܫ̇ܒܚܬܕ</reading>
-          </unit>
-        </div>
-        <div number="6">
-          <unit id="syr_41">
-            <reading option="0" mss="Wright-Syr ">ܗܝܨܦܕ ܐܗܠܐܕ ܐܬܘܒܝܛ ܠܒܩܡ ܕܟ ܕܝܘܕܠ ܪܝܡܐ</reading>
-          </unit>
-        </div>
-        <div number="7">
-          <unit id="syr_42">
-            <reading option="0" mss="Wright-Syr ">ܢܝܗܘܠܠܗ .ܠܛܩ ܢܘܗܝܪܬܠܘ ܐܒܐܕܘ ܐܝܪܐ ܕ̣ܡ</reading>
-          </unit>
-        </div>
-        <div number="8">
-          <unit id="syr_43">
-            <reading option="0" mss="Wright-Syr ">.ܗܡܫܠ ܩܟܪܒܘ ܢܝܗܘܫܚܒܫ :ܐܡܡܥ ܩܟܠܟ ܐܝܪܡܠ</reading>
-          </unit>
-        </div>
-        <div number="9">
-          <unit id="syr_44">
-            <reading option="0" mss="Wright-Syr ">ܒܙܘܫܘ .ܐܬܘܡ ܝܕ̈ܝܐ ܢ̣ܡ ܗܝܒܓܕ ܐܫܦܢ ܢܝܢܝܦܕ</reading>
-          </unit>
-        </div>
-        <div number="10">
-          <unit id="syr_45">
-            <reading option="0" mss="Wright-Syr ">ܢܦܐܘ .ܢܝܢܩܪܦ ܠܘܝܫ ܝܒ̈ܫܢ ܢ̣ܡܘ .ܐܠܒܚ ܢ̣ܡ ܗܝܣܚܠ</reading>
-          </unit>
-        </div>
-        <div number="11">
-          <unit id="syr_46">
-            <reading option="0" mss="Wright-Syr ">ܠܝܠܩ ܕܥܕ ܠܛܡ .ܐܫܝܡܬܬܡ ܐܠܕ ܐܬܘܗ ܢ̣ܡ ܝܫܦܢܠ</reading>
-          </unit>
-        </div>
-        <div number="12">
-          <unit id="syr_47">
-            <reading option="0" mss="Wright-Syr ">ܢܘܢ̈ܡ ܢܝܬ̈ܪܬ .ܢܝܗܘܡܕܩ ܢ̣ܡ ܝܢܩܪܘܦ ܩܘܦܢ ܐܠܕܥ</reading>
-          </unit>
-        </div>
-        <div number="13">
-          <unit id="syr_48">
-            <reading option="0" mss="Wright-Syr ">.ܗܟܐܠܡ ܪ̇ܕܫ ܡ̇ܪܒ .ܬܝ̇ܘܗ ܐ̇ܘܗ ܢܘ̇ܝܚ ܢܝܬ̈ܪܬܠ</reading>
-          </unit>
-        </div>
-        <div number="14">
-          <unit id="syr_49">
-            <reading option="0" mss="Wright-Syr ">.ܐܠ̇ܒܚ ܢܡ ̈ܝܝܚ ܢܒܙܘܫܘ ܐ̈ܪܝܥܦ ܐ̈ܡܘܦ ܢܝܢܡ ܪ̇ܟܣܘ</reading>
-          </unit>
-        </div>
-        <div number="15">
-          <unit id="syr_50">
-            <reading option="0" mss="Wright-Syr ">ܢܝܗܠܟ ܠܥ ܝܗܘ̣ܝܡܪܡܕܬܘ ܢܝܫܦܢ ܢܝܗܘܝܚܒܫܬ</reading>
-          </unit>
-        </div>
-        <div number="16">
-          <unit id="syr_51">
-            <reading option="0" mss="Wright-Syr ">.ܢܝܬܘܠ ܪܥܣܕܘ ܪܥܣܕ ܗܬܘܒ̈ܝܛ</reading>
-          </unit>
-        </div>
-        <div number="17">
-          <unit id="syr_52">
-            <reading option="0" mss="Wright-Syr ">ܝܢܘܕܐ .ܠܓܥܒ ܐܬ̈ܘܝܚܕ</reading>
-          </unit>
-        </div>
+      <div number="3">
+        <unit id="3">
+          <reading option="0" mss="Wright ">My hands made an organ, and my fingers fashioned a harp.</reading>
+        </unit>
+      </div>
+      <div number="4">
+        <unit id="4">
+          <reading option="0" mss="Wright ">Who will show me my Lord? He, my Lord, is become my God.</reading>
+        </unit>
+      </div>
+      <div number="5">
+        <unit id="5">
+          <reading option="0" mss="Wright ">He sent His angel and took me away from my father's flock, and anointed me with the oil of anointing.</reading>
+        </unit>
+      </div>
+      <div number="6">
+        <unit id="6">
+          <reading option="0" mss="Wright ">My brethren, the fair and the tall, in them the Lord had no pleasure.</reading>
+        </unit>
+      </div>
+      <div number="7">
+        <unit id="7">
+          <reading option="0" mss="Wright ">And I went forth to meet the Philistine, and he cursed me by his idols.</reading>
+        </unit>
+      </div>
+      <div number="8">
+        <unit id="8">
+          <reading option="0" mss="Wright ">But I drew his sword and cut off his head, and took away the reproach from the children of Israel.</reading>
+        </unit>
+      </div>
+      </div>
+      <div number="2">
+      <div number="0">
+        <unit id="9">
+          <reading option="0" mss="Wright ">The Prayer of Hezekiah when enemies surrounded him.</reading>
+        </unit>
+      </div>
+      <div number="1">
+        <unit id="10">
+          <reading option="0" mss="Wright ">With a loud voice glorify ye God; in the assembly of many proclaim ye His glory.</reading>
+        </unit>
+      </div>
+      <div number="2">
+        <unit id="11">
+          <reading option="0" mss="Wright ">Amid the multitude of the upright glorify His praise; and speak of His glory with the righteous.</reading>
+        </unit>
+      </div>
+      <div number="3">
+        <unit id="12">
+          <reading option="0" mss="Wright ">Join yourselves (literally, your soul) to the good and to the perfect, to glorify the Most High.</reading>
+        </unit>
+      </div>
+      <div number="4">
+        <unit id="13">
+          <reading option="0" mss="Wright ">Gather yourselves together to make known His strength; and be not slow in showing forth His deliverance [and His strength] and His glory to all babes.</reading>
+        </unit>
+      </div>
+      <div number="5">
+        <unit id="14">
+          <reading option="0" mss="Wright ">That the honour of the Lord may be known, wisdom hath been given; and to tell of His works it hath been made known to men:</reading>
+        </unit>
+      </div>
+      <div number="6">
+        <unit id="15">
+          <reading option="0" mss="Wright ">to make known unto babes His strength, and to make them that lack understanding (literally, heart) to comprehend His glory;</reading>
+        </unit>
+      </div>
+      <div number="7">
+        <unit id="16">
+          <reading option="0" mss="Wright ">who are far from His entrances and distant from His gates:</reading>
+        </unit>
+      </div>
+      <div number="8">
+        <unit id="17">
+          <reading option="0" mss="Wright ">because the Lord of Jacob is exalted, and His glory is upon all His works.</reading>
+        </unit>
+      </div>
+      <div number="9">
+        <unit id="18">
+          <reading option="0" mss="Wright ">And a man who glorifies the Most High, in him will He take pleasure; as in one who offers fine meal, and as in one who offers he-goats and calves;</reading>
+        </unit>
+      </div>
+      <div number="10">
+        <unit id="19">
+          <reading option="0" mss="Wright ">and as in one who makes fat the altar with a multitude of burnt offerings; and as the smell of incense from the hands of the just.</reading>
+        </unit>
+      </div>
+      <div number="11">
+        <unit id="20">
+          <reading option="0" mss="Wright ">From thy upright gates shall be heard His voice, and from the voice of the upright admonition.</reading>
+        </unit>
+      </div>
+      <div number="12">
+        <unit id="21">
+          <reading option="0" mss="Wright ">And in their eating shall be satisfying in truth, and in their drinking, when they share together.</reading>
+        </unit>
+      </div>
+      <div number="13">
+        <unit id="22">
+          <reading option="0" mss="Wright ">Their dwelling is in the law of the Most High, and their speech is to make known His strength.</reading>
+        </unit>
+      </div>
+      <div number="14">
+        <unit id="23">
+          <reading option="0" mss="Wright ">How far from the wicked is speech of Him, and from all transgressors to know Him!</reading>
+        </unit>
+      </div>
+      <div number="15">
+        <unit id="24">
+          <reading option="0" mss="Wright ">Lo, the eye of the Lord taketh pity on the good, and unto them that glorify Him will He multiply mercy, and from the time of evil will He deliver their soul.</reading>
+        </unit>
+      </div>
+      <div number="16">
+        <unit id="25">
+          <reading option="0" mss="Wright ">Blessed be the Lord, who hath delivered the wretched from the hand of the wicked; who raiseth up a horn out of Jacob and a judge of the nations out of Israel;</reading>
+        </unit>
+      </div>
+      <div number="17">
+        <unit id="26">
+          <reading option="0" mss="Wright ">that He may prolong His dwelling in Zion, and may adorn our age in Jerusalem.</reading>
+        </unit>
+      </div>
+      </div>
+      <div number="3">
+      <div number="0">
+        <unit id="27">
+          <reading option="0" mss="Wright ">When the People obtained permission from Cyrus to return home.</reading>
+        </unit>
+      </div>
+      <div number="1">
+        <unit id="28">
+          <reading option="0" mss="Wright ">O Lord, I have cried unto Thee; hearken Thou unto me.</reading>
+        </unit>
+      </div>
+      <div number="2">
+        <unit id="29">
+          <reading option="0" mss="Wright ">I have lifted up my hands to Thy holy dwelling-place; incline Thine ear unto me.</reading>
+        </unit>
+      </div>
+      <div number="3">
+        <unit id="30">
+          <reading option="0" mss="Wright ">And grant me my request; my prayer withhold not from me.</reading>
+        </unit>
+      </div>
+      <div number="4">
+        <unit id="31">
+          <reading option="0" mss="Wright ">Build up my soul, and destroy it not; and lay it not bare before the wicked.</reading>
+        </unit>
+      </div>
+      <div number="5">
+        <unit id="32">
+          <reading option="0" mss="Wright ">Them that recompense evil things turn Thou away from me, O judge of truth.</reading>
+        </unit>
+      </div>
+      <div number="6">
+        <unit id="33">
+          <reading option="0" mss="Wright ">O Lord, judge me not according to my sins, because no flesh is innocent before Thee.</reading>
+        </unit>
+      </div>
+      <div number="7">
+        <unit id="34">
+          <reading option="0" mss="Wright ">Make plain to me, O Lord, Thy law, and teach me Thy judgments;</reading>
+        </unit>
+      </div>
+      <div number="8">
+        <unit id="35">
+          <reading option="0" mss="Wright ">and many shall hear of Thy works, and the nations shall praise Thine honour.</reading>
+        </unit>
+      </div>
+      <div number="9">
+        <unit id="36">
+          <reading option="0" mss="Wright ">Remember me and forget me not; and lead me not into things that be too hard for me.</reading>
+        </unit>
+      </div>
+      <div number="10">
+        <unit id="37">
+          <reading option="0" mss="Wright ">The sins of my youth make Thou to pass from me, and my chastisement let them not remember against me.</reading>
+        </unit>
+      </div>
+      <div number="11">
+        <unit id="38">
+          <reading option="0" mss="Wright ">Cleanse me, O Lord, from the evil leprosy, and let it no more come unto me.</reading>
+        </unit>
+      </div>
+      <div number="12">
+        <unit id="39">
+          <reading option="0" mss="Wright ">Dry up its roots in (literally, from) me, and let not its leaves sprout within me.</reading>
+        </unit>
+      </div>
+      <div number="13">
+        <unit id="40">
+          <reading option="0" mss="Wright ">Great art Thou, O Lord; therefore my request shall be fulfilled from before Thee.</reading>
+        </unit>
+      </div>
+      <div number="14">
+        <unit id="41">
+          <reading option="0" mss="Wright ">To whom shall I complain that he may give unto me? and what can the strength of men add [unto me]?</reading>
+        </unit>
+      </div>
+      <div number="15">
+        <unit id="42">
+          <reading option="0" mss="Wright ">From before Thee, O Lord, is my confidence; I cried unto the Lord and He heard me, and healed the breaking of my heart.</reading>
+        </unit>
+      </div>
+      <div number="16">
+        <unit id="43">
+          <reading option="0" mss="Wright ">I slumbered and slept; I dreamed and was helped, and the Lord sustained me.</reading>
+        </unit>
+      </div>
+      <div number="17">
+        <unit id="44">
+          <reading option="0" mss="Wright ">They sorely pained my heart; I will return thanks because the Lord delivered me.</reading>
+        </unit>
+      </div>
+      <div number="18">
+        <unit id="45">
+          <reading option="0" mss="Wright ">Now will I rejoice in their shame; I have hoped in Thee, and I shall not be ashamed.</reading>
+        </unit>
+      </div>
+      <div number="19">
+        <unit id="46">
+          <reading option="0" mss="Wright ">Give Thou honour for ever, even for ever and ever.</reading>
+        </unit>
+      </div>
+      <div number="20">
+        <unit id="47">
+          <reading option="0" mss="Wright ">Deliver Israel Thine elect, and them of the house of Jacob Thy proved one.</reading>
+        </unit>
+      </div>
+      </div>
+      <div number="4">
+      <div number="0">
+        <unit id="48">
+          <reading option="0" mss="Wright ">Spoken by David when he was contending with the lion and the wolf, which took a sheep from his flock.</reading>
+        </unit>
+      </div>
+      <div number="1">
+        <unit id="49">
+          <reading option="0" mss="Wright ">O God, O God, come to my aid; help Thou me and save me; deliver Thou my soul from the slayer.</reading>
+        </unit>
+      </div>
+      <div number="2">
+        <unit id="50">
+          <reading option="0" mss="Wright ">Shall I go down to Sheōl by the mouth of the lion? or shall the wolf confound me?</reading>
+        </unit>
+      </div>
+      <div number="3">
+        <unit id="51">
+          <reading option="0" mss="Wright ">Was it not enough for them that they lay in wait for my father's flock, and rent in pieces a sheep of my father's drove, but they were wishing also to destroy my soul?</reading>
+        </unit>
+      </div>
+      <div number="4">
+        <unit id="52">
+          <reading option="0" mss="Wright ">Have pity, O Lord, and save Thy holy one from destruction; that he may rehearse Thy glories in all his times, and may praise Thy great name:</reading>
+        </unit>
+      </div>
+      <div number="5">
+        <unit id="53">
+          <reading option="0" mss="Wright ">when Thou hast delivered him from the hands of the destroying lion and of the ravening wolf, and when Thou hast rescued my captivity from the hands of the wild beasts.</reading>
+        </unit>
+      </div>
+      <div number="6">
+        <unit id="54">
+          <reading option="0" mss="Wright ">Quickly, O my Lord (Adonai), send from before Thee a deliverer, and draw me out of the gaping pit, which imprisons me in its depths.</reading>
+        </unit>
+      </div>
+      </div>
+      <div number="5">
+      <div number="0">
+        <unit id="55">
+          <reading option="0" mss="Wright ">Spoken by David when returning thanks to God, who had delivered him from the lion and the wolf, and he had slain both of them.</reading>
+        </unit>
+      </div>
+      <div number="1">
+        <unit id="56">
+          <reading option="0" mss="Wright ">Praise the Lord, all ye nations; glorify Him, and bless His name:</reading>
+        </unit>
+      </div>
+      <div number="2">
+        <unit id="57">
+          <reading option="0" mss="Wright ">Who rescued the soul of His elect from the hands of death, and delivered His holy one from destruction:</reading>
+        </unit>
+      </div>
+      <div number="3">
+        <unit id="58">
+          <reading option="0" mss="Wright ">and saved me from the nets of Sheōl, and my soul from the pit that cannot be fathomed.</reading>
+        </unit>
+      </div>
+      <div number="4">
+        <unit id="59">
+          <reading option="0" mss="Wright ">Because, ere my deliverance could go forth from before Him, I was well nigh rent in two pieces by two wild beasts.</reading>
+        </unit>
+      </div>
+      <div number="5">
+        <unit id="60">
+          <reading option="0" mss="Wright ">But He sent His angel, and shut up from me the gaping mouths, and rescued my life from destruction.</reading>
+        </unit>
+      </div>
+      <div number="6">
+        <unit id="61">
+          <reading option="0" mss="Wright ">My soul shall glorify Him and exalt Him, because of all His kindnesses which He hath done and will do unto me.</reading>
+        </unit>
+      </div>
       </div>
     </text>
   </version>
