@@ -16,23 +16,372 @@
         <listWit>
           <witness xml:id="Wright">
             <abbr type="siglum">Wright</abbr>
-            <name>Wright 1887 (English from Syriac)</name>
-            <bibl>William Wright, "Some Apocryphal Psalms in Syriac," Proceedings of the Society of Biblical Archaeology 9 (1887): 264–266. https://archive.org/details/proceedings09soci</bibl>
+            <name>Wright 1887 (Syriac text)</name>
+            <bibl>William Wright, "Some Apocryphal Psalms in Syriac," Proceedings of the Society of Biblical Archaeology 9 (1887): 257–266. https://archive.org/details/proceedings09soci</bibl>
+          </witness>
+          <witness xml:id="Cantab">
+            <abbr type="siglum">Cantab</abbr>
+            <name>Cambridge University Library, manuscript formerly of the Society for Promoting Christian Knowledge, ff. 115a–116b</name>
+            <bibl>As reported in Wright's notes.</bibl>
+          </witness>
+          <witness xml:id="Vat">
+            <abbr type="siglum">Vat</abbr>
+            <name>Vatican, Vat. Syr. 183, ff. 117b–119a (A.D. 1703)</name>
+            <bibl>Collated for Wright by Guidi; as reported in Wright's notes.</bibl>
+          </witness>
+          <witness xml:id="Ambros">
+            <abbr type="siglum">Ambros</abbr>
+            <name>Codex Ambrosianus (Syro-Hexaplar), ed. Ceriani, f. 38b; Psalm 1 only</name>
+            <bibl>As reported in Wright's notes.</bibl>
           </witness>
         </listWit>
       </sourceDesc>
     </fileDesc>
     <profileDesc><langUsage>
+      <language ident="syr">syr</language>
       <language ident="en">en</language>
     </langUsage></profileDesc>
   </teiHeader>
-  <text xml:lang="en">
+  <text xml:lang="syr">
     <body>
+      <div type="edition" n="Syriac" xml:lang="syr" xml:id="ver_Syriac">
+        <head>Syriac</head>
+        <div type="section" n="1" xml:id="PsalmiSyr.ver_Syriac.1">
+          <app xml:id="u0_ver_Syriac">
+            <lem wit="#Wright">ܬܘܒ </lem>
+          </app>
+          <app xml:id="u1_ver_Syriac">
+            <lem wit="#Wright">ܙܡܝܪ̈ܬܐ </lem>
+            <rdg wit="#Cantab">ܙܡܝܪܬܐ </rdg>
+          </app>
+          <app xml:id="u2_ver_Syriac">
+            <lem wit="#Wright">ܚܡܫ </lem>
+            <rdg wit="#Cantab"></rdg>
+          </app>
+          <app xml:id="u3_ver_Syriac">
+            <lem wit="#Wright">ܕܕܘܝܕ ܕܠܐ ܟܬ̈ܝܒܢ ܒܣܕܪܐ ܕܡܙܡܘܪ̈ܐ ܀ ܩܘܒܠܛܝܒܘܬܐ ܕܕܘܝܕ. </lem>
+          </app>
+          <app xml:id="u4_ver_Syriac">
+            <lem wit="#Wright">ܙܥܘܪܐ ܐܝܬܝ ܗܘܝܬ ܒܐܚܝ̈. ܘܛܠܝܐ ܒܒܝܬܗ ܕܐܒܝ. </lem>
+          </app>
+          <app xml:id="u5_ver_Syriac">
+            <lem wit="#Wright">ܪܥܐ ܗܘܝܬ ܥܢ̈ܐ ܕܐܒܝ. </lem>
+          </app>
+          <app xml:id="u6_ver_Syriac">
+            <lem wit="#Wright">ܘܐܫܟܚܬ ܐܪܝܐ ܐܦ ܕܐܒܐ. ܘܩܛܠܬ ܐܢܘܢ ܘܦܫܚܬ ܐܢܘܢ. </lem>
+            <rdg wit="#Ambros"></rdg>
+          </app>
+          <app xml:id="u7_ver_Syriac">
+            <lem wit="#Wright">ܐܝ̈ܕܝ ܥܒܕ̈ܝܢ ܐܘܪܓܢܘܢ. </lem>
+          </app>
+          <app xml:id="u8_ver_Syriac">
+            <lem wit="#Wright">ܘܨܒ̈ܥܬܝ </lem>
+            <rdg wit="#Ambros">ܨܒ̈ܥܬܝ </rdg>
+          </app>
+          <app xml:id="u9_ver_Syriac">
+            <lem wit="#Wright">ܠܚܡ̈ܝܢ </lem>
+          </app>
+          <app xml:id="u10_ver_Syriac">
+            <lem wit="#Wright">ܟܢܪ̈ܐ</lem>
+            <rdg wit="#Ambros">ܟܢܪܐ</rdg>
+          </app>
+          <app xml:id="u11_ver_Syriac">
+            <lem wit="#Wright">. </lem>
+          </app>
+          <app xml:id="u12_ver_Syriac">
+            <lem wit="#Wright">ܡܢܘ </lem>
+            <rdg wit="#Ambros">ܘܡܢܘ </rdg>
+          </app>
+          <app xml:id="u13_ver_Syriac">
+            <lem wit="#Wright">ܡܚܘܐ </lem>
+          </app>
+          <app xml:id="u14_ver_Syriac">
+            <lem wit="#Wright">ܠܝ </lem>
+            <rdg wit="#Ambros"></rdg>
+          </app>
+          <app xml:id="u15_ver_Syriac">
+            <lem wit="#Wright">ܠܡܪܝ. </lem>
+          </app>
+          <app xml:id="u16_ver_Syriac">
+            <lem wit="#Wright">ܗܘ ܡܪܝܐ ܕܝܠܝ ܗܘܐ ܐܠܗܝ ܕܝܠܝ</lem>
+            <rdg wit="#Ambros">ܗܘ ܡܪܝܐ. ܗܘ ܐܠܗܐ ܕܝܠܝ</rdg>
+          </app>
+          <app xml:id="u17_ver_Syriac">
+            <lem wit="#Wright">. </lem>
+          </app>
+          <app xml:id="u18_ver_Syriac">
+            <lem wit="#Wright">ܗܘ ܫܠܚ ܠܡܠܐܟܗ ܘܐܪܝܡܢܝ ܡܢ ܥܪ̈ܒܐ ܕܐܒܝ. ܘܡܫܚܢܝ ܒܡܫܚܐ </lem>
+          </app>
+          <app xml:id="u19_ver_Syriac">
+            <lem wit="#Wright">ܕܡܫܝܚܘܬܐ</lem>
+            <rdg wit="#Ambros">ܕܡܫܝܚܘܬܗ</rdg>
+          </app>
+          <app xml:id="u20_ver_Syriac">
+            <lem wit="#Wright">. </lem>
+          </app>
+          <app xml:id="u21_ver_Syriac">
+            <lem wit="#Wright">ܐܚ̈ܝ ܫܦܝܪ̈ܐ ܘܪܘܪ̈ܒܐ. </lem>
+          </app>
+          <app xml:id="u22_ver_Syriac">
+            <lem wit="#Wright">ܠܐ </lem>
+            <rdg wit="#Ambros">ܘܠܐ </rdg>
+          </app>
+          <app xml:id="u23_ver_Syriac">
+            <lem wit="#Wright">ܐܨܛܒܝ ܒܗܘܢ ܡܪܝܐ. </lem>
+          </app>
+          <app xml:id="u24_ver_Syriac">
+            <lem wit="#Wright">ܘܢܦܩܬ </lem>
+            <rdg wit="#Ambros">ܢܦܩܬ </rdg>
+          </app>
+          <app xml:id="u25_ver_Syriac">
+            <lem wit="#Wright">ܠܐܘܪܥܗ ܕܦܠܫܬܝܐ. ܘܠܛܢܝ ܒܦܬܟܪ̈ܘܗܝ. </lem>
+          </app>
+          <app xml:id="u26_ver_Syriac">
+            <lem wit="#Wright">ܐܢܐ ܕܝܢ </lem>
+          </app>
+          <app xml:id="u27_ver_Syriac">
+            <lem wit="#Wright">ܫܡܛܬ ܣܝܦܗ ܘܦܣܩܬ </lem>
+            <rdg wit="#Ambros">ܟܕ ܫܡܛܬ ܣܝܦܗ ܦܣܩܬ </rdg>
+          </app>
+          <app xml:id="u28_ver_Syriac">
+            <lem wit="#Wright">ܪܫܗ. ܘܐܪܝܡܬ ܚܣܕܐ ܡܢ </lem>
+          </app>
+          <app xml:id="u29_ver_Syriac">
+            <lem wit="#Wright">ܒ̈ܢܝ ܝܣܪܝܠ</lem>
+            <rdg wit="#Ambros">ܒ̈ܢܝܐ ܕܐܝܣܪܐܝܠ</rdg>
+          </app>
+          <app xml:id="u30_ver_Syriac">
+            <lem wit="#Wright">. </lem>
+          </app>
+        </div>
+        <div type="section" n="2" xml:id="PsalmiSyr.ver_Syriac.2">
+          <app xml:id="u31_ver_Syriac">
+            <lem wit="#Wright">ܨܠܘܬܗ ܕܚܙܩܝܐ ܟܕ ܚܕܝܪܝܢ ܠܗ ܒܥܠܕܒܒ̈ܐ. </lem>
+          </app>
+          <app xml:id="u32_ver_Syriac">
+            <lem wit="#Wright">ܒܩܠܐ ܪܡܐ ܫܒܚܘ ܠܐܠܗܐ. ܒܥܕܬܐ ܕܣܓܝ̈ܐܐ ܐܫܡܥܘ ܫܘܒܚܗ. </lem>
+          </app>
+          <app xml:id="u33_ver_Syriac">
+            <lem wit="#Wright">ܒܣܘܓܐܐ ܕܬܪ̈ܝܨܐ ܫܒܚܘ ܩܘܠܣܗ. ܘܥܡ ܫܪܝܪ̈ܐ ܐܫܬܥܘ ܬܫܒܘܚܬܗ. </lem>
+          </app>
+          <app xml:id="u34_ver_Syriac">
+            <lem wit="#Wright">ܫܘܬܦܘ ܠܛܒ̈ܐ ܢܦܫܟܘܢ. ܘܠܬܡܝ̈ܡܐ ܠܡܫܒܚܘ ܠܥܠܝܐ. </lem>
+          </app>
+          <app xml:id="u35_ver_Syriac">
+            <lem wit="#Wright">ܐܬܟܢܫܘ ܐܟܚܕܐ ܠܡܘܕܥܘ ܥܘܫܢܗ. ܘܠܐ ܬܡܐܢܘܢ ܠܡܚܘܝܘ ܦܘܪܩܢܗ ܘܥܘܫܢܗ ܘܫܘܒܚܗ ܠܟܠܗܘܢ ܫܒܪ̈ܐ. </lem>
+          </app>
+          <app xml:id="u36_ver_Syriac">
+            <lem wit="#Wright">ܡܛܠ ܕܢܬܝܕܥ ܐܝܩܪܗ ܕܡܪܝܐ. ܐܬܝܗܒܬ ܚܟܡܬܐ. ܘܠܡܫܬܥܝܘ ܥܒܕܘ̈ܗܝ ܐܬܝܕܥܬ ܠܐܢܫܐ. </lem>
+          </app>
+          <app xml:id="u37_ver_Syriac">
+            <lem wit="#Wright">ܠܡܘܕܥܘ ܠܫܒܪ̈ܐ ܥܘܫܢܗ. ܘܠܡܣܟܠܘ ܠܚܣܝܪ̈ܝ ܠܒܐ ܬܫܒܘܚܬܗ. </lem>
+          </app>
+          <app xml:id="u38_ver_Syriac">
+            <lem wit="#Wright">ܕܪܚܝܩܝܢ ܡܢ ܡܥܠܢܝ̈ܗ ܘܡܒܥܕܝܢ ܡܢ ܬܪ̈ܥܝܗ. </lem>
+          </app>
+          <app xml:id="u39_ver_Syriac">
+            <lem wit="#Wright">ܡܛܠ ܕܥܠܝ ܗܘ ܡܪܗ ܕܝܥܩܘܒ. ܘܫܘܒܗܪܗ ܥܠ ܟܠ ܥܒܕܘ̈ܗܝ. </lem>
+          </app>
+          <app xml:id="u40_ver_Syriac">
+            <lem wit="#Wright">ܘܐܢܫ ܕܡܫܒܚ ܠܥܠܝܐ: ܢܨܛܒܐ ܒܗ ܐܝܟ ܕܡܩܪܒ ܣܡܝܕܐ ܘܐܝܟ ܕܡܩܪܒ ܬܝ̈ܫܐ ܘܒ̈ܢܝ ܬܘܪ̈ܐ. </lem>
+          </app>
+          <app xml:id="u41_ver_Syriac">
+            <lem wit="#Wright">ܘܐܝܟ ܕܡܕܗܢ ܡܕܒܚܐ ܒܣܘܓܐܐ ܕܝܩ̈ܕܢܐ. ܘܐܝܟ ܪܝܚܐ ܕܒܣܡ̈ܐ ܡܢ ܐܝ̈ܕܝ ܙܕܝ̈ܩܐ. </lem>
+          </app>
+          <app xml:id="u42_ver_Syriac">
+            <lem wit="#Wright">ܡܢ ܬܪ̈ܥܝܟܝ ܟܐܢ̈ܐ ܡܫܬܡܥ ܩܠܗ. ܘܡܢ ܩܠܐ ܕܟܐܢ̈ܐ ܡܪܬܝܢܘܬܐ. </lem>
+          </app>
+          <app xml:id="u43_ver_Syriac">
+            <lem wit="#Wright">ܘܥܠ ܡܐܟܘܠܬܗܘܢ ܣܒܥܐ ܒܫܪܪܐ. ܘܥܠ ܡܫܬܘܬܗܘܢ ܒܫܘܬܦܘܬܐ ܐܟܚܕܐ. </lem>
+          </app>
+          <app xml:id="u44_ver_Syriac">
+            <lem wit="#Wright">ܫܟܝܢܬܗܘܢ ܒܢܡܘܣܗ ܕܥܠܝܐ: ܘܡܐܡܪܗܘܢ ܠܡܘܕܥܘ ܥܘܫܢܗ. </lem>
+          </app>
+          <app xml:id="u45_ver_Syriac">
+            <lem wit="#Wright">ܟܡܐ ܪܚܝܩ ܡܢ ܪ̈ܫܝܥܐ ܡܐܡܪܗ. ܘܡܢ ܟܠ ܥܘ̈ܠܐ ܠܡܕܥܗ. </lem>
+          </app>
+          <app xml:id="u46_ver_Syriac">
+            <lem wit="#Wright">ܗܐ ܥܝܢܗ ܕܡܪܝܐ ܥܠ ܛܒ̈ܐ ܬܚܘܣ. ܘܥܠ ܡܫܒܚܢܘ̈ܗܝ ܢܣܓܐ ܪ̈ܚܡܐ. ܘܡܢ ܥܕܢ ܒܝܫܬܐ ܡܫܘܙܒ ܢܦܫܗܘܢ. </lem>
+          </app>
+          <app xml:id="u47_ver_Syriac">
+            <lem wit="#Wright">ܒܪܝܟܘ ܡܪܝܐ ܕܦܪܩ ܒܝ̈ܫܐ: ܡܢ ܐܝܕܐ ܕܪ̈ܫܝܥܐ: ܕܡܩܝܡ ܩܪܢܐ </lem>
+          </app>
+          <app xml:id="u48_ver_Syriac">
+            <lem wit="#Wright">ܡܢ ܝܥܩܘܒ </lem>
+            <rdg wit="#Cantab">ܝܥܩܘܒ </rdg>
+          </app>
+          <app xml:id="u49_ver_Syriac">
+            <lem wit="#Wright">ܘܕܝܢܐ ܕܥܡ̈ܡܐ ܡܢ ܝܣܪܝܠ. </lem>
+          </app>
+          <app xml:id="u50_ver_Syriac">
+            <lem wit="#Wright">ܕܢܓܪ ܡܫܟܢܗ ܒܨܗܝܘܢ. ܘܢܨܒܬ ܥܠܡܢ ܒܐܘܪܫܠܡ. </lem>
+          </app>
+        </div>
+        <div type="section" n="3" xml:id="PsalmiSyr.ver_Syriac.3">
+          <app xml:id="u51_ver_Syriac">
+            <lem wit="#Wright">ܐܝܟ ܡܢ ܕܢܣܒܘ ܥܡܐ ܡܦܣܢܘܬܐ ܡܢ ܟܘܪܫ ܕܢܦܢܘܢ ܠܐܬܪܗܘܢ. </lem>
+          </app>
+          <app xml:id="u52_ver_Syriac">
+            <lem wit="#Wright">ܡܪܝܐ </lem>
+            <rdg wit="#Cantab"></rdg>
+          </app>
+          <app xml:id="u53_ver_Syriac">
+            <lem wit="#Wright">ܩܪܝܬ ܠܘܬܟ ܐܨܬ ܠܝ. </lem>
+          </app>
+          <app xml:id="u54_ver_Syriac">
+            <lem wit="#Wright">ܐܪܝܡܬ ܐܝ̈ܕܝ ܠܡܕܝܪ̈ܐ ܕܩܘܕܫܟ. ܐܪܟܢ ܠܝ ܐܕܢܟ </lem>
+          </app>
+          <app xml:id="u55_ver_Syriac">
+            <lem wit="#Wright">ܘܗܒ ܠܝ ܫܐܠܬܝ</lem>
+            <rdg wit="#Vat">ܗܒܠܝ ܫܐ̈ܠܬܝ</rdg>
+          </app>
+          <app xml:id="u56_ver_Syriac">
+            <lem wit="#Wright">. ܒܥܘܬܝ ܠܐ ܬܟܠܐ ܡܢܝ. </lem>
+          </app>
+          <app xml:id="u57_ver_Syriac">
+            <lem wit="#Wright">ܒܢܝܗ </lem>
+            <rdg wit="#Vat">ܒܢܝܝܗ </rdg>
+          </app>
+          <app xml:id="u58_ver_Syriac">
+            <lem wit="#Wright">ܠܢܦܫܝ ܘܠܐ ܬܚܪܒܝܗ. ܘܠܐ </lem>
+          </app>
+          <app xml:id="u59_ver_Syriac">
+            <lem wit="#Wright">ܬܓܠܝܗ </lem>
+            <rdg wit="#Vat">ܬܓܠܐ </rdg>
+          </app>
+          <app xml:id="u60_ver_Syriac">
+            <lem wit="#Wright">ܩܕܡ ܪ̈ܫܝܥܐ. </lem>
+          </app>
+          <app xml:id="u61_ver_Syriac">
+            <lem wit="#Wright">ܦܪ̈ܥܝ ܒܝ̈ܫܬܐ ܐܗܦܟ ܡܢܝ ܕܝܢܐ ܕܩܘܫܬܐ. </lem>
+          </app>
+          <app xml:id="u62_ver_Syriac">
+            <lem wit="#Wright">ܡܪܝܐ ܠܐ ܬܕܘܢܢܝ ܐܝܟ ܚ̈ܛܗܝ. ܡܛܠ ܕܠܐ ܙܟܐ ܩܕܡܝܟ ܟܠ ܒܣܪ. </lem>
+          </app>
+          <app xml:id="u63_ver_Syriac">
+            <lem wit="#Wright">ܒܝܢ ܠܝ ܡܪܝܐ ܢܡܘܣܟ. ܘܕܝܢ̈ܝܟ ܐܠܦܝܢܝ. </lem>
+          </app>
+          <app xml:id="u64_ver_Syriac">
+            <lem wit="#Wright">ܘܢܫܡܥܘܢ ܣܓܝ̈ܐܐ ܥܒܕ̈ܝܟ. ܘܥܡ̈ܡܐ ܢܘܕܘܢ ܠܐܝܩܪܟ. </lem>
+          </app>
+          <app xml:id="u65_ver_Syriac">
+            <lem wit="#Wright">ܐܬܕܟܪܝܢܝ ܘܠܐ ܬܛܥܝܢܝ. ܘܠܐ ܬܥܠܝܢܝ ܒܕܩܫ̈ܝܢ ܡܢܝ. </lem>
+          </app>
+          <app xml:id="u66_ver_Syriac">
+            <lem wit="#Wright">ܚܛܗ̈ܐ ܕܛܠܝܘܬܝ ܐܥܒܪ ܡܢܝ. ܘܡܪܕܘܬܝ ܠܐ ܢܬܕܟܪܘܢ ܠܝ. </lem>
+          </app>
+          <app xml:id="u67_ver_Syriac">
+            <lem wit="#Wright">ܕܟܢܝ ܡܪܝܐ ܡܢ ܓܪܒܐ ܒܝܫܐ. ܘܠܐ ܢܘܣܦ ܠܡܗܠܟܘ ܠܘܬܝ. </lem>
+          </app>
+          <app xml:id="u68_ver_Syriac">
+            <lem wit="#Wright">ܝܒܫ ܥܩܪ̈ܘܗܝ ܡܢܝ. ܘܠܐ </lem>
+          </app>
+          <app xml:id="u69_ver_Syriac">
+            <lem wit="#Wright">ܢܦܪܥܘܢ </lem>
+            <rdg wit="#Vat">ܢܦܪܫܘܢ </rdg>
+          </app>
+          <app xml:id="u70_ver_Syriac">
+            <lem wit="#Wright">ܛܪ̈ܦܘܗܝ ܒܝ. </lem>
+          </app>
+          <app xml:id="u71_ver_Syriac">
+            <lem wit="#Wright">ܟܒܝܪܐ ܐܢܬ ܡܪܝܐ. ܡܛܠ ܗܟܢ ܫܐܠܬܝ ܡܢ ܩܕܡܝܟ ܡܫܡܠܝܬܐ. </lem>
+          </app>
+          <app xml:id="u72_ver_Syriac">
+            <lem wit="#Wright">ܠܡܢ ܐܩܒܘܠ ܘܢܬܠ ܠܝ. ܘܒܢܝ̈ܢܫܐ ܡܢܐ ܡܘܣܦ ܚܝܠܗܘܢ. </lem>
+          </app>
+          <app xml:id="u73_ver_Syriac">
+            <lem wit="#Wright">ܡܢ ܩܕܡܝܟ ܡܪܝܐ ܬܘܟܠܢܝ. ܩܪܝܬ ܠܡܪܝܐ ܘܥܢܢܝ ܘܐܣܝ ܠܬܒܪܐ ܕܠܒܝ. </lem>
+          </app>
+          <app xml:id="u74_ver_Syriac">
+            <lem wit="#Wright">ܢܡܬ ܘܕܡܟܬ ܚܠܡܬ ܐܦ ܐܬܥܕܪܬ ܘܣܡܟܬܢܝ ܡܪܝܐ. </lem>
+          </app>
+          <app xml:id="u75_ver_Syriac">
+            <lem wit="#Wright">ܣܓܦܘ ܠܒܝ. ܐܩܒܠ ܡܛܠ ܕܦܨܝܢܝ ܡܪܝܐ. </lem>
+          </app>
+          <app xml:id="u76_ver_Syriac">
+            <lem wit="#Wright">ܐܚܕܐ ܗܫܐ ܒܒܗܬܬܗܘܢ. ܣܒܪܬ ܒܟ ܘܠܐ ܐܒܗܬ. </lem>
+          </app>
+          <app xml:id="u77_ver_Syriac">
+            <lem wit="#Wright">ܗܒ ܐܝܩܪܐ ܠܥܠܡ ܘܠܥܠܡ ܥܠܡܝܢ. </lem>
+          </app>
+          <app xml:id="u78_ver_Syriac">
+            <lem wit="#Wright">ܦܪܘܩ ܠܝܣܪܝܠ ܓܒܝܟ. ܘܠܕܒܝܬ ܝܥܩܘܒ ܒܚܝܪܟ. </lem>
+          </app>
+        </div>
+        <div type="section" n="4" xml:id="PsalmiSyr.ver_Syriac.4">
+          <app xml:id="u79_ver_Syriac">
+            <lem wit="#Wright">ܐܡܝܪ ܗܘܐ ܠܗ ܠܕܘܝܕ ܟܕ ܡܬܟܬܫ ܗܘܐ ܥܡ ܐܪܝܐ ܘܕܐܒܐ </lem>
+          </app>
+          <app xml:id="u80_ver_Syriac">
+            <lem wit="#Wright">ܕܫܩܠܘ </lem>
+            <rdg wit="#Vat">ܕܫܩܠ </rdg>
+          </app>
+          <app xml:id="u81_ver_Syriac">
+            <lem wit="#Wright">ܥܪܒܐ ܡܢ ܥܢ̈ܗ. </lem>
+          </app>
+          <app xml:id="u82_ver_Syriac">
+            <lem wit="#Wright">ܐܝܠ ܐܝܠ ܬܐ ܠܐܝܠܝ ܥܕܪܝܢܝ ܘܦܪܘܩܝܢܝ. ܦܨܗ ܠܢܦܫܝ ܡܢ ܩܛܘܠܐ. </lem>
+          </app>
+          <app xml:id="u83_ver_Syriac">
+            <lem wit="#Wright">ܐܚܘܬ ܠܫܝܘܠ ܒܦܘܡ ܐܪܝܐ. ܐܘ ܢܒܠܒܠ ܕܐܒܐ ܠܝܬܝ. </lem>
+          </app>
+          <app xml:id="u84_ver_Syriac">
+            <lem wit="#Wright">ܠܐ ܟܕܘ ܠܗܘܢ ܕܟܡܢܘ ܠܥܢ̈ܗ ܕܐܒܝ. ܘܬܒܪܘ ܥܪܒܐ ܡܢ ܓܙܪܗ ܕܐܒܝ. ܕܐܦ ܠܢܦܫܝ ܒܥܝܢ </lem>
+          </app>
+          <app xml:id="u85_ver_Syriac">
+            <lem wit="#Wright">ܗܘܘ </lem>
+            <rdg wit="#Vat"></rdg>
+          </app>
+          <app xml:id="u86_ver_Syriac">
+            <lem wit="#Wright">ܕܢܘܒܕܘܢ. </lem>
+          </app>
+          <app xml:id="u87_ver_Syriac">
+            <lem wit="#Wright">ܚܘܣ ܡܪܝܐ ܘܦܨܐ ܠܚܣܝܟ ܡܢ ܚܒܠܐ. ܕܢܬܢܐ ܡܢ ܒܬܫ̈ܒܚܬܟ ܒܟܠܗܘܢ ܥܕܢܘ̈ܗܝ. ܘܢܫܒܚ ܠܫܡܐ ܕܪܒܘܬܟ </lem>
+          </app>
+          <app xml:id="u88_ver_Syriac">
+            <lem wit="#Wright">ܡܐ ܕܦܪܩܬܝܗܝ ܡܢ ܐܝ̈ܕܝ ܐܪܝܐ ܡܚܒܠܢܐ ܘܕܐܒܐ ܣܪܘܚܐ. ܘܡܐ ܕܐܥܕܝܬ ܫܒܝܬܝ ܡܢ ܐܝܕܝ̈ܗܝܢ </lem>
+          </app>
+          <app xml:id="u89_ver_Syriac">
+            <lem wit="#Wright">ܕܚܝ̈ܘܬܐ. </lem>
+            <rdg wit="#Cantab">ܕܚܝܘ̈ܬܐ ܒܥܓܠ. </rdg>
+          </app>
+          <app xml:id="u90_ver_Syriac">
+            <lem wit="#Wright">ܒܥܓܠ </lem>
+            <rdg wit="#Cantab"></rdg>
+          </app>
+          <app xml:id="u91_ver_Syriac">
+            <lem wit="#Wright">ܐܕܘܢܝ ܫܕܪ ܡܢ ܩܕܡܝܟ ܡܫܘܙܒܢܐ ܘܕܠܢܝ ܡܢ ܗܘܬܐ ܦܥܝܪܬܐ. ܕܬܚܒܫܢܝ ܒܥܘܡܩ̈ܝܗ. </lem>
+          </app>
+        </div>
+        <div type="section" n="5" xml:id="PsalmiSyr.ver_Syriac.5">
+          <app xml:id="u92_ver_Syriac">
+            <lem wit="#Wright">ܐܡܝܪ ܠܕܘܝܕ ܟܕ ܡܩܒܠ ܛܝܒܘܬܐ ܕܐܠܗܐ ܕܦܨܝܗ ܡܢ ܐܪܝܐ ܘܕܐܒܐ ܘܠܬܪܝܗܘܢ ܩܛܠ. </lem>
+          </app>
+          <app xml:id="u93_ver_Syriac">
+            <lem wit="#Wright">ܗܠܠܘܗܝ ܠܡܪܝܐ ܟܠܟܘܢ ܥܡ̈ܡܐ: ܫܒܚܘܗܝ ܘܒܪܟܘ ܠܫܡܗ. </lem>
+          </app>
+          <app xml:id="u94_ver_Syriac">
+            <lem wit="#Wright">ܕܦܨܝ ܢܦܫܐ ܕܓܒܝܗ ܡܢ ܐܝ̈ܕܝ ܡܘܬܐ. ܘܫܘܙܒ ܠܚܣܝܗ ܡܢ ܚܒܠܐ. </lem>
+          </app>
+          <app xml:id="u95_ver_Syriac">
+            <lem wit="#Wright">ܘܡܢ ܢܫ̈ܒܝ ܫܝܘܠ ܦܪܩܢܝ. ܘܐܦ ܠܢܦܫܝ ܡܢ ܗܘܬܐ ܕܠܐ ܡܬܬܡܝܫܐ. </lem>
+          </app>
+          <app xml:id="u96_ver_Syriac">
+            <lem wit="#Wright">ܡܛܠ ܕܥܕ ܩܠܝܠ ܥܕܠܐ ܢܦܘܩ ܦܘܪܩܢܝ ܡܢ ܩܕܡܘܗܝ. ܬܪ̈ܬܝܢ ܡ̈ܢܘܢ ܠܬܪ̈ܬܝܢ ܚܝ̈ܘܢ ܗܘܐ ܗܘܝܬ. </lem>
+          </app>
+          <app xml:id="u97_ver_Syriac">
+            <lem wit="#Wright">ܒܪܡ ܫܕܪ ܡܠܐܟܗ. ܘܣܟܪ ܡܢܝ ܦܘܡ̈ܐ ܦܥܝܪ̈ܐ ܘܫܘܙܒ ܚܝܝ̈ ܡܢ ܚܒܠܐ. </lem>
+          </app>
+          <app xml:id="u98_ver_Syriac">
+            <lem wit="#Wright">ܬܫܒܚܝܘܗܝ ܢܦܫܝ ܘܬܪܡܪܡܝܘܗܝ ܥܠ ܟܠܗܝܢ ܛܝ̈ܒܘܬܗ ܕܣܥܪ ܘܕܣܥܪ ܠܘܬܝ. </lem>
+          </app>
+        </div>
+      </div>
       <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
         <head>English</head>
         <div type="section" n="1" xml:id="PsalmiSyr.ver_English.1">
           <app xml:id="u0_ver_English">
-            <lem wit="#Wright">Ps. cli. A Thanksgiving of David.</lem>
+            <lem wit="#Wright">Five Psalms of David, which are not written in the order of the Psalms. Ps. cli. A Thanksgiving of David.</lem>
           </app>
           <app xml:id="u1_ver_English">
             <lem wit="#Wright">I was the youngest among my brethren, and a youth in my father's house.</lem>

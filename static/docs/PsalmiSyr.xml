@@ -1,6 +1,486 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE book SYSTEM "grammateus.dtd">
 <book filename="PsalmiSyr" title="Syriac Apocryphal Psalms (Ps. 151–155)">
+  <version author="Wright 1887" language="Syriac" title="Syriac">
+    <divisions>
+      <division label="Psalm" delimiter=":"/>
+      <division label="Verse"/>
+    </divisions>
+    <manuscripts>
+      <ms abbrev="Wright" language="Syriac" show="yes">
+        <name>Wright 1887 (Syriac text)</name>
+        <bibliography>William Wright, "Some Apocryphal Psalms in Syriac," Proceedings of the Society of Biblical Archaeology 9 (1887): 257–266. https://archive.org/details/proceedings09soci</bibliography>
+      </ms>
+      <ms abbrev="Cantab" language="Syriac" show="yes">
+        <name>Cambridge University Library, manuscript formerly of the Society for Promoting Christian Knowledge, ff. 115a–116b</name>
+        <bibliography>As reported in Wright's notes.</bibliography>
+      </ms>
+      <ms abbrev="Vat" language="Syriac" show="yes">
+        <name>Vatican, Vat. Syr. 183, ff. 117b–119a (A.D. 1703)</name>
+        <bibliography>Collated for Wright by Guidi; as reported in Wright's notes.</bibliography>
+      </ms>
+      <ms abbrev="Ambros" language="Syriac" show="yes">
+        <name>Codex Ambrosianus (Syro-Hexaplar), ed. Ceriani, f. 38b; Psalm 1 only</name>
+        <bibliography>As reported in Wright's notes.</bibliography>
+      </ms>
+    </manuscripts>
+    <text>
+      <div number="1">
+        <div number="0">
+          <unit id="0">
+            <reading option="0" mss="Wright ">ܬܘܒ </reading>
+          </unit>
+          <unit id="1">
+            <reading option="0" mss="Wright ">ܙܡܝܪ̈ܬܐ </reading>
+            <reading option="1" mss="Cantab ">ܙܡܝܪܬܐ </reading>
+          </unit>
+          <unit id="2">
+            <reading option="0" mss="Wright ">ܚܡܫ </reading>
+            <reading option="1" mss="Cantab "/>
+          </unit>
+          <unit id="3">
+            <reading option="0" mss="Wright ">ܕܕܘܝܕ ܕܠܐ ܟܬ̈ܝܒܢ ܒܣܕܪܐ ܕܡܙܡܘܪ̈ܐ ܀ ܩܘܒܠܛܝܒܘܬܐ ܕܕܘܝܕ. </reading>
+          </unit>
+        </div>
+        <div number="1">
+          <unit id="4">
+            <reading option="0" mss="Wright ">ܙܥܘܪܐ ܐܝܬܝ ܗܘܝܬ ܒܐܚܝ̈. ܘܛܠܝܐ ܒܒܝܬܗ ܕܐܒܝ. </reading>
+          </unit>
+        </div>
+        <div number="2">
+          <unit id="5">
+            <reading option="0" mss="Wright ">ܪܥܐ ܗܘܝܬ ܥܢ̈ܐ ܕܐܒܝ. </reading>
+          </unit>
+          <unit id="6">
+            <reading option="0" mss="Wright ">ܘܐܫܟܚܬ ܐܪܝܐ ܐܦ ܕܐܒܐ. ܘܩܛܠܬ ܐܢܘܢ ܘܦܫܚܬ ܐܢܘܢ. </reading>
+            <reading option="1" mss="Ambros "/>
+          </unit>
+        </div>
+        <div number="3">
+          <unit id="7">
+            <reading option="0" mss="Wright ">ܐܝ̈ܕܝ ܥܒܕ̈ܝܢ ܐܘܪܓܢܘܢ. </reading>
+          </unit>
+          <unit id="8">
+            <reading option="0" mss="Wright ">ܘܨܒ̈ܥܬܝ </reading>
+            <reading option="1" mss="Ambros ">ܨܒ̈ܥܬܝ </reading>
+          </unit>
+          <unit id="9">
+            <reading option="0" mss="Wright ">ܠܚܡ̈ܝܢ </reading>
+          </unit>
+          <unit id="10">
+            <reading option="0" mss="Wright ">ܟܢܪ̈ܐ</reading>
+            <reading option="1" mss="Ambros ">ܟܢܪܐ</reading>
+          </unit>
+          <unit id="11">
+            <reading option="0" mss="Wright ">. </reading>
+          </unit>
+        </div>
+        <div number="4">
+          <unit id="12">
+            <reading option="0" mss="Wright ">ܡܢܘ </reading>
+            <reading option="1" mss="Ambros ">ܘܡܢܘ </reading>
+          </unit>
+          <unit id="13">
+            <reading option="0" mss="Wright ">ܡܚܘܐ </reading>
+          </unit>
+          <unit id="14">
+            <reading option="0" mss="Wright ">ܠܝ </reading>
+            <reading option="1" mss="Ambros "/>
+          </unit>
+          <unit id="15">
+            <reading option="0" mss="Wright ">ܠܡܪܝ. </reading>
+          </unit>
+          <unit id="16">
+            <reading option="0" mss="Wright ">ܗܘ ܡܪܝܐ ܕܝܠܝ ܗܘܐ ܐܠܗܝ ܕܝܠܝ</reading>
+            <reading option="1" mss="Ambros ">ܗܘ ܡܪܝܐ. ܗܘ ܐܠܗܐ ܕܝܠܝ</reading>
+          </unit>
+          <unit id="17">
+            <reading option="0" mss="Wright ">. </reading>
+          </unit>
+        </div>
+        <div number="5">
+          <unit id="18">
+            <reading option="0" mss="Wright ">ܗܘ ܫܠܚ ܠܡܠܐܟܗ ܘܐܪܝܡܢܝ ܡܢ ܥܪ̈ܒܐ ܕܐܒܝ. ܘܡܫܚܢܝ ܒܡܫܚܐ </reading>
+          </unit>
+          <unit id="19">
+            <reading option="0" mss="Wright ">ܕܡܫܝܚܘܬܐ</reading>
+            <reading option="1" mss="Ambros ">ܕܡܫܝܚܘܬܗ</reading>
+          </unit>
+          <unit id="20">
+            <reading option="0" mss="Wright ">. </reading>
+          </unit>
+        </div>
+        <div number="6">
+          <unit id="21">
+            <reading option="0" mss="Wright ">ܐܚ̈ܝ ܫܦܝܪ̈ܐ ܘܪܘܪ̈ܒܐ. </reading>
+          </unit>
+          <unit id="22">
+            <reading option="0" mss="Wright ">ܠܐ </reading>
+            <reading option="1" mss="Ambros ">ܘܠܐ </reading>
+          </unit>
+          <unit id="23">
+            <reading option="0" mss="Wright ">ܐܨܛܒܝ ܒܗܘܢ ܡܪܝܐ. </reading>
+          </unit>
+        </div>
+        <div number="7">
+          <unit id="24">
+            <reading option="0" mss="Wright ">ܘܢܦܩܬ </reading>
+            <reading option="1" mss="Ambros ">ܢܦܩܬ </reading>
+          </unit>
+          <unit id="25">
+            <reading option="0" mss="Wright ">ܠܐܘܪܥܗ ܕܦܠܫܬܝܐ. ܘܠܛܢܝ ܒܦܬܟܪ̈ܘܗܝ. </reading>
+          </unit>
+        </div>
+        <div number="8">
+          <unit id="26">
+            <reading option="0" mss="Wright ">ܐܢܐ ܕܝܢ </reading>
+          </unit>
+          <unit id="27">
+            <reading option="0" mss="Wright ">ܫܡܛܬ ܣܝܦܗ ܘܦܣܩܬ </reading>
+            <reading option="1" mss="Ambros ">ܟܕ ܫܡܛܬ ܣܝܦܗ ܦܣܩܬ </reading>
+          </unit>
+          <unit id="28">
+            <reading option="0" mss="Wright ">ܪܫܗ. ܘܐܪܝܡܬ ܚܣܕܐ ܡܢ </reading>
+          </unit>
+          <unit id="29">
+            <reading option="0" mss="Wright ">ܒ̈ܢܝ ܝܣܪܝܠ</reading>
+            <reading option="1" mss="Ambros ">ܒ̈ܢܝܐ ܕܐܝܣܪܐܝܠ</reading>
+          </unit>
+          <unit id="30">
+            <reading option="0" mss="Wright ">. </reading>
+          </unit>
+        </div>
+      </div>
+      <div number="2">
+        <div number="0">
+          <unit id="31">
+            <reading option="0" mss="Wright ">ܨܠܘܬܗ ܕܚܙܩܝܐ ܟܕ ܚܕܝܪܝܢ ܠܗ ܒܥܠܕܒܒ̈ܐ. </reading>
+          </unit>
+        </div>
+        <div number="1">
+          <unit id="32">
+            <reading option="0" mss="Wright ">ܒܩܠܐ ܪܡܐ ܫܒܚܘ ܠܐܠܗܐ. ܒܥܕܬܐ ܕܣܓܝ̈ܐܐ ܐܫܡܥܘ ܫܘܒܚܗ. </reading>
+          </unit>
+        </div>
+        <div number="2">
+          <unit id="33">
+            <reading option="0" mss="Wright ">ܒܣܘܓܐܐ ܕܬܪ̈ܝܨܐ ܫܒܚܘ ܩܘܠܣܗ. ܘܥܡ ܫܪܝܪ̈ܐ ܐܫܬܥܘ ܬܫܒܘܚܬܗ. </reading>
+          </unit>
+        </div>
+        <div number="3">
+          <unit id="34">
+            <reading option="0" mss="Wright ">ܫܘܬܦܘ ܠܛܒ̈ܐ ܢܦܫܟܘܢ. ܘܠܬܡܝ̈ܡܐ ܠܡܫܒܚܘ ܠܥܠܝܐ. </reading>
+          </unit>
+        </div>
+        <div number="4">
+          <unit id="35">
+            <reading option="0" mss="Wright ">ܐܬܟܢܫܘ ܐܟܚܕܐ ܠܡܘܕܥܘ ܥܘܫܢܗ. ܘܠܐ ܬܡܐܢܘܢ ܠܡܚܘܝܘ ܦܘܪܩܢܗ ܘܥܘܫܢܗ ܘܫܘܒܚܗ ܠܟܠܗܘܢ ܫܒܪ̈ܐ. </reading>
+          </unit>
+        </div>
+        <div number="5">
+          <unit id="36">
+            <reading option="0" mss="Wright ">ܡܛܠ ܕܢܬܝܕܥ ܐܝܩܪܗ ܕܡܪܝܐ. ܐܬܝܗܒܬ ܚܟܡܬܐ. ܘܠܡܫܬܥܝܘ ܥܒܕܘ̈ܗܝ ܐܬܝܕܥܬ ܠܐܢܫܐ. </reading>
+          </unit>
+        </div>
+        <div number="6">
+          <unit id="37">
+            <reading option="0" mss="Wright ">ܠܡܘܕܥܘ ܠܫܒܪ̈ܐ ܥܘܫܢܗ. ܘܠܡܣܟܠܘ ܠܚܣܝܪ̈ܝ ܠܒܐ ܬܫܒܘܚܬܗ. </reading>
+          </unit>
+        </div>
+        <div number="7">
+          <unit id="38">
+            <reading option="0" mss="Wright ">ܕܪܚܝܩܝܢ ܡܢ ܡܥܠܢܝ̈ܗ ܘܡܒܥܕܝܢ ܡܢ ܬܪ̈ܥܝܗ. </reading>
+          </unit>
+        </div>
+        <div number="8">
+          <unit id="39">
+            <reading option="0" mss="Wright ">ܡܛܠ ܕܥܠܝ ܗܘ ܡܪܗ ܕܝܥܩܘܒ. ܘܫܘܒܗܪܗ ܥܠ ܟܠ ܥܒܕܘ̈ܗܝ. </reading>
+          </unit>
+        </div>
+        <div number="9">
+          <unit id="40">
+            <reading option="0" mss="Wright ">ܘܐܢܫ ܕܡܫܒܚ ܠܥܠܝܐ: ܢܨܛܒܐ ܒܗ ܐܝܟ ܕܡܩܪܒ ܣܡܝܕܐ ܘܐܝܟ ܕܡܩܪܒ ܬܝ̈ܫܐ ܘܒ̈ܢܝ ܬܘܪ̈ܐ. </reading>
+          </unit>
+        </div>
+        <div number="10">
+          <unit id="41">
+            <reading option="0" mss="Wright ">ܘܐܝܟ ܕܡܕܗܢ ܡܕܒܚܐ ܒܣܘܓܐܐ ܕܝܩ̈ܕܢܐ. ܘܐܝܟ ܪܝܚܐ ܕܒܣܡ̈ܐ ܡܢ ܐܝ̈ܕܝ ܙܕܝ̈ܩܐ. </reading>
+          </unit>
+        </div>
+        <div number="11">
+          <unit id="42">
+            <reading option="0" mss="Wright ">ܡܢ ܬܪ̈ܥܝܟܝ ܟܐܢ̈ܐ ܡܫܬܡܥ ܩܠܗ. ܘܡܢ ܩܠܐ ܕܟܐܢ̈ܐ ܡܪܬܝܢܘܬܐ. </reading>
+          </unit>
+        </div>
+        <div number="12">
+          <unit id="43">
+            <reading option="0" mss="Wright ">ܘܥܠ ܡܐܟܘܠܬܗܘܢ ܣܒܥܐ ܒܫܪܪܐ. ܘܥܠ ܡܫܬܘܬܗܘܢ ܒܫܘܬܦܘܬܐ ܐܟܚܕܐ. </reading>
+          </unit>
+        </div>
+        <div number="13">
+          <unit id="44">
+            <reading option="0" mss="Wright ">ܫܟܝܢܬܗܘܢ ܒܢܡܘܣܗ ܕܥܠܝܐ: ܘܡܐܡܪܗܘܢ ܠܡܘܕܥܘ ܥܘܫܢܗ. </reading>
+          </unit>
+        </div>
+        <div number="14">
+          <unit id="45">
+            <reading option="0" mss="Wright ">ܟܡܐ ܪܚܝܩ ܡܢ ܪ̈ܫܝܥܐ ܡܐܡܪܗ. ܘܡܢ ܟܠ ܥܘ̈ܠܐ ܠܡܕܥܗ. </reading>
+          </unit>
+        </div>
+        <div number="15">
+          <unit id="46">
+            <reading option="0" mss="Wright ">ܗܐ ܥܝܢܗ ܕܡܪܝܐ ܥܠ ܛܒ̈ܐ ܬܚܘܣ. ܘܥܠ ܡܫܒܚܢܘ̈ܗܝ ܢܣܓܐ ܪ̈ܚܡܐ. ܘܡܢ ܥܕܢ ܒܝܫܬܐ ܡܫܘܙܒ ܢܦܫܗܘܢ. </reading>
+          </unit>
+        </div>
+        <div number="16">
+          <unit id="47">
+            <reading option="0" mss="Wright ">ܒܪܝܟܘ ܡܪܝܐ ܕܦܪܩ ܒܝ̈ܫܐ: ܡܢ ܐܝܕܐ ܕܪ̈ܫܝܥܐ: ܕܡܩܝܡ ܩܪܢܐ </reading>
+          </unit>
+          <unit id="48">
+            <reading option="0" mss="Wright ">ܡܢ ܝܥܩܘܒ </reading>
+            <reading option="1" mss="Cantab ">ܝܥܩܘܒ </reading>
+          </unit>
+          <unit id="49">
+            <reading option="0" mss="Wright ">ܘܕܝܢܐ ܕܥܡ̈ܡܐ ܡܢ ܝܣܪܝܠ. </reading>
+          </unit>
+        </div>
+        <div number="17">
+          <unit id="50">
+            <reading option="0" mss="Wright ">ܕܢܓܪ ܡܫܟܢܗ ܒܨܗܝܘܢ. ܘܢܨܒܬ ܥܠܡܢ ܒܐܘܪܫܠܡ. </reading>
+          </unit>
+        </div>
+      </div>
+      <div number="3">
+        <div number="0">
+          <unit id="51">
+            <reading option="0" mss="Wright ">ܐܝܟ ܡܢ ܕܢܣܒܘ ܥܡܐ ܡܦܣܢܘܬܐ ܡܢ ܟܘܪܫ ܕܢܦܢܘܢ ܠܐܬܪܗܘܢ. </reading>
+          </unit>
+        </div>
+        <div number="1">
+          <unit id="52">
+            <reading option="0" mss="Wright ">ܡܪܝܐ </reading>
+            <reading option="1" mss="Cantab "/>
+          </unit>
+          <unit id="53">
+            <reading option="0" mss="Wright ">ܩܪܝܬ ܠܘܬܟ ܐܨܬ ܠܝ. </reading>
+          </unit>
+        </div>
+        <div number="2">
+          <unit id="54">
+            <reading option="0" mss="Wright ">ܐܪܝܡܬ ܐܝ̈ܕܝ ܠܡܕܝܪ̈ܐ ܕܩܘܕܫܟ. ܐܪܟܢ ܠܝ ܐܕܢܟ </reading>
+          </unit>
+        </div>
+        <div number="3">
+          <unit id="55">
+            <reading option="0" mss="Wright ">ܘܗܒ ܠܝ ܫܐܠܬܝ</reading>
+            <reading option="1" mss="Vat ">ܗܒܠܝ ܫܐ̈ܠܬܝ</reading>
+          </unit>
+          <unit id="56">
+            <reading option="0" mss="Wright ">. ܒܥܘܬܝ ܠܐ ܬܟܠܐ ܡܢܝ. </reading>
+          </unit>
+        </div>
+        <div number="4">
+          <unit id="57">
+            <reading option="0" mss="Wright ">ܒܢܝܗ </reading>
+            <reading option="1" mss="Vat ">ܒܢܝܝܗ </reading>
+          </unit>
+          <unit id="58">
+            <reading option="0" mss="Wright ">ܠܢܦܫܝ ܘܠܐ ܬܚܪܒܝܗ. ܘܠܐ </reading>
+          </unit>
+          <unit id="59">
+            <reading option="0" mss="Wright ">ܬܓܠܝܗ </reading>
+            <reading option="1" mss="Vat ">ܬܓܠܐ </reading>
+          </unit>
+          <unit id="60">
+            <reading option="0" mss="Wright ">ܩܕܡ ܪ̈ܫܝܥܐ. </reading>
+          </unit>
+        </div>
+        <div number="5">
+          <unit id="61">
+            <reading option="0" mss="Wright ">ܦܪ̈ܥܝ ܒܝ̈ܫܬܐ ܐܗܦܟ ܡܢܝ ܕܝܢܐ ܕܩܘܫܬܐ. </reading>
+          </unit>
+        </div>
+        <div number="6">
+          <unit id="62">
+            <reading option="0" mss="Wright ">ܡܪܝܐ ܠܐ ܬܕܘܢܢܝ ܐܝܟ ܚ̈ܛܗܝ. ܡܛܠ ܕܠܐ ܙܟܐ ܩܕܡܝܟ ܟܠ ܒܣܪ. </reading>
+          </unit>
+        </div>
+        <div number="7">
+          <unit id="63">
+            <reading option="0" mss="Wright ">ܒܝܢ ܠܝ ܡܪܝܐ ܢܡܘܣܟ. ܘܕܝܢ̈ܝܟ ܐܠܦܝܢܝ. </reading>
+          </unit>
+        </div>
+        <div number="8">
+          <unit id="64">
+            <reading option="0" mss="Wright ">ܘܢܫܡܥܘܢ ܣܓܝ̈ܐܐ ܥܒܕ̈ܝܟ. ܘܥܡ̈ܡܐ ܢܘܕܘܢ ܠܐܝܩܪܟ. </reading>
+          </unit>
+        </div>
+        <div number="9">
+          <unit id="65">
+            <reading option="0" mss="Wright ">ܐܬܕܟܪܝܢܝ ܘܠܐ ܬܛܥܝܢܝ. ܘܠܐ ܬܥܠܝܢܝ ܒܕܩܫ̈ܝܢ ܡܢܝ. </reading>
+          </unit>
+        </div>
+        <div number="10">
+          <unit id="66">
+            <reading option="0" mss="Wright ">ܚܛܗ̈ܐ ܕܛܠܝܘܬܝ ܐܥܒܪ ܡܢܝ. ܘܡܪܕܘܬܝ ܠܐ ܢܬܕܟܪܘܢ ܠܝ. </reading>
+          </unit>
+        </div>
+        <div number="11">
+          <unit id="67">
+            <reading option="0" mss="Wright ">ܕܟܢܝ ܡܪܝܐ ܡܢ ܓܪܒܐ ܒܝܫܐ. ܘܠܐ ܢܘܣܦ ܠܡܗܠܟܘ ܠܘܬܝ. </reading>
+          </unit>
+        </div>
+        <div number="12">
+          <unit id="68">
+            <reading option="0" mss="Wright ">ܝܒܫ ܥܩܪ̈ܘܗܝ ܡܢܝ. ܘܠܐ </reading>
+          </unit>
+          <unit id="69">
+            <reading option="0" mss="Wright ">ܢܦܪܥܘܢ </reading>
+            <reading option="1" mss="Vat ">ܢܦܪܫܘܢ </reading>
+          </unit>
+          <unit id="70">
+            <reading option="0" mss="Wright ">ܛܪ̈ܦܘܗܝ ܒܝ. </reading>
+          </unit>
+        </div>
+        <div number="13">
+          <unit id="71">
+            <reading option="0" mss="Wright ">ܟܒܝܪܐ ܐܢܬ ܡܪܝܐ. ܡܛܠ ܗܟܢ ܫܐܠܬܝ ܡܢ ܩܕܡܝܟ ܡܫܡܠܝܬܐ. </reading>
+          </unit>
+        </div>
+        <div number="14">
+          <unit id="72">
+            <reading option="0" mss="Wright ">ܠܡܢ ܐܩܒܘܠ ܘܢܬܠ ܠܝ. ܘܒܢܝ̈ܢܫܐ ܡܢܐ ܡܘܣܦ ܚܝܠܗܘܢ. </reading>
+          </unit>
+        </div>
+        <div number="15">
+          <unit id="73">
+            <reading option="0" mss="Wright ">ܡܢ ܩܕܡܝܟ ܡܪܝܐ ܬܘܟܠܢܝ. ܩܪܝܬ ܠܡܪܝܐ ܘܥܢܢܝ ܘܐܣܝ ܠܬܒܪܐ ܕܠܒܝ. </reading>
+          </unit>
+        </div>
+        <div number="16">
+          <unit id="74">
+            <reading option="0" mss="Wright ">ܢܡܬ ܘܕܡܟܬ ܚܠܡܬ ܐܦ ܐܬܥܕܪܬ ܘܣܡܟܬܢܝ ܡܪܝܐ. </reading>
+          </unit>
+        </div>
+        <div number="17">
+          <unit id="75">
+            <reading option="0" mss="Wright ">ܣܓܦܘ ܠܒܝ. ܐܩܒܠ ܡܛܠ ܕܦܨܝܢܝ ܡܪܝܐ. </reading>
+          </unit>
+        </div>
+        <div number="18">
+          <unit id="76">
+            <reading option="0" mss="Wright ">ܐܚܕܐ ܗܫܐ ܒܒܗܬܬܗܘܢ. ܣܒܪܬ ܒܟ ܘܠܐ ܐܒܗܬ. </reading>
+          </unit>
+        </div>
+        <div number="19">
+          <unit id="77">
+            <reading option="0" mss="Wright ">ܗܒ ܐܝܩܪܐ ܠܥܠܡ ܘܠܥܠܡ ܥܠܡܝܢ. </reading>
+          </unit>
+        </div>
+        <div number="20">
+          <unit id="78">
+            <reading option="0" mss="Wright ">ܦܪܘܩ ܠܝܣܪܝܠ ܓܒܝܟ. ܘܠܕܒܝܬ ܝܥܩܘܒ ܒܚܝܪܟ. </reading>
+          </unit>
+        </div>
+      </div>
+      <div number="4">
+        <div number="0">
+          <unit id="79">
+            <reading option="0" mss="Wright ">ܐܡܝܪ ܗܘܐ ܠܗ ܠܕܘܝܕ ܟܕ ܡܬܟܬܫ ܗܘܐ ܥܡ ܐܪܝܐ ܘܕܐܒܐ </reading>
+          </unit>
+          <unit id="80">
+            <reading option="0" mss="Wright ">ܕܫܩܠܘ </reading>
+            <reading option="1" mss="Vat ">ܕܫܩܠ </reading>
+          </unit>
+          <unit id="81">
+            <reading option="0" mss="Wright ">ܥܪܒܐ ܡܢ ܥܢ̈ܗ. </reading>
+          </unit>
+        </div>
+        <div number="1">
+          <unit id="82">
+            <reading option="0" mss="Wright ">ܐܝܠ ܐܝܠ ܬܐ ܠܐܝܠܝ ܥܕܪܝܢܝ ܘܦܪܘܩܝܢܝ. ܦܨܗ ܠܢܦܫܝ ܡܢ ܩܛܘܠܐ. </reading>
+          </unit>
+        </div>
+        <div number="2">
+          <unit id="83">
+            <reading option="0" mss="Wright ">ܐܚܘܬ ܠܫܝܘܠ ܒܦܘܡ ܐܪܝܐ. ܐܘ ܢܒܠܒܠ ܕܐܒܐ ܠܝܬܝ. </reading>
+          </unit>
+        </div>
+        <div number="3">
+          <unit id="84">
+            <reading option="0" mss="Wright ">ܠܐ ܟܕܘ ܠܗܘܢ ܕܟܡܢܘ ܠܥܢ̈ܗ ܕܐܒܝ. ܘܬܒܪܘ ܥܪܒܐ ܡܢ ܓܙܪܗ ܕܐܒܝ. ܕܐܦ ܠܢܦܫܝ ܒܥܝܢ </reading>
+          </unit>
+          <unit id="85">
+            <reading option="0" mss="Wright ">ܗܘܘ </reading>
+            <reading option="1" mss="Vat "/>
+          </unit>
+          <unit id="86">
+            <reading option="0" mss="Wright ">ܕܢܘܒܕܘܢ. </reading>
+          </unit>
+        </div>
+        <div number="4">
+          <unit id="87">
+            <reading option="0" mss="Wright ">ܚܘܣ ܡܪܝܐ ܘܦܨܐ ܠܚܣܝܟ ܡܢ ܚܒܠܐ. ܕܢܬܢܐ ܡܢ ܒܬܫ̈ܒܚܬܟ ܒܟܠܗܘܢ ܥܕܢܘ̈ܗܝ. ܘܢܫܒܚ ܠܫܡܐ ܕܪܒܘܬܟ </reading>
+          </unit>
+        </div>
+        <div number="5">
+          <unit id="88">
+            <reading option="0" mss="Wright ">ܡܐ ܕܦܪܩܬܝܗܝ ܡܢ ܐܝ̈ܕܝ ܐܪܝܐ ܡܚܒܠܢܐ ܘܕܐܒܐ ܣܪܘܚܐ. ܘܡܐ ܕܐܥܕܝܬ ܫܒܝܬܝ ܡܢ ܐܝܕܝ̈ܗܝܢ </reading>
+          </unit>
+          <unit id="89">
+            <reading option="0" mss="Wright ">ܕܚܝ̈ܘܬܐ. </reading>
+            <reading option="1" mss="Cantab ">ܕܚܝܘ̈ܬܐ ܒܥܓܠ. </reading>
+          </unit>
+        </div>
+        <div number="6">
+          <unit id="90">
+            <reading option="0" mss="Wright ">ܒܥܓܠ </reading>
+            <reading option="1" mss="Cantab "/>
+          </unit>
+          <unit id="91">
+            <reading option="0" mss="Wright ">ܐܕܘܢܝ ܫܕܪ ܡܢ ܩܕܡܝܟ ܡܫܘܙܒܢܐ ܘܕܠܢܝ ܡܢ ܗܘܬܐ ܦܥܝܪܬܐ. ܕܬܚܒܫܢܝ ܒܥܘܡܩ̈ܝܗ. </reading>
+          </unit>
+        </div>
+      </div>
+      <div number="5">
+        <div number="0">
+          <unit id="92">
+            <reading option="0" mss="Wright ">ܐܡܝܪ ܠܕܘܝܕ ܟܕ ܡܩܒܠ ܛܝܒܘܬܐ ܕܐܠܗܐ ܕܦܨܝܗ ܡܢ ܐܪܝܐ ܘܕܐܒܐ ܘܠܬܪܝܗܘܢ ܩܛܠ. </reading>
+          </unit>
+        </div>
+        <div number="1">
+          <unit id="93">
+            <reading option="0" mss="Wright ">ܗܠܠܘܗܝ ܠܡܪܝܐ ܟܠܟܘܢ ܥܡ̈ܡܐ: ܫܒܚܘܗܝ ܘܒܪܟܘ ܠܫܡܗ. </reading>
+          </unit>
+        </div>
+        <div number="2">
+          <unit id="94">
+            <reading option="0" mss="Wright ">ܕܦܨܝ ܢܦܫܐ ܕܓܒܝܗ ܡܢ ܐܝ̈ܕܝ ܡܘܬܐ. ܘܫܘܙܒ ܠܚܣܝܗ ܡܢ ܚܒܠܐ. </reading>
+          </unit>
+        </div>
+        <div number="3">
+          <unit id="95">
+            <reading option="0" mss="Wright ">ܘܡܢ ܢܫ̈ܒܝ ܫܝܘܠ ܦܪܩܢܝ. ܘܐܦ ܠܢܦܫܝ ܡܢ ܗܘܬܐ ܕܠܐ ܡܬܬܡܝܫܐ. </reading>
+          </unit>
+        </div>
+        <div number="4">
+          <unit id="96">
+            <reading option="0" mss="Wright ">ܡܛܠ ܕܥܕ ܩܠܝܠ ܥܕܠܐ ܢܦܘܩ ܦܘܪܩܢܝ ܡܢ ܩܕܡܘܗܝ. ܬܪ̈ܬܝܢ ܡ̈ܢܘܢ ܠܬܪ̈ܬܝܢ ܚܝ̈ܘܢ ܗܘܐ ܗܘܝܬ. </reading>
+          </unit>
+        </div>
+        <div number="5">
+          <unit id="97">
+            <reading option="0" mss="Wright ">ܒܪܡ ܫܕܪ ܡܠܐܟܗ. ܘܣܟܪ ܡܢܝ ܦܘܡ̈ܐ ܦܥܝܪ̈ܐ ܘܫܘܙܒ ܚܝܝ̈ ܡܢ ܚܒܠܐ. </reading>
+          </unit>
+        </div>
+        <div number="6">
+          <unit id="98">
+            <reading option="0" mss="Wright ">ܬܫܒܚܝܘܗܝ ܢܦܫܝ ܘܬܪܡܪܡܝܘܗܝ ܥܠ ܟܠܗܝܢ ܛܝ̈ܒܘܬܗ ܕܣܥܪ ܘܕܣܥܪ ܠܘܬܝ. </reading>
+          </unit>
+        </div>
+      </div>
+    </text>
+  </version>
   <version author="Wright 1887" language="English" title="English">
     <divisions>
       <division label="Psalm" delimiter=":"/>
@@ -16,7 +496,7 @@
       <div number="1">
       <div number="0">
         <unit id="0">
-          <reading option="0" mss="Wright ">Ps. cli. A Thanksgiving of David.</reading>
+          <reading option="0" mss="Wright ">Five Psalms of David, which are not written in the order of the Psalms. Ps. cli. A Thanksgiving of David.</reading>
         </unit>
       </div>
       <div number="1">

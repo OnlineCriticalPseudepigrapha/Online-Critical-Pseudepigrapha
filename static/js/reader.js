@@ -54,7 +54,7 @@ const OCP_DOCUMENTS = [
   { filename: 'PsHecat.xml', title: 'Pseudo-Hecataeus', lang: 'Greek' },
   { filename: 'PsOrph.xml', title: 'Pseudo-Orpheus (Testament)', lang: 'Greek' },
   { filename: 'PsPhoc.xml', title: 'Sentences of Pseudo-Phocylides', lang: 'Greek' },
-  { filename: 'PsalmiSyr.xml', title: 'Syriac Apocryphal Psalms (Ps. 151–155)', lang: 'English' },
+  { filename: 'PsalmiSyr.xml', title: 'Syriac Apocryphal Psalms (Ps. 151–155)', lang: 'Syriac' },
   { filename: 'PssSol.xml', title: 'Psalms of Solomon', lang: 'Greek' },
   { filename: 'RevEsdr.xml', title: 'Revelatio Esdrae de qualitatibus anni', lang: 'Latin' },
   { filename: 'Sedrach.xml', title: 'Apocalypse of Sedrach', lang: 'Greek' },
