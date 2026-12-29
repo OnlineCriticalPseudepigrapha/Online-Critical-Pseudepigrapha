@@ -92,3 +92,15 @@ produced usable results.
 | 108 | Historia Joseph (Greek fragments) | Milne, *Catalogue of Literary Papyri in the BM* | 1927 | `catalogueofliter00brit` | *P. Lond.* 113 (13a, 12b) |
 | 155 | Epistulae Salomonis ad reges Aegypti et Tyri | Gifford, *Eusebius Praeparatio Evangelica* 9 | 1903 | `tertullian.org` / archive.org | Eupolemus extract (PD) |
 | 204 | Psalmi apocryphi syriaci | Wright, *PSBA* 9, pp. 257–258, 264–266 | 1887 | `proceedings09soci` | Also `tertullian.org` English |
+
+## Verified pre-1930 PD subagent sweep (2026-12-29)
+
+| CAVT | Work | Editor / edition | Year | Archive.org ID | Notes |
+|---|---|---|---|---|---|
+| 051 | Paraphrasis Seth | Wendland, *Hippolytus Werke* III (GCS 26) | 1916 | `hippolytuswerke03hipp` | *Refutatio* V |
+| 095 | Historia de Melchisedech | Vassiliev, *Anecdota graeco-byzantina*, pp. 206–211 | 1893 | `anecdotagraecoby00vass` | Already local in `raw/editions/` |
+| 165 | Aphikia (Arabic) | Gibson, *Apocrypha Arabica* (*Studia Sinaitica* VIII) | 1901 | `apocryphaarabic00gibsgoog` | Also HathiTrust `uc1.31175035183424` |
+| 236 | Baruch Gnosticus (Justin) | Wendland, *Hippolytus Werke* III (GCS 26) | 1916 | `hippolytuswerke03hipp` | *Refutatio* V |
+| 262 | Apocalypsis Danielis arabica | Macler, *RHR* 49 | 1904 | `apocalypsearabed00maclgoog` | Verified 2026-12-29 |
+| 272 | Apocalypsis anonyma (Latin frag.) | James, *Apocrypha Anecdota* | 1893 | `apocryphaanecdot00jame` | Already local in `raw/editions/` |
+| 277 | Palaea historica | Vassiliev, *Anecdota graeco-byzantina* | 1893 | `anecdotagraecoby00vass` | Already local in `raw/editions/` |
