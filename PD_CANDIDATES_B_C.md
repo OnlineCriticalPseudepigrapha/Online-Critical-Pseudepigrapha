@@ -69,3 +69,13 @@ produced usable results.
 | 275 | Sibylla Tiburtina | Sackur, *Sibyllinische Texte und Forschungen* | 1898 | `b24854773` | Verified 2026-12-29 via IA advancedsearch |
 | JH-17 | Hellenistic Synagogal Prayers (*Const. Ap.* 7–8) | Funk, *Didascalia et Constitutiones apostolorum* | 1905 | `didascaliaetcon00funkgoog` | Verified 2026-12-29 via IA advancedsearch |
 | JH-18 | Sentences of the Syriac Menander | Land, *Anecdota syriaca* I | 1862 | `bub_gb_YyIpAAAAYAAJ` | Verified 2026-12-29 via IA advancedsearch |
+
+## Verified Stage 1 subagent sweep — batches 1–3 (2026-12-29)
+
+| CAVT | Work | Editor / edition | Year | Archive.org ID | Notes |
+|---|---|---|---|---|---|
+| 008 | Euangelium Euae (Gospel of Eve) | Holl, *Epiphanius* I (GCS 25), pp. 277–281 | 1915 | `epiphanius01epip` | Fragmentary in *Panarion* 26 |
+| 016 | Historia creationis et transgressionis Adae | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `UncannonicalWritingsOfTheOldTestament` | Armenian Adam cycle (English) |
+| 017 | Historia expulsionis Adae e paradiso | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `cu31924091353445` | Armenian Adam cycle (English) |
+| 019 | Dicta Adae ad Seth | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `cu31924091353445` | Armenian Adam cycle (English) |
+| 020 | Mors Adae | Issaverdens, *Uncanonical Writings of the O.T.* | 1901 | `cu31924091353445` | Armenian Adam cycle (English) |
