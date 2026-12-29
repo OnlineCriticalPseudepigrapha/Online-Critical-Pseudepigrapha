@@ -14,7 +14,7 @@ const OCP_DOCUMENTS = [
   { filename: '4Macc.xml', title: '4 Maccabees', lang: 'Greek' },
   { filename: '4Q548.xml', title: '4Q548 (Dead Sea Scrolls)', lang: 'Aramaic' },
   { filename: '5Ezra.xml', title: '5 Ezra (Latin)', lang: 'Latin' },
-  { filename: '5Macc.xml', title: '5 Maccabees', lang: 'English' }, title: '5 Ezra (Latin)', lang: 'Latin' },
+  { filename: '5Macc.xml', title: '5 Maccabees', lang: 'English' },
   { filename: '6Ezra.xml', title: '6 Ezra (Latin)', lang: 'Latin' },
   { filename: 'AdamEve.xml', title: 'Life of Adam and Eve', lang: 'Greek' },
   { filename: 'Amram.xml', title: 'Visions of Amram', lang: 'Aramaic' },
@@ -63,7 +63,7 @@ const OCP_DOCUMENTS = [
   { filename: 'PssSol.xml', title: 'Psalms of Solomon', lang: 'Greek' },
   { filename: 'RevEsdr.xml', title: 'Revelatio Esdrae de qualitatibus anni', lang: 'Latin' },
   { filename: 'Sedrach.xml', title: 'Apocalypse of Sedrach', lang: 'Greek' },
-  { filename: 'SeferEliyahu.xml', title: 'Sefer Eliyahu (Hebrew Apocalypse of Elijah)', lang: 'Hebrew' }, title: 'Apocalypse of Sedrach', lang: 'Greek' },
+  { filename: 'SeferEliyahu.xml', title: 'Sefer Eliyahu (Hebrew Apocalypse of Elijah)', lang: 'Hebrew' },
   { filename: 'SibTib.xml', title: 'Sibylla Tiburtina', lang: 'Latin' },
   { filename: 'SibOr.xml', title: 'Sibylline Oracles', lang: 'Greek' },
   { filename: 'T12P.xml', title: 'Testaments of the Twelve Patriarchs', lang: 'Greek' },
@@ -115,7 +115,14 @@ const OCP_DOCUMENTS = [
   { filename: 'Q_CAVT250.xml', title: 'Apocryphon de quatuor regnis (4Q552, 4Q553) (aramaice)', lang: 'Aramaic' },
   { filename: 'Q_CAVT251.xml', title: 'Oratio Nabonid (4Q242) (aramaice)', lang: 'Aramaic' },
   { filename: 'Q_CAVT252.xml', title: 'Daniel et Susanna ? (4Q551) (aramaice)', lang: 'Aramaic' },
-  { filename: 'VisKenaz.xml', title: 'Visio Kenaz (Visio Zenez)', lang: 'Latin' }
+  { filename: 'VisKenaz.xml', title: 'Visio Kenaz (Visio Zenez)', lang: 'Latin' },
+  { filename: 'HistCreatAdam.xml', title: "History of the Creation and Transgression of Adam (Armenian)", lang: 'English' },
+  { filename: 'HistExpulAdam.xml', title: "History of the Expulsion of Adam from the Garden (Armenian)", lang: 'English' },
+  { filename: 'WordsAdamSeth.xml', title: "Adam's Words unto Seth (Armenian)", lang: 'English' },
+  { filename: 'DeathAdamArm.xml', title: "Death of Adam (Armenian)", lang: 'English' },
+  { filename: 'Aphikia.xml', title: "The Story of Aphikia", lang: 'English' },
+  { filename: 'EvEve.xml', title: "Gospel of Eve (Euangelium Euae)", lang: 'Greek' },
+  { filename: 'BaruchGnost.xml', title: "Baruch Gnosticus (Justin the Gnostic)", lang: 'Greek' },
 ];
 
 // Display labels for the database body fields exported to

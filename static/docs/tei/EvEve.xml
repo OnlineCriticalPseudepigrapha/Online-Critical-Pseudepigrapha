@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="EvEve">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gospel of Eve (Euangelium Euae)</title>
+        <respStmt><resp>TEI P5 conversion from OCP Grammateus XML</resp><name>Online Critical Pseudepigrapha</name></respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Online Critical Pseudepigrapha</authority>
+        <pubPlace>Antigonish, NS</pubPlace>
+        <date>2026</date>
+        <availability status="free"><licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="Holl">
+            <abbr type="siglum">Holl</abbr>
+            <name>Holl 1915 (Epiphanius, Panarion 26.3.1)</name>
+            <bibl>Karl Holl, Epiphanius (Ancoratus und Panarion), vol. 1, GCS 25 (Leipzig: Hinrichs, 1915), pp. 277–278. https://archive.org/details/epiphanius01epip</bibl>
+          </witness>
+          <witness xml:id="OCP">
+            <abbr type="siglum">OCP</abbr>
+            <name>OCP Draft English Translation</name>
+            <bibl>Draft English translation of Epiphanius, Panarion 26.3.1 (Holl 1915, p. 278).</bibl>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc><langUsage>
+      <language ident="grc">grc</language>
+      <language ident="en">en</language>
+    </langUsage></profileDesc>
+  </teiHeader>
+  <text xml:lang="grc">
+    <body>
+      <div type="edition" n="Greek" xml:lang="grc" xml:id="ver_Greek">
+        <head>Greek</head>
+        <div type="section" n="1" xml:id="EvEve.ver_Greek.1">
+          <app xml:id="u0_ver_Greek">
+            <lem wit="#Holl">Ὁρμῶνται δὲ ἀπὸ μωρῶν ὀπτασιῶν καὶ μαρτυριῶν ἐν τῷ εὐαγγελίῳ ἐπαγγέλλονται. φάσκουσι γὰρ οὕτως ὅτι</lem>
+          </app>
+        </div>
+        <div type="section" n="2" xml:id="EvEve.ver_Greek.2">
+          <app xml:id="u1_ver_Greek">
+            <lem wit="#Holl">«ἔστην ἐπὶ ὄρους ὑψηλοῦ καὶ εἶδον ἄνθρωπον μακρὸν καὶ ἄλλον κολοβόν, καὶ ἤκουσα ὡσεὶ φωνὴν βροντῆς καὶ ἤγγισα τοῦ ἀκοῦσαι καὶ ἐλάλησε πρός με καὶ εἶπεν·</lem>
+          </app>
+        </div>
+        <div type="section" n="3" xml:id="EvEve.ver_Greek.3">
+          <app xml:id="u2_ver_Greek">
+            <lem wit="#Holl">ἐγὼ σὺ καὶ σὺ ἐγώ, καὶ ὅπου ἐὰν ᾖς, ἐγὼ ἐκεῖ εἰμι, καὶ ἐν ἅπασίν εἰμι σπαρμένος. καὶ ὅθεν ἐὰν θέλῃς, συλλέγεις με, ἐμὲ δὲ συλλέγων ἑαυτὸν συλλέγεις».</lem>
+          </app>
+        </div>
+      </div>
+      <div type="translation" n="English" xml:lang="en" xml:id="ver_English">
+        <head>English</head>
+        <div type="section" n="1" xml:id="EvEve.ver_English.1">
+          <app xml:id="u0_ver_English">
+            <lem wit="#OCP">They take their start from foolish visions and make claims from testimonies in their gospel. For they speak as follows:</lem>
+          </app>
+        </div>
+        <div type="section" n="2" xml:id="EvEve.ver_English.2">
+          <app xml:id="u1_ver_English">
+            <lem wit="#OCP">"I stood upon a high mountain and saw a tall man and another who was short, and I heard as it were a voice of thunder and drew near to hear, and he spoke to me and said:</lem>
+          </app>
+        </div>
+        <div type="section" n="3" xml:id="EvEve.ver_English.3">
+          <app xml:id="u2_ver_English">
+            <lem wit="#OCP">I am you and you are I, and wherever you are, there I am; and in all things I am sown. And from wherever you wish, you gather me; but in gathering me, you gather yourself."</lem>
+          </app>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
