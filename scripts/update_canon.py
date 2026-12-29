@@ -39,7 +39,17 @@ for line in lines:
     if re.match(r"^\|(---\|)+$", line):
         out.extend(tables.pop(0))
 text = "\n".join(out)
-text = re.sub(r"(Active Live Editions in OCP XML\*\*: )\d+", rf"\g<1>{len(live)}", text)
+counts = {
+    "Active Live Editions in OCP XML": len(live),
+    "Works with DiTommaso Research Dossiers": sum(bool(r["dossier"]) for r in rows),
+    "Works Covered in Charlesworth OTP 1 & 2": sum(bool(r["otp_ref"]) for r in rows),
+    "Works Covered in Charles APOT 1 & 2": sum(bool(r["apot_ref"]) for r in rows),
+    "Works Covered in Sparks AOT": sum(bool(r["sparks_ref"]) for r in rows),
+    "Works Covered in Denis (2000 Tome II Sections Allocated)": sum(bool(r["denis_ref"]) for r in rows),
+}
+for label, n in counts.items():
+    text, hits = re.subn(rf"({re.escape(label)}\*\*: )\d+", rf"\g<1>{n}", text)
+    assert hits == 1, label
 text = text.replace("raw/cavt/master_crosswalk.csv", "data/master_crosswalk.csv")
 CANON.write_text(text, encoding="utf-8")
 print(f"CANON.md: {len(supplement)} supplement rows, {len(backbone)} CAVT rows, {len(live)} live")
