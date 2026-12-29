@@ -313,6 +313,18 @@ class OcpReaderApp {
     this.loadDocument(this.activeDoc, urlParams.get('ref'));
   }
 
+  // Returns [from, to] if target is a reference in refs, or a range of two of them; else null.
+  // References may themselves contain hyphens, so every hyphen is tried as the separator.
+  resolveRefRange(target, refs) {
+    if (refs.includes(target)) return [target, target];
+    for (let i = target.indexOf('-'); i !== -1; i = target.indexOf('-', i + 1)) {
+      const from = refs.indexOf(target.slice(0, i));
+      const to = refs.indexOf(target.slice(i + 1));
+      if (from !== -1 && to >= from) return [refs[from], refs[to]];
+    }
+    return null;
+  }
+
   async loadDocument(filename, targetRef = null) {
     this.activeDoc = filename;
     this.docSelect.value = filename;
@@ -327,10 +339,14 @@ class OcpReaderApp {
       this.book = OcpTeiParser.parseBook(xmlText);
 
       // Find which version contains targetRef if targetRef is specified
+      // (a single reference, or a "from-to" range as written by updateUrlState)
       let primaryVersionIdx = 0;
+      let targetRange = null;
       if (targetRef) {
-        const foundIdx = this.book.versions.findIndex(v => v.references && v.references.includes(targetRef));
-        if (foundIdx !== -1) primaryVersionIdx = foundIdx;
+        for (let i = 0; i < this.book.versions.length && !targetRange; i++) {
+          targetRange = this.resolveRefRange(targetRef, this.book.versions[i].references || []);
+          if (targetRange) primaryVersionIdx = i;
+        }
       }
 
       // Populate navigation dropdowns
@@ -341,9 +357,8 @@ class OcpReaderApp {
       this.toRefSelect.innerHTML = refs.map(r => `<option value="${r}">${r}</option>`).join('');
 
       if (refs.length > 0) {
-        if (targetRef && refs.includes(targetRef)) {
-          this.currentFromRef = targetRef;
-          this.currentToRef = targetRef;
+        if (targetRange) {
+          [this.currentFromRef, this.currentToRef] = targetRange;
         } else {
           this.currentFromRef = refs[0];
           this.currentToRef = refs[Math.min(refs.length - 1, 4)];
