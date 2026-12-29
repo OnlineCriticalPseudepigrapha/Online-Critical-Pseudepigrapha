@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE book SYSTEM "grammateus.dtd">
 <book filename="Demetr.xml" title="Demetrius the Chronographer">
-  <version id="Greek" title="Greek Text (FGrH 722 / Denis 1970)" lang="grc">
+  <version id="Greek" title="Greek Text (FGrH 722 / Denis 1970)" lang="grc" language="Greek">
     <divisions>
       <division id="1" title="Fragments" type="fragment"/>
     </divisions>
     <manuscripts>
-      <manuscript id="PE" name="Eusebius Praeparatio Evangelica"/>
-      <manuscript id="Strom" name="Clemens Alexandrinus Stromateis"/>
+      <ms abbrev="PE" language="Greek" show="yes">
+        <name>Eusebius Praeparatio Evangelica</name>
+        <bibliography>Eusebius Praeparatio Evangelica</bibliography>
+      </ms>
+      <ms abbrev="Strom" language="Greek" show="yes">
+        <name>Clemens Alexandrinus Stromateis</name>
+        <bibliography>Clemens Alexandrinus Stromateis</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="1">
@@ -105,12 +111,15 @@
       </div>
     </text>
   </version>
-  <version id="English" title="English Translation" lang="eng">
+  <version id="English" title="English Translation" lang="eng" language="English">
     <divisions>
       <division id="1" title="Fragments" type="fragment"/>
     </divisions>
     <manuscripts>
-      <manuscript id="Eng" name="English Translation"/>
+      <ms abbrev="Eng" language="Greek" show="yes">
+        <name>English Translation</name>
+        <bibliography>English Translation</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="1">

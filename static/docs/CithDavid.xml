@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE book SYSTEM "grammateus.dtd">
 <book filename="CithDavid.xml" title="Citharismus regis David contra daemonium Saulis">
-  <version id="Latin" title="Citharismus regis David contra daemonium Saulis (Latin)" lang="lat">
+  <version id="Latin" title="Citharismus regis David contra daemonium Saulis (Latin)" lang="lat" language="Latin">
     <divisions>
       <division id="1" title="Text" type="section"/>
     </divisions>
     <manuscripts>
-      <manuscript id="Phill" name="Codex Phillippicus 391 (saec. XI)"/>
+      <ms abbrev="Phill" language="Latin" show="yes">
+        <name>Codex Phillippicus 391 (saec. XI)</name>
+        <bibliography>Codex Phillippicus 391 (saec. XI)</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="1">
@@ -31,12 +34,15 @@
       </div>
     </text>
   </version>
-  <version id="English" title="English Translation" lang="eng">
+  <version id="English" title="English Translation" lang="eng" language="English">
     <divisions>
       <division id="1" title="Text" type="section"/>
     </divisions>
     <manuscripts>
-      <manuscript id="Eng" name="English Translation"/>
+      <ms abbrev="Eng" language="Latin" show="yes">
+        <name>English Translation</name>
+        <bibliography>English Translation</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="1">

@@ -1,14 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE book SYSTEM "grammateus.dtd">
 <book filename="Justus.xml" title="Justus of Tiberias">
-  <version id="Greek" title="Greek Text (FGrH 734 / Holladay FHJA 1)" lang="grc">
+  <version id="Greek" title="Greek Text (FGrH 734 / Holladay FHJA 1)" lang="grc" language="Greek">
     <divisions>
       <division id="1" title="Fragments" type="fragment"/>
     </divisions>
     <manuscripts>
-      <manuscript id="Phot" name="Photius Bibliotheca Cod. 33"/>
-      <manuscript id="Diog" name="Diogenes Laertius"/>
-      <manuscript id="Jos" name="Flavius Josephus Vita"/>
+      <ms abbrev="Phot" language="Greek" show="yes">
+        <name>Photius Bibliotheca Cod. 33</name>
+        <bibliography>Photius Bibliotheca Cod. 33</bibliography>
+      </ms>
+      <ms abbrev="Diog" language="Greek" show="yes">
+        <name>Diogenes Laertius</name>
+        <bibliography>Diogenes Laertius</bibliography>
+      </ms>
+      <ms abbrev="Jos" language="Greek" show="yes">
+        <name>Flavius Josephus Vita</name>
+        <bibliography>Flavius Josephus Vita</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="1">
@@ -42,12 +51,15 @@
       </div>
     </text>
   </version>
-  <version id="English" title="English Translation" lang="eng">
+  <version id="English" title="English Translation" lang="eng" language="English">
     <divisions>
       <division id="1" title="Fragments" type="fragment"/>
     </divisions>
     <manuscripts>
-      <manuscript id="Eng" name="English Translation"/>
+      <ms abbrev="Eng" language="Greek" show="yes">
+        <name>English Translation</name>
+        <bibliography>English Translation</bibliography>
+      </ms>
     </manuscripts>
     <text>
       <div number="1">
