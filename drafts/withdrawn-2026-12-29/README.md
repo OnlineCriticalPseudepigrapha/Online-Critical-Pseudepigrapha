@@ -16,7 +16,6 @@ from the site in `_config.yml`. Each needs the work below before it goes back to
 | ConflictAdam | 14 | Raw OCR with running heads, notes and unrelated appendices. |
 | 5Macc | 200 | Raw OCR with marginal notes and index numbered as text. |
 | LibMon | 144 | Apparatus notes are numbered as text units; move them to readings or notes. |
-| SeferEliyahu | 168 | Apparatus notes are numbered as text units; move them to readings or notes. |
 | PsalmiSyr | 204 | Syriac only (the corrected English is live). Psalms I-II are an unproofread transcription with [?] marks; Psalms III-V are HTR with every line reversed. Retranscribe from Wright 1887, pp. 258-263. |
 
-Repaired and republished on 2026-12-29: Aphikia (165), SermoDan (258), VisDanUlt (255, now Vassiliev 5 gamma, pp. 43-47); Vassiliev 5 beta is the new VisDanNov (257). The Clavis (Haelewyck, pp. 206-208) gives these page ranges.
+Repaired and republished on 2026-12-29: Aphikia (165), SermoDan (258), VisDanUlt (255, now Vassiliev 5 gamma, pp. 43-47); Vassiliev 5 beta is the new VisDanNov (257). The Clavis (Haelewyck, pp. 206-208) gives these page ranges. SeferEliyahu (168) was also repaired and republished, with the notes turned into variant readings.

@@ -117,6 +117,7 @@ High-priority works represented in Charlesworth OTP, Charles APOT, Sparks AOT, o
 | **CAVT-165** | 165 | [Aphikia (arabice)](texts/CAVT-165.html) | Arabic | — | Ch. 7 (Ahiqar (History of the Wise Aphikia)) | — | — | — | **Live Edition** (`Aphikia.xml`) |
 | **CAVT-166** | 166 | [Historia Rechabitarum](texts/CAVT-166.html) | Multi/Other | — | Ch. 46 (History of the Rechabites (Story of Zosimus)) | — | — | — | **Live Edition** (`HistRech.xml`) |
 | **CAVT-167** | 167 | [Apocalypsis Eliae](texts/CAVT-167.html) | Coptic | — | Ch. 14 (Apocalypse of Elijah (Coptic / Chester Beatty 2018)) | OTP 1:721-753 (Apocalypse of Elijah) | — | AOT 753-773 (Apocalypse of Elijah) | **In Progress / Staged** (`ApocEl.xml`) |
+| **CAVT-168** | 168 | [Apocalypsis Eliae hebraica](texts/CAVT-168.html) | Hebrew | — | Ch. 14 (Apocalypse of Elijah (Hebrew Sefer Eliyahu)) | — | — | — | **Live Edition** (`SeferEliyahu.xml`) |
 | **CAVT-169** | 169 | [Visio Eliae (latine)](texts/CAVT-169.html) | Latin | — | Ch. 14 (Vision of Elijah (Latin Epistula Titi)) | — | — | — | **Live Edition** (`VisEl.xml`) |
 | **CAVT-174** | 174 | [Qumran. Apocryphon Elisei (4Q481a) (hebraice)](texts/CAVT-174.html) | Hebrew | — | — | — | — | — | **Live Edition** (`Q_CAVT174.xml`) |
 | **CAVT-177** | 177 | [Testamentum Ezechiae](texts/CAVT-177.html) | Multi/Other | — | Ch. 21 (Ascension of Isaiah / Testament of Hezekiah) | OTP 2:143-176 (Ascension of Isaiah) | — | — | **Live Edition** (`THez.xml`) |
@@ -177,7 +178,7 @@ See [`data/master_crosswalk.csv`](data/master_crosswalk.csv) for the full progra
 - **Total Works Registered**: 299
 - **Core CAVT Apocrypha (1998)**: 277
 - **Judaeo-Hellenica & Canonical Supplements (`CAVT-JH`)**: 22
-- **Active Live Editions in OCP XML**: 108
+- **Active Live Editions in OCP XML**: 109
 - **Works with DiTommaso Research Dossiers**: 133
 - **Works Covered in Charlesworth OTP 1 & 2**: 66
 - **Works Covered in Charles APOT 1 & 2**: 23
