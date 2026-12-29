@@ -1,6 +1,43 @@
 # HANDOFF — Online Critical Pseudepigrapha
 
-*Current as of 2026-08-27, `master` @ `200885d`, working tree clean and synced with origin.*
+*Current as of 2026-12-29, `master` @ `c29bdf0`, working tree clean and synced with origin.*
+
+## Session handoff 2026-12-29 (`master`)
+
+### Completed & Pushed Today
+- **OCP corpus grew from 67 → 112 live Grammateus XML editions (99,171 total units), 113 TEI P5 docs, 105 `intros.json` entries, 112 `reader.js` entries.**
+  - Added 8 standalone editions: `LibMon.xml` (`CAVT-144`, Greek + 956-line English + 222 Dieterich apparatus readings — Stage 2 → Stage 8), `SibTib.xml` (`CAVT-275`, 125 Latin sections), `PsMeth.xml` (`CAVT-254`, 138 Latin sections), `5Macc.xml` (`CAVT-200`, 1,731 English sections), `SeferEliyahu.xml` (`CAVT-168`, 119 Hebrew + 119 English), `ConflictAdam.xml` (`CAVT-014`, 2,597 English), `Ginza.xml` (`CAVT-015`, 2,286 German), `PsalmiSyr.xml` (`CAVT-204`, English Psalms I–V + Kraken Syriac Psalms III–V).
+  - Imported **all 35 matched Qumran CAVT texts** (`Q_CAVT060.xml`–`Q_CAVT252.xml`) from `Research/Qumran/tei/` + matching **Lexham English DSS** translations (`derived/book-english/`, used by permission). **0 Qumran entries left in Stage 1.**
+- **Queues & Validation:**
+  - **Stages 4 (`fix-metadata`), 5 (`intro`), and 7 (`translate-en`) all cleared to 0.**
+  - **Stage 1 (`find-edition`):** **207 → 119** (**-88** cleared today).
+  - **Stage 2 (`transcribe`):** **26** verified PD targets queued.
+  - **DTD (`data/dtd_known_failures.txt`):** **0** failures across all 112 Grammateus XML docs (`validate_dtd.py` silent exit 0; `unit/@linebreak` added to `grammateus.dtd`).
+  - **ODD (`static/docs/tei/ocp.odd`):** added minimal strict OCP TEI ODD; **all 77+ TEI P5 docs pass** (`scripts/import_edition.py` added for reusable quality gates + Grammateus→TEI P5 conversion).
+  - **21 resolved GitHub issues closed** with commit SHAs; `status == "redirect"` (17 entries) and `status == "lost"` (5 entries) added to `generate_task_queue.py` and `catalog.json`.
+- **THREAD3 (`master` @ `9e0e611`, clean & pushed):**
+  - Added `isGrammateus` / `readGrammateus` / `grammateusExport` bridge (`js/edition/tei-io.js`, `js/thread3-edition.js`, `test/grammateus.test.mjs`; `npm test`: 798 pass / 0 fail / 2 pre-existing `todo`).
+  - Updated `.agents/skills/t3-autopilot/SKILL.md` with Helium VLM fallback, PDF offset verification, and printed critical-edition separation rules.
+  - Plans recorded in `OCP/THREAD3_INTEGRATION_PLAN.md` (tracked) and `THREAD3/PLAN_ocp_integration.md` (gitignored).
+- **Desktop GPU Kraken (`kpenner-desktop` over SSH):**
+  - Installed `~/.local/share/kraken-models/syriac/syr_print_seg03_91.mlmodel` (Qoruyo segmenter, Zenodo `17406625`) and `omnisyr_best.mlmodel` (recognizer, Zenodo `8425684`).
+  - Kraken venv: `/home/kmpenner/.local/share/kraken-venv/bin/kraken`. Proven on Wright 1887 Psalms III–V (~1s/page on `cuda:0`).
+- **Skills learned:** updated `ocp-project/SKILL.md` with Helium VLM fallback and PDF-to-printed-page offset verification rule.
+
+### Ready Locally in `raw/editions/` (Not Yet Converted to XML)
+- `wendland1916_hippolytus3_djvu.txt` (1.56 MB) — `CAVT-051`, `CAVT-236`
+- `gibson1901_apocrypha_arabica_djvu.txt` (215 KB) — `CAVT-165`
+- `milne1927_literary_papyri_bm_djvu.txt` (439 KB) — `CAVT-108`
+- `issaverdens1901_uncanonical_djvu.txt` (848 KB) — `CAVT-016, 017, 019, 020, 076, 100`
+- `anecdotagraecoby00vass.pdf/.txt` — `CAVT-095, 255, 257, 258, 277`
+- `apocryphaanecdot00jame.pdf/.txt` — `CAVT-272`
+- `holl1915_epiphanius1_djvu.txt` (2.03 MB) — `CAVT-008`
+
+### Still Needed / Open Next Steps
+- **ILL / manual sources (tracked in `MISSING_EDITIONS.md`):** `CAVT-104`, `CAVT-109`, `CAVT-234` (Ceriani 1866 *MSP* Tom. I Fasc. II).
+- **Copyrighted editions to acquire manually if desired:** `CAVT-012` (MacRae 1979 / Morard 1985), `CAVT-013` (van Lantschoot 1947), `CAVT-062` (Milik 1976 / Stuckenbruck 1997), `CAVT-070` (Pearson 1976), `CAVT-071` (Hagen 2012), `CAVT-153` (Bar-Ilan 2015).
+- **Proofreading:** 24 Stage 8 texts (including draft-OCR additions `SibTib.xml`, `PsMeth.xml`, `5Macc.xml`, `ConflictAdam.xml`, `Ginza.xml`, and Kraken-HTR `PsalmiSyr.xml` Syriac Psalms III–V).
+- **Future architecture:** switch `static/js/ocp-tei-parser.js` to read `static/docs/tei/*.xml` directly so `grammateus.dtd` and duplicate `static/docs/*.xml` can be retired.
 
 ## Session handoff 2026-10-20 (branch `intros-draft`)
 
