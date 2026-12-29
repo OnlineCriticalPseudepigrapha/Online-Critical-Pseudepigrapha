@@ -94,3 +94,13 @@ Zotero: the 2nd and 3rd batches are not yet added. ~/.config/zotero/config.json 
 - 129 Jannes et Jambres, Latin fragment (Cotton Tiberius B.v): candidate is Cockayne, *Narratiunculae*, 1861 = archive.org `narratiunculaean00cockuoft` (PD). Not yet checked that it contains the fragment; the text download timed out. Also see M.R. James, JTS 2 (1901), on archive.org as `sim_journal-of-theological-studies_1901-*_2`.
 - Kisch renewal: the Stanford renewal database query returned nothing usable. Still open.
 - Acquired: Preuschen 1903 (raw/editions/origenes-werke.-bd-4-1903.pdf; Precatio Josephi p. 88, ll. 18-19). Cockayne 1861 (raw/editions/narratiunculaean00cockuoft.pdf; Latin Jannes/Jambres fragment printed as "Mambres Magicus"). Both PD.
+
+## Redirections & Duplicate/Reorganized Entries (2026-12-29)
+
+| CAVT | Target | Note |
+|---|---|---|
+| 223 | `Q_CAVT125.xml` | Reorganized in DJD XXX (2001) under 4Q387; see Q_CAVT125.xml / Q_CAVT242.xml (Haelewyck 1998 p. 181: 'editio paratur a D. DIMANT'). |
+| 224 | `Q_CAVT125.xml` | Reorganized in DJD XXX (2001) under 4Q389; see Q_CAVT125.xml (Haelewyck 1998 p. 181: 'editio paratur a D. DIMANT'). |
+| 135 | `AdamEve.xml` | Greek counterpart of CAVT-001 (Vita Adae et Euae / Apocalypsis Moysi); see AdamEve.xml. |
+| 266 | `Sedrach.xml` | Duplicate catalog entry of CAVT-JH-21 (Apocalypse of Sedrach); see Sedrach.xml. |
+| 002 | `VitaAdaeSync.xml` | Syncellus excerpt of Life of Adam, Dindorf 1829 pp. 7-9 (commit 7facc79). |
