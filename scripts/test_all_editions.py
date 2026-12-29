@@ -24,6 +24,9 @@ def test_grammateus_xml():
         try:
             tree = ET.parse(f)
             root = tree.getroot()
+            if root.tag == '{http://www.tei-c.org/ns/1.0}TEI':
+                # TEI P5 edition stored directly in static/docs/ (e.g. DeathJos.xml)
+                continue
             if root.tag != 'book':
                 errors.append(f"{f}: root tag is '{root.tag}', expected 'book'")
                 continue

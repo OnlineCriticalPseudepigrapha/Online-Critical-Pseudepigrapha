@@ -71,6 +71,7 @@ OCP_TO_CAVT = {
     "Ps151.xml": (202, "Psalm 151 (hebraice 11Q5 / graece LXX / latine Vulg.)"),
     "OrMois.xml": (138, "Oratio Moysi in die obitus sui (latine, James 1893)"),
     "VisKenaz.xml": (147, "Visio Kenaz / Visio Zenez (latine, James 1893 / LAB 28)"),
+    "THez.xml": (177, "Testament of Hezekiah (Asc. Isa. 3:13-4:18, Charles 1900 English)"),
     "ThrenSeila.xml": (148, "Threnus Seilae filiae Iephte (latine, James 1893 / LAB 40)"),
     "CithDavid.xml": (152, "Citharismus regis David contra daemonium Saulis (latine, James 1893 / LAB 60)"),
     "TracSem.xml": (85, "Treatise of Shem / Tractatus Sem (syriace, Mingana 1917)"),
