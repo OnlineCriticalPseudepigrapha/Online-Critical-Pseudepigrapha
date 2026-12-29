@@ -104,3 +104,11 @@ produced usable results.
 | 262 | Apocalypsis Danielis arabica | Macler, *RHR* 49 | 1904 | `apocalypsearabed00maclgoog` | Verified 2026-12-29 |
 | 272 | Apocalypsis anonyma (Latin frag.) | James, *Apocrypha Anecdota* | 1893 | `apocryphaanecdot00jame` | Already local in `raw/editions/` |
 | 277 | Palaea historica | Vassiliev, *Anecdota graeco-byzantina* | 1893 | `anecdotagraecoby00vass` | Already local in `raw/editions/` |
+
+## Verified curated title+editor hits (2026-12-29)
+
+| CAVT | Work | Editor / edition | Year | Archive.org ID | Notes |
+|---|---|---|---|---|---|
+| 255 | Ultima uisio Danielis (Greek) | Vassiliev, *Anecdota graeco-byzantina* | 1893 | `anecdotagraecoby00vass` | Already local in `raw/editions/`; identity-verified |
+| 257 | Visio Danielis de tempore nouissimo et de fine mundi (Greek) | Vassiliev, *Anecdota graeco-byzantina* | 1893 | `anecdotagraecoby00vass` | Already local in `raw/editions/`; identity-verified |
+| 258 | Sermo Johannis Chrysostomi e uisionibus Danielis (Greek) | Vassiliev, *Anecdota graeco-byzantina* | 1893 | `anecdotagraecoby00vass` | Already local in `raw/editions/`; identity-verified |
