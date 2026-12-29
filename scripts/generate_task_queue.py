@@ -151,7 +151,7 @@ def build():
     pd = load_pd_editions()
     tasks = []
     for e in catalog:
-        if e.get("status") == "redirect":
+        if e.get("status") in ("redirect", "lost"):
             continue
         kind, detail = next_task(e, intros, pd)
         tasks.append({
