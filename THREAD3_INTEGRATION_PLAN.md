@@ -25,3 +25,11 @@ Goals identified during the 2026-12-29 OCP queue sweep (`LibMon.xml`, `SibTib.xm
 
 ## Cross-repo note
 See `~/projects/Research/THREAD3/PLAN_ocp_integration.md` (local-only, gitignored in THREAD3) for the counterpart THREAD3 features.
+
+## Architectural Decision: Retiring Grammateus in favor of TEI P5 + ODD
+- **Grammateus is frozen as a legacy adapter**, not the long-term primary format: everything in `grammateus.dtd` (46 lines) is a strict subset of TEI P5, while Grammateus lacks structured critical apparatus (`<supplied>`, `<gap>`, `<unclear>`, `<note>`), `<teiHeader>` provenance, and native DTS/CapiTainS interoperability.
+- **Replacement:** define a **small, strict OCP TEI ODD** preserving the simplicity of `grammateus.dtd` (required `witness/@xml:id`, `xml:lang`, strict `<div/ab/app/lem/rdg>` shape, and custom `constraintSpec` validation in CI).
+- **Migration path:**
+  1. Keep Grammateus compatibility via THREAD3's `isGrammateus` / `readGrammateus` / `grammateusExport` bridge during transition.
+  2. Switch `static/js/ocp-tei-parser.js` and the static reader to consume `static/docs/tei/*.xml` as the single source of truth.
+  3. Validate all TEI editions against the OCP ODD in CI, then retire `static/docs/*.xml` and `grammateus.dtd`.
